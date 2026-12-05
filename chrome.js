@@ -182,6 +182,54 @@
             </li>`
         : "";
 
+    const helpExtras =
+      section === "help"
+        ? `
+          <div class="utc-sidebar__extras">
+            <div id="utc-library-chat-widget" class="utc-sidebar-chat">
+              <div class="utc-sidebar-chat__head">Chat with Us (not AI)</div>
+              <div class="needs-js utc-sidebar-chat__body">
+                <p class="utc-sidebar-chat__status">Connecting to a librarian...</p>
+                <p class="utc-sidebar-chat__hint">Type to chat with someone from the UTC Library. Press ENTER to send.</p>
+                <a class="utc-sidebar-chat__fallback" href="https://utc.libanswers.com/" target="_blank" rel="noopener">Open chat in a new window<span class="visually-hidden"> (opens in new window)</span></a>
+              </div>
+            </div>
+            <div class="utc-sidebar-contact">
+              <h3>Contact UTC Library</h3>
+              <ul class="utc-sidebar-contact__list">
+                <li>
+                  <span class="utc-sidebar-contact__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M6.6 3.5h3.1l1 4.2-2 1.2a12.5 12.5 0 006.4 6.4l1.2-2 4.2 1v3.1c0 .8-.6 1.4-1.4 1.4A15.6 15.6 0 013.5 6.9c0-.8.6-1.4 1.4-1.4z"/></svg>
+                  </span>
+                  <span>Call <a href="tel:423-425-4501">(423) 425-4501</a></span>
+                </li>
+                <li>
+                  <span class="utc-sidebar-contact__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 012 2v9a2 2 0 01-2 2H9l-4.5 3.2V17H4a2 2 0 01-2-2V6a2 2 0 012-2zm3.2 5.2v1.6h9.6V9.2H7.2zm0 3.2v1.6h6.4v-1.6H7.2z"/></svg>
+                  </span>
+                  <span>Text <a href="sms:423-454-4333">(423) 454-4333</a></span>
+                </li>
+                <li>
+                  <span class="utc-sidebar-contact__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm9 7.2L3.8 6.7h16.4L12 12.2zm0 1.7l8.8-5.8V17H3.2V8.1L12 13.9z"/></svg>
+                  </span>
+                  <span><a href="mailto:library@utc.edu">library@utc.edu</a></span>
+                </li>
+                <li>
+                  <span class="utc-sidebar-contact__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M4 4h11a3 3 0 013 3v5a3 3 0 01-3 3H9.8L6 18.5V15H4a3 3 0 01-3-3V7a3 3 0 013-3z"/></svg>
+                  </span>
+                  <span>Submit a <a href="https://utk.co1.qualtrics.com/jfe/form/SV_b3jPXZJSlppuLeS" target="_blank" rel="noopener">contact form<span class="visually-hidden"> (opens in new window)</span></a></span>
+                </li>
+              </ul>
+              <div class="utc-sidebar-contact__actions">
+                <a class="btn btn--gold" href="https://www.utc.edu/library/help/request-an-appointment" target="_blank" rel="noopener">Make An Appointment<span class="visually-hidden"> (opens in new window)</span></a>
+                <a class="btn" href="https://go.utc.edu/library-forms-accessibility-assistance" target="_blank" rel="noopener">Request Accessibility Assistance<span class="visually-hidden"> (opens in new window)</span></a>
+              </div>
+            </div>
+          </div>`
+        : "";
+
     return `
       <aside class="utc-sidebar" aria-label="${escapeHtml(config.title)} menu">
         <button type="button" class="utc-sidebar__mobile-toggle" id="utc-sidebar-toggle" aria-expanded="false" aria-controls="utc-sidebar-panel">
@@ -195,8 +243,19 @@
             ${directoryBlock}
           </ul>
         </div>
+        ${helpExtras}
       </aside>
     `;
+  }
+
+  function ensureHelpChatWidget() {
+    if (section !== "help") return;
+    if (document.querySelector('script[data-utc-libraryh3lp]')) return;
+    const script = document.createElement("script");
+    script.async = true;
+    script.dataset.utcLibraryh3lp = "true";
+    script.src = "https://libraryh3lp.com/js/libraryh3lp.js?14392";
+    document.body.appendChild(script);
   }
 
   function helpHtml() {
@@ -344,6 +403,7 @@
       document.body.insertAdjacentHTML("beforeend", helpHtml());
     }
 
+    ensureHelpChatWidget();
     bindChrome();
   }
 
