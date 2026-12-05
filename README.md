@@ -1,12 +1,12 @@
 # UTC Library Directory Prototype
 
-A static front-end redesign of the [UTC Library](https://www.utc.edu/library) website — home, Find Resources, Help, Services, About, and related subpages — plus the staff directory. Built as a brand-faithful HTML/CSS/JS prototype using University of Tennessee at Chattanooga fonts and colors.
+Static HTML/CSS/JS prototype of the [UTC Library](https://www.utc.edu/library) site (home, Find Resources, Help, Services, About, and related pages) plus the staff directory. Uses UTC fonts and colors (Oswald, Raleway, navy, gold).
 
 ## Goals
 
-- Preserve UTC visual identity (Oswald / Raleway, navy `#112E51`, gold `#FDB736`)
-- Cover the main Library site information architecture in a Drupal-friendly structure
-- Shared chrome across pages (header, section sidebars, footer, Need Help)
+- Match UTC visual identity (Oswald / Raleway, navy `#112E51`, gold `#FDB736`)
+- Cover the main Library site structure in a form that can move into Drupal later
+- Share the same header, section sidebars, footer, and Need Help block on every page
 
 ## Site map
 
@@ -24,11 +24,11 @@ Top navigation and “I am…” / Quick Links point to these local pages. Some 
 
 ## Features
 
-- Library home with brand hero, catalog search, assistance, hours, renovation spotlight, and section destinations
-- Section hubs with card grids matching live UTC content groupings
-- Hours tables for exam-week / special schedules
+- Library home: hero, catalog search, help links, hours, renovation note, and section links
+- Section hub pages with card grids for live UTC content groups
+- Hours tables for exam week and special schedules
 - Searchable staff directory with department filters and profile pages
-- Shared chrome from `chrome.js` (nav, section sidebars, footer, Need Help)
+- Shared layout from `chrome.js` (nav, section sidebars, footer, Need Help)
 
 ## Stack
 
@@ -65,7 +65,7 @@ Then open:
 
 ## Drupal notes
 
-Hub pages map cleanly to Drupal menus + Views/blocks; directory filters ≈ exposed Views filters; shared chrome ≈ theme regions. This repo is the UX/UI reference, not a Drupal theme.
+Hub pages can map to Drupal menus and Views; directory filters to exposed Views filters; shared layout to theme regions. This repo is a front-end reference, not a Drupal theme.
 
 ## License / attribution
 
