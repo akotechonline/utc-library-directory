@@ -1,9 +1,12 @@
 # UTC Library Directory Prototype
 
-Static HTML/CSS/JS prototype of the [UTC Library](https://www.utc.edu/library) site (home, Find Resources, Help, Services, About, and related pages) plus the staff directory. Uses UTC fonts and colors (Oswald, Raleway, navy, gold).
+Built by [akotechonline](https://github.com/akotechonline) as an improved version of the [UTC Library](https://www.utc.edu/library) user interface, user experience, and frontend.
+
+This static HTML/CSS/JS prototype covers the Library home, Find Resources, Help, Services, About, related pages, and the staff directory. It keeps UTC fonts and colors (Oswald, Raleway, navy, gold) while refining layout, navigation, and page clarity.
 
 ## Goals
 
+- Deliver a clearer UI/UX and frontend than the current live Library site experience
 - Match UTC visual identity (Oswald / Raleway, navy `#112E51`, gold `#FDB736`)
 - Cover the main Library site structure in a form that can move into Drupal later
 - Share the same header, section sidebars, footer, and Need Help block on every page
@@ -69,4 +72,4 @@ Hub pages can map to Drupal menus and Views; directory filters to exposed Views 
 
 ## License / attribution
 
-Prototype for UTC Library UX exploration. Staff data and branding belong to UTC. Not an official production site.
+Frontend UI/UX redesign prototype by [akotechonline](https://github.com/akotechonline). Staff data and branding belong to UTC. Not an official production site.
