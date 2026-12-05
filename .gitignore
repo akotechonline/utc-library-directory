@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env
+.env.*
+.vscode/
+.idea/
+node_modules/
+.cache/
+dist/
+*.local
+.cursor/

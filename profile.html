@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Staff Profile | UTC Library</title>
+  <meta name="description" content="UTC Library staff profile" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-profile" data-page="profile" data-nav="directory">
+  <a class="skip-link" href="#profile">Skip to profile</a>
+  <header id="site-header" class="site-chrome-header"></header>
+
+  <div class="page-layout" id="page-layout">
+    <main id="profile" class="page-main">
+      <div id="profile-root">
+        <p class="loading-state">Loading profile…</p>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>
+        Prototype redesign linked from the
+        <a href="./index.html">UTC Library Directory</a>.
+      </p>
+      <p class="site-footer__fine">
+        University of Tennessee at Chattanooga · 615 McCallie Avenue · Chattanooga, TN 37403
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    document.body.dataset.person = params.get("id") || "tim-gritten";
+  </script>
+  <script src="data.js" defer></script>
+  <script src="chrome.js" defer></script>
+  <script src="profile.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Department | UTC Library</title>
+  <meta name="description" content="UTC Library department directory" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-content" data-page="department" data-nav="directory">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header" class="site-chrome-header"></header>
+
+  <div class="page-layout" id="page-layout">
+    <main id="main" class="page-main">
+      <div id="department-root">
+        <p class="loading-state">Loading department…</p>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>UTC Library prototype · <a href="./library.html">Library</a> · <a href="./about.html">About</a> · <a href="./index.html">Directory</a></p>
+      <p class="site-footer__fine">615 McCallie Avenue · Chattanooga, TN 37403 · (423) 425-4501</p>
+    </div>
+  </footer>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    document.body.dataset.dept = params.get("slug") || "deans-and-department-heads";
+  </script>
+  <script src="data.js" defer></script>
+  <script src="chrome.js" defer></script>
+  <script src="department.js" defer></script>
+</body>
+</html>

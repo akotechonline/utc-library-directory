@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UTC Library Directory | University of Tennessee at Chattanooga</title>
+  <meta name="description" content="Find UTC Library faculty and staff by name, department, phone, or email." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="directory" data-nav="directory">
+  <a class="skip-link" href="#directory">Skip to directory</a>
+  <header id="site-header" class="site-chrome-header"></header>
+
+  <div class="page-layout" id="page-layout">
+    <main id="main" class="page-main">
+      <div class="main-stack">
+      <section class="page-intro content-hero--flush" aria-labelledby="page-title">
+        <div class="page-intro__inner">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="./library.html">Library</a>
+            <span aria-hidden="true">/</span>
+            <a href="./about.html">About</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Directory</span>
+          </nav>
+          <p class="eyebrow">UTC Library</p>
+          <h1 id="page-title">Directory</h1>
+          <p class="lede">Search by name, role, department, room, or contact details.</p>
+          <div class="contact-strip" role="group" aria-label="Library contact">
+            <a class="contact-strip__item" href="tel:423-425-4501">
+              <span class="contact-strip__label">Call</span>
+              <span class="contact-strip__value">(423) 425-4501</span>
+            </a>
+            <a class="contact-strip__item" href="mailto:library@utc.edu">
+              <span class="contact-strip__label">Email</span>
+              <span class="contact-strip__value">library@utc.edu</span>
+            </a>
+            <p class="contact-strip__note">If you already know who you need, use the contacts below.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="finder" aria-label="Directory filters">
+        <div class="finder__inner">
+          <div class="finder__search">
+            <label class="finder__label" for="search">Search directory</label>
+            <div class="finder__field">
+              <svg class="finder__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M10.5 3a7.5 7.5 0 015.93 12.1l3.74 3.73-1.41 1.41-3.73-3.74A7.5 7.5 0 1110.5 3zm0 2a5.5 5.5 0 100 11 5.5 5.5 0 000-11z"/>
+              </svg>
+              <input
+                id="search"
+                type="search"
+                name="q"
+                placeholder="Name, title, email, phone, or room"
+                autocomplete="off"
+                spellcheck="false"
+              />
+              <button type="button" class="finder__clear" id="clear-search" hidden>Clear</button>
+            </div>
+          </div>
+
+          <div class="finder__meta">
+            <p class="finder__count" id="result-count" aria-live="polite">Loading directory…</p>
+            <div class="view-toggle" role="group" aria-label="Layout">
+              <button type="button" class="view-toggle__btn is-active" data-view="comfortable" aria-pressed="true">List</button>
+              <button type="button" class="view-toggle__btn" data-view="grid" aria-pressed="false">Grid</button>
+            </div>
+          </div>
+
+          <div class="dept-filters" id="dept-filters" role="toolbar" aria-label="Filter by department"></div>
+        </div>
+      </section>
+
+      <div class="directory-shell directory-shell--in-layout directory-shell--single">
+        <div id="jump-nav" class="visually-hidden" hidden></div>
+        <div id="directory" class="directory" tabindex="-1">
+          <p class="loading-state">Loading staff directory…</p>
+        </div>
+      </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>
+        Prototype redesign of the
+        <a href="https://www.utc.edu/library/about/directory">UTC Library Directory</a>
+        using UTC fonts and brand colors.
+      </p>
+      <p class="site-footer__fine">
+        University of Tennessee at Chattanooga · 615 McCallie Avenue · Chattanooga, TN 37403
+      </p>
+    </div>
+  </footer>
+
+  <script src="data.js" defer></script>
+  <script src="chrome.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
