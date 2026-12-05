@@ -13,7 +13,53 @@
 
   const page = document.body.dataset.page || "library";
   const activeNav = document.body.dataset.nav || page;
+  const section = document.body.dataset.section || activeNav;
   const showSidebar = document.body.dataset.sidebar !== "false";
+
+  const SIDEBARS = {
+    about: {
+      title: "About",
+      items: [
+        { href: "./hours.html", label: "Library Hours", page: "hours" },
+        { href: "./history.html", label: "Library History", page: "history" },
+        { href: "./maps.html", label: "Maps of the Library", page: "maps" },
+        { href: "./jobs.html", label: "Jobs", page: "jobs" },
+        { href: "./about.html", label: "About the Library", page: "about" },
+      ],
+    },
+    resources: {
+      title: "Find Resources",
+      items: [
+        { href: "./resources.html", label: "Find Resources Home", page: "resources" },
+        { href: "https://utc.primo.exlibrisgroup.com/discovery/search?vid=01UTC_INST:UTC", label: "Quick Search", external: true },
+        { href: "https://liblab.utc.edu/library/databases/", label: "Databases", external: true },
+        { href: "./research-guides.html", label: "Research Guides", page: "research-guides" },
+        { href: "https://scholar.utc.edu/", label: "UTC Scholar", external: true },
+        { href: "https://www.utc.edu/library/special-collections", label: "Special Collections", external: true },
+      ],
+    },
+    help: {
+      title: "Help",
+      items: [
+        { href: "./help.html", label: "Help Home", page: "help" },
+        { href: "./contact.html", label: "Ask a Librarian", page: "contact" },
+        { href: "./research-guides.html", label: "Research Guides", page: "research-guides" },
+        { href: "./tutorials.html", label: "Tutorials", page: "tutorials" },
+        { href: "./workshops.html", label: "Workshops", page: "workshops" },
+        { href: "./services.html#building", label: "Service Desks", page: "services" },
+      ],
+    },
+    services: {
+      title: "Services",
+      items: [
+        { href: "./services.html", label: "Services Home", page: "services" },
+        { href: "./services.html#students", label: "Students" },
+        { href: "./services.html#faculty", label: "Faculty and Staff" },
+        { href: "./services.html#building", label: "Building and Technology" },
+        { href: "./services.html#borrow", label: "Check Out & Renew" },
+      ],
+    },
+  };
 
   function escapeHtml(value) {
     return String(value || "")
@@ -52,24 +98,24 @@
           <button type="button" class="utc-libnav__mobile" id="utc-mobile-nav-toggle" aria-expanded="false" aria-controls="utc-libnav-list">Menu</button>
           <ul class="utc-libnav__list" id="utc-libnav-list">
             <li><a href="./library.html" class="${activeNav === "library" ? "is-active" : ""}">Library Home</a></li>
-            <li><a href="https://www.utc.edu/library/research" target="_blank" rel="noopener">Find Resources</a></li>
-            <li><a href="https://www.utc.edu/library/research/ask-a-librarian" target="_blank" rel="noopener">Help</a></li>
-            <li><a href="https://www.utc.edu/library/services" target="_blank" rel="noopener">Services</a></li>
-            <li><a href="./about.html" class="${activeNav === "about" || activeNav === "directory" || activeNav === "department" || activeNav === "profile" ? "is-active" : ""}">About</a></li>
+            <li><a href="./resources.html" class="${activeNav === "resources" ? "is-active" : ""}">Find Resources</a></li>
+            <li><a href="./help.html" class="${activeNav === "help" ? "is-active" : ""}">Help</a></li>
+            <li><a href="./services.html" class="${activeNav === "services" ? "is-active" : ""}">Services</a></li>
+            <li><a href="./about.html" class="${activeNav === "about" || ["directory","department","profile","hours","maps","history","jobs"].includes(page) ? "is-active" : ""}">About</a></li>
             <li class="has-dropdown">
               <button type="button" class="utc-libnav__dropdown-btn" aria-expanded="false">I am…</button>
               <ul class="utc-libnav__dropdown">
-                <li><a href="https://www.utc.edu/library" target="_blank" rel="noopener">a student</a></li>
-                <li><a href="https://www.utc.edu/library" target="_blank" rel="noopener">a faculty/staff member</a></li>
-                <li><a href="https://www.utc.edu/library" target="_blank" rel="noopener">a visitor/community member</a></li>
+                <li><a href="./students.html">a student</a></li>
+                <li><a href="./faculty.html">a faculty/staff member</a></li>
+                <li><a href="./visitors.html">a visitor/community member</a></li>
               </ul>
             </li>
             <li class="has-dropdown">
               <button type="button" class="utc-libnav__dropdown-btn" aria-expanded="false">Quick Links</button>
               <ul class="utc-libnav__dropdown">
-                <li><a href="https://www.utc.edu/library/about/hours" target="_blank" rel="noopener">Library Hours</a></li>
+                <li><a href="./hours.html">Library Hours</a></li>
                 <li><a href="./index.html">Directory</a></li>
-                <li><a href="https://www.utc.edu/library/research/ask-a-librarian" target="_blank" rel="noopener">Ask a Librarian</a></li>
+                <li><a href="./contact.html">Ask a Librarian</a></li>
                 <li><a href="mailto:library@utc.edu">Email the Library</a></li>
               </ul>
             </li>
@@ -79,10 +125,16 @@
     `;
   }
 
+  function sidebarLink(item) {
+    const isActive = item.page && page === item.page;
+    const external = item.external
+      ? ` target="_blank" rel="noopener"`
+      : "";
+    return `<li class="utc-side__item"><a href="${item.href}" class="${isActive ? "is-active" : ""}"${external}>${escapeHtml(item.label)}</a></li>`;
+  }
+
   function sidebarHtml(peopleByDept = {}) {
     const compactNav = window.matchMedia("(max-width: 1100px)").matches;
-    // Desktop: keep Directory open on About/Directory pages.
-    // Mobile: collapse Directory until the user taps the chevron.
     const directoryOpen =
       !compactNav &&
       (page === "directory" || page === "department" || page === "profile" || page === "about");
@@ -111,18 +163,11 @@
         </li>`;
     }).join("");
 
-    return `
-      <aside class="utc-sidebar" aria-label="About menu">
-        <button type="button" class="utc-sidebar__mobile-toggle" id="utc-sidebar-toggle" aria-expanded="false" aria-controls="utc-sidebar-panel">
-          <span>In this section</span>
-          <span class="utc-sidebar__mobile-toggle-icon" aria-hidden="true"></span>
-        </button>
-        <div class="utc-sidebar__panel" id="utc-sidebar-panel">
-          <div class="utc-sidebar__title">About</div>
-          <ul class="utc-side">
-            <li class="utc-side__item"><a href="https://www.utc.edu/library/about/hours" target="_blank" rel="noopener">Library Hours</a></li>
-            <li class="utc-side__item"><a href="https://www.utc.edu/library/about/history" target="_blank" rel="noopener">Library History</a></li>
-            <li class="utc-side__item"><a href="https://www.utc.edu/library/about/maps" target="_blank" rel="noopener">Maps of the Library</a></li>
+    const config = SIDEBARS[section] || SIDEBARS.about;
+    const baseItems = (config.items || []).map(sidebarLink).join("");
+    const directoryBlock =
+      section === "about"
+        ? `
             <li class="utc-side__item has-children ${directoryOpen ? "is-open" : ""}" data-root="directory">
               <div class="utc-side__row">
                 <a href="./index.html" class="${page === "directory" ? "is-active" : ""}">Directory</a>
@@ -134,7 +179,20 @@
                 <li class="utc-side__item"><a href="./index.html" class="${page === "directory" ? "is-active" : ""}">Library Directory</a></li>
                 ${deptItems}
               </ul>
-            </li>
+            </li>`
+        : "";
+
+    return `
+      <aside class="utc-sidebar" aria-label="${escapeHtml(config.title)} menu">
+        <button type="button" class="utc-sidebar__mobile-toggle" id="utc-sidebar-toggle" aria-expanded="false" aria-controls="utc-sidebar-panel">
+          <span>In this section</span>
+          <span class="utc-sidebar__mobile-toggle-icon" aria-hidden="true"></span>
+        </button>
+        <div class="utc-sidebar__panel" id="utc-sidebar-panel">
+          <div class="utc-sidebar__title">${escapeHtml(config.title)}</div>
+          <ul class="utc-side">
+            ${baseItems}
+            ${directoryBlock}
           </ul>
         </div>
       </aside>
@@ -143,7 +201,7 @@
 
   function helpHtml() {
     return `
-      <a class="need-help" href="https://www.utc.edu/library/research/ask-a-librarian" target="_blank" rel="noopener" aria-label="Need Help? Ask a Librarian">
+      <a class="need-help" href="./contact.html" aria-label="Need Help? Ask a Librarian">
         <span class="need-help__text">Need Help?</span>
       </a>
     `;
@@ -157,7 +215,7 @@
             <h2 class="site-footer__title">Library</h2>
           </div>
           <ul class="site-footer__contacts">
-            <li><a href="https://www.utc.edu/library/about/hours" target="_blank" rel="noopener">Library Hours</a></li>
+            <li><a href="./hours.html">Library Hours</a></li>
             <li><span>Dept 6456</span></li>
             <li>
               <a href="https://www.google.com/maps/place/UTC+Library/@35.0474378,-85.300106,15z" target="_blank" rel="noopener">600 Douglas Street</a>

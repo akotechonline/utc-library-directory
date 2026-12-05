@@ -1,41 +1,44 @@
 # UTC Library Directory Prototype
 
-A static front-end redesign of the [UTC Library Directory](https://www.utc.edu/library/about/directory) and related About pages. Built as a brand-faithful HTML/CSS/JS prototype using University of Tennessee at Chattanooga fonts and colors.
+A static front-end redesign of the [UTC Library](https://www.utc.edu/library) website — home, Find Resources, Help, Services, About, and related subpages — plus the staff directory. Built as a brand-faithful HTML/CSS/JS prototype using University of Tennessee at Chattanooga fonts and colors.
 
 ## Goals
 
 - Preserve UTC visual identity (Oswald / Raleway, navy `#112E51`, gold `#FDB736`)
-- Improve directory browse/search UX while keeping a Drupal-friendly structure
-- Provide linked staff profile and department pages with shared chrome (header, sidebar, footer, Need Help)
+- Cover the main Library site information architecture in a Drupal-friendly structure
+- Shared chrome across pages (header, section sidebars, footer, Need Help)
 
-## Pages
+## Site map
 
-| Page | File | Description |
-|------|------|-------------|
-| Library Home | `library.html` | Entry point into Library section |
-| About | `about.html` | Overview, quick links, mission, values |
-| Directory | `index.html` | Searchable staff directory with department filters |
-| Department | `department.html?slug=…` | Department roster |
-| Profile | `profile.html?id=…` | Individual staff profile |
+| Section | File(s) |
+|---------|---------|
+| Library Home | `library.html` |
+| Find Resources | `resources.html` |
+| Help | `help.html`, `contact.html`, `research-guides.html`, `tutorials.html`, `workshops.html` |
+| Services | `services.html` |
+| About | `about.html`, `hours.html`, `maps.html`, `history.html`, `jobs.html` |
+| Directory | `index.html`, `department.html`, `profile.html` |
+| Audiences | `students.html`, `faculty.html`, `visitors.html` |
+
+Top navigation and “I am…” / Quick Links point to these local pages. Some deep service links still open live UTC URLs where a full leaf page is not prototyped yet.
 
 ## Features
 
-- Shared site chrome injected by `chrome.js` (UTC header, About sidebar, footer, Need Help tab)
-- Client-side search and department filtering for staff
-- List / grid directory views
-- Breadcrumb navigation across Library → About → Directory → person
-- Responsive layout with mobile sidebar collapse
-- Footer matching the live UTC Library About structure (library contacts, campus links, legal strip)
+- Library home with brand hero, catalog search, assistance, hours, renovation spotlight, and section destinations
+- Section hubs with card grids matching live UTC content groupings
+- Hours tables for exam-week / special schedules
+- Searchable staff directory with department filters and profile pages
+- Shared chrome from `chrome.js` (nav, section sidebars, footer, Need Help)
 
 ## Stack
 
 - Static HTML, CSS, and vanilla JavaScript (no build step)
-- Staff data in `staff-data.json` (also embedded via `data.js` for local use)
+- Staff data in `staff-data.json` (also via `data.js`)
 - Google Fonts: Oswald + Raleway
 
 ## Local development
 
-Requires [Node.js](https://nodejs.org/) (for a simple static server).
+Requires [Node.js](https://nodejs.org/).
 
 ```bash
 npx --yes serve -l 8765 .
@@ -43,58 +46,27 @@ npx --yes serve -l 8765 .
 
 Then open:
 
+- Home: http://127.0.0.1:8765/library.html
 - Directory: http://127.0.0.1:8765/
 - About: http://127.0.0.1:8765/about.html
-- Library: http://127.0.0.1:8765/library.html
-
-Example profile deep link:
-
-```text
-http://127.0.0.1:8765/profile.html?id=tim-gritten
-```
-
-## Project structure
-
-```text
-.
-├── about.html          # About the UTC Library
-├── library.html        # Library landing
-├── index.html          # Staff directory
-├── department.html     # Department view
-├── profile.html        # Staff profile view
-├── styles.css          # Shared styles / brand tokens
-├── chrome.js           # Header, sidebar, footer, help tab
-├── app.js              # Directory search / filter / render
-├── department.js       # Department page logic
-├── profile.js          # Profile page logic
-├── data.js             # Embedded staff dataset helper
-├── staff-data.json     # Source staff JSON
-└── staff-data.min.json # Minified staff JSON
-```
+- Find Resources: http://127.0.0.1:8765/resources.html
+- Help: http://127.0.0.1:8765/help.html
+- Services: http://127.0.0.1:8765/services.html
 
 ## Brand tokens
 
-Defined in `styles.css`:
-
 | Token | Value | Use |
 |-------|-------|-----|
-| `--utc-blue` | `#112e51` | Primary brand / headers / buttons |
-| `--utc-gold` | `#fdb736` | Accents, CTAs, underlines |
+| `--utc-blue` | `#112e51` | Primary brand |
+| `--utc-gold` | `#fdb736` | Accents / CTAs |
 | `--utc-ltblue` | `#e7eaee` | Light surfaces |
 | `--font-display` | Oswald | Headings |
-| `--font-body` | Raleway | Body copy |
+| `--font-body` | Raleway | Body |
 
 ## Drupal notes
 
-This prototype is intentionally close to patterns that map well to Drupal:
-
-- Directory filters ≈ Views with exposed filters / taxonomy
-- Staff cards / profiles ≈ content types + fields
-- Shared chrome ≈ theme regions / blocks
-- About tiles and footer ≈ block layout / menus
-
-No Drupal theme or module code is included here; this repo is the UX/UI reference.
+Hub pages map cleanly to Drupal menus + Views/blocks; directory filters ≈ exposed Views filters; shared chrome ≈ theme regions. This repo is the UX/UI reference, not a Drupal theme.
 
 ## License / attribution
 
-Prototype for University of Tennessee at Chattanooga Library UX exploration. Staff data and branding belong to UTC. Not an official UTC production site.
+Prototype for UTC Library UX exploration. Staff data and branding belong to UTC. Not an official production site.

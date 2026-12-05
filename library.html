@@ -3,83 +3,390 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>UTC Library | University of Tennessee at Chattanooga</title>
-  <meta name="description" content="UTC Library home — research help, hours, and services for the UTC community." />
+  <title>UTC Library Home | University of Tennessee at Chattanooga</title>
+  <meta name="description" content="UTC Library — research help, collections, spaces, and services for the UTC community." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="page-content" data-page="library" data-nav="library" data-sidebar="false">
+<body class="page-home" data-page="library" data-nav="library" data-sidebar="false">
   <a class="skip-link" href="#main">Skip to content</a>
   <header id="site-header" class="site-chrome-header"></header>
 
   <main id="main">
-    <section class="content-hero">
-      <div class="content-hero__inner">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <span aria-current="page">Library</span>
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="home-hero__media">
+        <img
+          src="./images/utc-library-hero.jpg"
+          alt="Exterior of the University of Tennessee at Chattanooga Library with glass façade, white columns, and trees along the sidewalk"
+          width="1600"
+          height="1064"
+          decoding="async"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="home-hero__inner">
+        <div class="home-hero__panel">
+        <p class="home-hero__brand">UTC Library</p>
+        <h1 id="home-title">Discover. Create. Share.</h1>
+        <p class="home-hero__lede">Collections, research help, and campus spaces for students, faculty, staff, alumni, and the community.</p>
+
+        <form
+          class="home-search"
+          action="https://utc.primo.exlibrisgroup.com/discovery/search"
+          method="get"
+          role="search"
+          aria-labelledby="home-search-label"
+        >
+          <input type="hidden" name="vid" value="01UTC_INST:UTC" />
+          <input type="hidden" name="tab" value="Everything" />
+          <input type="hidden" name="search_scope" value="MyInst_and_CI" />
+          <div class="home-search__row">
+            <label id="home-search-label" class="visually-hidden" for="home-q">Quick search books, articles, movies, and more</label>
+            <input
+              id="home-q"
+              name="query"
+              type="search"
+              placeholder="Search books, articles, movies, and more…"
+              autocomplete="off"
+              aria-describedby="home-search-tips"
+            />
+            <button class="btn btn--gold" type="submit">
+              <span class="visually-hidden">Submit search</span>
+              <span aria-hidden="true">Search</span>
+            </button>
+            <a class="home-search__help" href="./help.html" aria-label="Search help">
+              <span aria-hidden="true">?</span>
+            </a>
+          </div>
+          <p id="home-search-tips" class="home-search__tips">
+            <a href="https://utc.primo.exlibrisgroup.com/discovery/search?vid=01UTC_INST:UTC&mode=advanced" target="_blank" rel="noopener">Advanced Search<span class="visually-hidden"> (opens in new window)</span></a>
+            <span aria-hidden="true">·</span>
+            <a href="https://utc.primo.exlibrisgroup.com/discovery/jsearch?vid=01UTC_INST:UTC" target="_blank" rel="noopener">Journals<span class="visually-hidden"> (opens in new window)</span></a>
+            <span aria-hidden="true">·</span>
+            <a href="https://scholar.google.com/" target="_blank" rel="noopener">Search Google Scholar<span class="visually-hidden"> (opens in new window)</span></a>
+          </p>
+        </form>
+
+        <nav class="home-tools" aria-label="Popular research tools">
+          <a class="home-tool" href="https://liblab.utc.edu/library/databases/" target="_blank" rel="noopener">Databases<span class="visually-hidden"> (opens in new window)</span></a>
+          <a class="home-tool" href="./research-guides.html">Research Guides</a>
+          <a class="home-tool" href="https://www.utc.edu/library/services/course-reserves" target="_blank" rel="noopener">Course Reserves<span class="visually-hidden"> (opens in new window)</span></a>
+          <a class="home-tool" href="https://www.utc.edu/library/services/interlibrary-loan" target="_blank" rel="noopener">Interlibrary Loan<span class="visually-hidden"> (opens in new window)</span></a>
+          <a class="home-tool" href="https://utc.primo.exlibrisgroup.com/discovery/account?vid=01UTC_INST:UTC" target="_blank" rel="noopener">Library Account<span class="visually-hidden"> (opens in new window)</span></a>
         </nav>
-        <p class="eyebrow">University of Tennessee at Chattanooga</p>
-        <h1>Library</h1>
-        <p class="lede">Research help, collections, spaces, and services for students, faculty, staff, alumni, and the community.</p>
+
+        <div class="home-hero__links">
+          <a href="./resources.html">Find Resources</a>
+          <a href="./hours.html">Today’s Hours</a>
+          <a href="./contact.html">Ask a Librarian</a>
+        </div>
+        </div>
       </div>
     </section>
 
-    <div class="content-shell">
-      <section class="profile-panel" aria-labelledby="assist-heading">
-        <h2 id="assist-heading">Assistance</h2>
-        <div class="link-cards">
-          <a class="link-card" href="https://www.utc.edu/library/research/ask-a-librarian" target="_blank" rel="noopener">
-            <span class="link-card__label">Ask a Librarian</span>
-            <span class="link-card__text">Get research help online or in person.</span>
+    <div class="home-shell">
+      <section class="home-triad" aria-label="Quick links, assistance, and today’s hours">
+        <section class="home-panel" aria-labelledby="quick-heading">
+          <h2 id="quick-heading">Quick Links</h2>
+          <ul class="home-quick">
+            <li>
+              <a href="https://www.utc.edu/library/services/study-rooms" target="_blank" rel="noopener">
+                <span class="home-quick__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M6 3h9a2 2 0 012 2v16l-5.5-2.5L6 21V5a2 2 0 012-2z"/></svg>
+                </span>
+                Book a Room
+                <span class="visually-hidden"> (opens in new window)</span>
+              </a>
+            </li>
+            <li>
+              <a href="./contact.html">
+                <span class="home-quick__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M7 3h10v2H7V3zm-2 4h14a2 2 0 012 2v11H3V9a2 2 0 012-2zm2 3v2h4v-2H7zm6 0v2h4v-2h-4zM7 14v2h10v-2H7z"/></svg>
+                </span>
+                Schedule an Appointment
+              </a>
+            </li>
+            <li>
+              <a href="https://www.utc.edu/library/services/borrow-return" target="_blank" rel="noopener">
+                <span class="home-quick__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M4 5h7a3 3 0 013 3v11l-4-1.5L6 19V8a1 1 0 00-1-1H4V5zm9 0h7v2h-1a1 1 0 00-1 1v11l-4-1.5V8a3 3 0 01.4-1.5H13V5z"/></svg>
+                </span>
+                Borrow Materials
+                <span class="visually-hidden"> (opens in new window)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.utc.edu/library/services/printing" target="_blank" rel="noopener">
+                <span class="home-quick__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M7 3h10v5H7V3zm-3 7h16a2 2 0 012 2v5h-4v4H7v-4H3v-5a2 2 0 012-2zm3 7h8v2H7v-2z"/></svg>
+                </span>
+                Print in the Library
+                <span class="visually-hidden"> (opens in new window)</span>
+              </a>
+            </li>
+            <li>
+              <a href="./hours.html">
+                <span class="home-quick__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 5v5.2l3.5 2.1-.8 1.3L11 13V7h2z"/></svg>
+                </span>
+                Library Hours
+              </a>
+            </li>
+            <li>
+              <a href="https://www.utc.edu/library/services/chattanooga-passport" target="_blank" rel="noopener">
+                <span class="home-quick__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 017-7zm0 4.5A2.5 2.5 0 1014.5 9 2.5 2.5 0 0012 6.5z"/></svg>
+                </span>
+                Chattanooga Passport
+                <span class="visually-hidden"> (opens in new window)</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="home-assist home-assist--panel" aria-labelledby="assist-heading">
+          <div class="home-assist__intro">
+            <h2 id="assist-heading">Assistance</h2>
+            <p>Get help from a librarian — online, by phone, text, or email.</p>
+          </div>
+          <ul class="home-assist-list">
+            <li><a href="./contact.html">Ask a Librarian</a></li>
+            <li><a href="tel:423-425-4501">Call (423) 425-4501</a></li>
+            <li><a href="sms:423-454-4333">Text (423) 454-4333</a></li>
+            <li><a href="mailto:library@utc.edu">library@utc.edu</a></li>
+            <li>
+              <a href="https://www.utc.edu/library/research/ask-a-librarian" target="_blank" rel="noopener">
+                Submit a contact form
+                <span class="visually-hidden"> (opens in new window)</span>
+              </a>
+            </li>
+          </ul>
+          <a class="btn btn--gold" href="./help.html">More Help Options</a>
+        </section>
+
+        <section class="home-panel home-panel--hours" aria-labelledby="hours-heading">
+          <p class="eyebrow eyebrow--ink">Today</p>
+          <h2 id="hours-heading">Today’s Hours</h2>
+          <table class="home-hours-table">
+            <caption class="visually-hidden">UTC Library service hours for today</caption>
+            <tbody>
+              <tr>
+                <th scope="row">UTC Library Building</th>
+                <td>9:00 am – 8:00 pm</td>
+              </tr>
+              <tr>
+                <th scope="row">24/5 (Overnight)</th>
+                <td>Closed</td>
+              </tr>
+              <tr>
+                <th scope="row">Research Services</th>
+                <td>12:00 pm – 5:00 pm</td>
+              </tr>
+              <tr>
+                <th scope="row">Studio</th>
+                <td>11:00 am – 5:00 pm</td>
+              </tr>
+              <tr>
+                <th scope="row">Writing and Communication Center</th>
+                <td>Closed</td>
+              </tr>
+              <tr>
+                <th scope="row">Special Collections</th>
+                <td>Closed</td>
+              </tr>
+            </tbody>
+          </table>
+          <a class="btn" href="./hours.html">All Hours</a>
+        </section>
+      </section>
+
+      <section class="home-depts" aria-labelledby="depts-heading">
+        <div class="section-heading section-heading--on-blue">
+          <h2 id="depts-heading">Services by Department</h2>
+          <p>Connect with specialized Library units.</p>
+        </div>
+        <div class="home-depts__grid" role="list">
+          <a class="home-dept" role="listitem" href="https://www.utc.edu/library/writing-and-communication-center" target="_blank" rel="noopener">Writing Center<span class="visually-hidden"> (opens in new window)</span></a>
+          <a class="home-dept" role="listitem" href="./department.html?slug=research-services">Research Services</a>
+          <a class="home-dept" role="listitem" href="./department.html?slug=studio">Studio</a>
+          <a class="home-dept" role="listitem" href="./department.html?slug=special-collections">Special Collections</a>
+          <a class="home-dept" role="listitem" href="./department.html?slug=acquisitions-and-content-management">Acquisitions and Content Management</a>
+          <a class="home-dept" role="listitem" href="./help.html">Service Desks</a>
+        </div>
+      </section>
+
+      <section class="home-news" aria-labelledby="news-heading">
+        <div class="section-heading">
+          <h2 id="news-heading">News &amp; highlights</h2>
+          <p>Updates, collections, and ways to get personalized help.</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card">
+            <a class="news-card__media" href="./maps.html">
+              <img
+                src="./images/renovation.jpg"
+                alt="Hand tools and paint color swatches laid out for a library renovation project"
+                width="640"
+                height="400"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="news-card__body">
+              <h3><a href="./maps.html">Library Renovation Going on Now</a></h3>
+              <p>Space improvements are underway. Check maps and hours before you visit so you can still access the services you need.</p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <a class="news-card__media" href="https://www.utc.edu/library" target="_blank" rel="noopener">
+              <img
+                src="./images/libby.png"
+                alt="Promotional graphic for the Libby app with headphones and the word Listen"
+                width="640"
+                height="400"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="news-card__body">
+              <h3>
+                <a href="https://www.utc.edu/library" target="_blank" rel="noopener">
+                  What’s New on Libby?
+                  <span class="visually-hidden"> (opens in new window)</span>
+                </a>
+              </h3>
+              <p>Borrow popular e-books and audiobooks with Libby. Check this month’s new titles and start reading on your phone or tablet.</p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <a class="news-card__media" href="./contact.html">
+              <img
+                src="./images/one-on-one.jpg"
+                alt="Close-up of a person reading a printed scholarly article"
+                width="640"
+                height="400"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="news-card__body">
+              <h3><a href="./contact.html">Get 1-on-1 Help</a></h3>
+              <p>Schedule a consultation for research, writing, or multimedia projects — tailored support when you need it most.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="home-assist" aria-labelledby="assist-cards-heading">
+        <div class="home-assist__intro">
+          <h2 id="assist-cards-heading">Assistance at a glance</h2>
+          <p>Get help from a librarian — online, by phone, text, or email.</p>
+        </div>
+        <div class="home-assist__grid">
+          <a class="home-assist__card" href="./contact.html">
+            <span class="home-assist__label">Ask a Librarian</span>
+            <span class="home-assist__text">Chat, appointments, and research help</span>
           </a>
-          <a class="link-card" href="tel:423-425-4501">
-            <span class="link-card__label">Call</span>
-            <span class="link-card__text">(423) 425-4501</span>
+          <a class="home-assist__card" href="tel:423-425-4501">
+            <span class="home-assist__label">Call</span>
+            <span class="home-assist__text">(423) 425-4501</span>
           </a>
-          <a class="link-card" href="sms:423-454-4333">
-            <span class="link-card__label">Text</span>
-            <span class="link-card__text">(423) 454-4333</span>
+          <a class="home-assist__card" href="sms:423-454-4333">
+            <span class="home-assist__label">Text</span>
+            <span class="home-assist__text">(423) 454-4333</span>
           </a>
-          <a class="link-card" href="mailto:library@utc.edu">
-            <span class="link-card__label">Email</span>
-            <span class="link-card__text">library@utc.edu</span>
+          <a class="home-assist__card" href="mailto:library@utc.edu">
+            <span class="home-assist__label">Email</span>
+            <span class="home-assist__text">library@utc.edu</span>
           </a>
         </div>
       </section>
 
-      <section class="profile-panel" aria-labelledby="explore-heading">
-        <h2 id="explore-heading">Explore</h2>
-        <div class="link-cards">
-          <a class="link-card" href="./about.html">
-            <span class="link-card__label">About</span>
-            <span class="link-card__text">Mission, values, and what the Library offers.</span>
+      <section class="home-split" aria-labelledby="feature-heading">
+        <article class="home-panel home-panel--hours">
+          <p class="eyebrow eyebrow--ink">Plan your visit</p>
+          <h2 id="feature-heading">Library Hours</h2>
+          <p class="home-hours__today"><strong>Saturday</strong> · 9:00 am – 8:00 pm</p>
+          <ul class="home-hours__list">
+            <li><span>Research Services</span><span>Noon – 5:00 pm</span></li>
+            <li><span>Studio</span><span>11:00 am – 5:00 pm</span></li>
+            <li><span>Writing &amp; Communication</span><span>Closed</span></li>
+            <li><span>Special Collections</span><span>Closed</span></li>
+          </ul>
+          <a class="btn" href="./hours.html">Full Hours Schedule</a>
+        </article>
+
+        <article class="home-panel home-panel--feature">
+          <div class="home-feature__media">
+            <img
+              src="./images/renovation.jpg"
+              alt="Pliers, screwdriver, paint brushes, and color swatches arranged for library renovation work"
+              width="720"
+              height="480"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="home-feature__copy">
+            <p class="eyebrow eyebrow--ink">Campus Update</p>
+            <h2>Library Renovation Going on Now</h2>
+            <p>Improvements are underway to keep spaces welcoming and ready for research, study, and collaboration. Check hours and maps before you visit.</p>
+            <div class="home-feature__actions">
+              <a class="btn" href="./maps.html">Maps</a>
+              <a class="btn btn--ghost" href="./hours.html">Hours</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="home-destinations" aria-labelledby="explore-heading">
+        <div class="section-heading">
+          <h2 id="explore-heading">Explore the Library</h2>
+          <p>Jump into the main areas of the site.</p>
+        </div>
+        <div class="destination-grid">
+          <a class="destination-card" href="./resources.html">
+            <span class="destination-card__label">Find Resources</span>
+            <span class="destination-card__text">Catalog, databases, guides, journals, and UTC Scholar.</span>
           </a>
-          <a class="link-card" href="./index.html">
-            <span class="link-card__label">Directory</span>
-            <span class="link-card__text">Find Library faculty and staff by name or department.</span>
+          <a class="destination-card" href="./help.html">
+            <span class="destination-card__label">Help</span>
+            <span class="destination-card__text">Guides, tutorials, workshops, citations, and desks.</span>
           </a>
-          <a class="link-card" href="https://www.utc.edu/library/about/hours" target="_blank" rel="noopener">
-            <span class="link-card__label">Hours</span>
-            <span class="link-card__text">Today’s open hours and building schedule.</span>
+          <a class="destination-card" href="./services.html">
+            <span class="destination-card__label">Services</span>
+            <span class="destination-card__text">Study rooms, equipment, borrowing, and faculty support.</span>
           </a>
-          <a class="link-card" href="https://www.google.com/maps/place/UTC+Library/@35.0474378,-85.300106,15z" target="_blank" rel="noopener">
-            <span class="link-card__label">Visit</span>
-            <span class="link-card__text">600 Douglas Street · Dept 6456</span>
+          <a class="destination-card" href="./about.html">
+            <span class="destination-card__label">About</span>
+            <span class="destination-card__text">Mission, values, directory, hours, maps, and history.</span>
           </a>
         </div>
       </section>
 
-      <section class="profile-panel" aria-labelledby="contact-heading">
-        <h2 id="contact-heading">Library</h2>
-        <ul class="info-list">
-          <li><a href="https://www.utc.edu/library/about/hours" target="_blank" rel="noopener">Library Hours</a></li>
-          <li>Dept 6456</li>
-          <li><a href="https://www.google.com/maps/place/UTC+Library/@35.0474378,-85.300106,15z" target="_blank" rel="noopener">600 Douglas Street</a></li>
-          <li><a href="tel:423-425-4501">423-425-4501</a></li>
-          <li><a href="mailto:library@utc.edu">library@utc.edu</a></li>
-        </ul>
+      <section class="home-audiences" aria-labelledby="audience-heading">
+        <div class="section-heading">
+          <h2 id="audience-heading">I am…</h2>
+          <p>Start with pathways tailored to how you use the Library.</p>
+        </div>
+        <div class="audience-grid">
+          <a class="audience-card" href="./students.html">
+            <strong>a student</strong>
+            <span>Appointments, study rooms, workshops, and reserves.</span>
+          </a>
+          <a class="audience-card" href="./faculty.html">
+            <strong>a faculty/staff member</strong>
+            <span>Course reserves, liaisons, scholarly communications.</span>
+          </a>
+          <a class="audience-card" href="./visitors.html">
+            <strong>a visitor/community member</strong>
+            <span>Hours, maps, courtesy cards, and public services.</span>
+          </a>
+        </div>
       </section>
     </div>
   </main>

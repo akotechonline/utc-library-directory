@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>- UTC Blogs</title>
+	<link rel="canonical" href="https://blog.utc.edu/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="- UTC Blogs" />
+	<meta property="og:description" content="Stay up to date with the happenings on campus and around Chattanooga. Find updates about UTC&#8217;s campus news, special interest stories, department updates and student spotlights! Read more about our Mocs experiences. Campus Updates Center for Global Education Center for Regional Economic Research College of Arts &amp; Sciences: Communication Gary W. Rollins College of Business&hellip; Continue Reading" />
+	<meta property="og:url" content="https://blog.utc.edu/" />
+	<meta property="og:site_name" content="UTC Blogs" />
+	<meta property="article:modified_time" content="2026-01-23T19:54:24+00:00" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/blog.utc.edu\/","url":"https:\/\/blog.utc.edu\/","name":"- UTC Blogs","isPartOf":{"@id":"https:\/\/blog.utc.edu\/#website"},"datePublished":"2009-12-01T14:56:34+00:00","dateModified":"2026-01-23T19:54:24+00:00","breadcrumb":{"@id":"https:\/\/blog.utc.edu\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/blog.utc.edu\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/blog.utc.edu\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https:\/\/blog.utc.edu\/#website","url":"https:\/\/blog.utc.edu\/","name":"UTC Blogs","description":"Just another WordPress multisite","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/blog.utc.edu\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//kit.fontawesome.com' />
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="UTC Blogs &raquo; Feed" href="https://blog.utc.edu/feed/" />
+<link rel="alternate" type="application/rss+xml" title="UTC Blogs &raquo; Comments Feed" href="https://blog.utc.edu/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="UTC Blogs &raquo;  Comments Feed" href="https://blog.utc.edu/utc-blogs/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://blog.utc.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.utc.edu%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://blog.utc.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.utc.edu%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--theme-primary: #112e51;--wp--preset--color--theme-secondary: #fdb736;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 14px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 22px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--normal: 18px;--wp--preset--font-size--larger: 26px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-primary-color{color: var(--wp--preset--color--theme-primary) !important;}.has-theme-secondary-color{color: var(--wp--preset--color--theme-secondary) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-primary-background-color{background-color: var(--wp--preset--color--theme-primary) !important;}.has-theme-secondary-background-color{background-color: var(--wp--preset--color--theme-secondary) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-primary-border-color{border-color: var(--wp--preset--color--theme-primary) !important;}.has-theme-secondary-border-color{border-color: var(--wp--preset--color--theme-secondary) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-normal-font-size{font-size: var(--wp--preset--font-size--normal) !important;}.has-larger-font-size{font-size: var(--wp--preset--font-size--larger) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='netsposts_css-css' href='https://blog.utc.edu/app/plugins/network-posts-extended/css/net_posts_extended.css?ver=1.0.0' media='all' />
+<link rel='stylesheet' id='netsposts_star_css-css' href='https://blog.utc.edu/app/plugins/network-posts-extended/css/fontawesome-stars.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='utc-tailwind-genesis-css' href='https://blog.utc.edu/app/themes/utc-tailwind-genesis-theme/dist/style.css?ver=1796243236' media='all' />
+<link rel='stylesheet' id='utc-tailwind-genesis-fonts-css' href='//fonts.googleapis.com/css?family=Exo:400,400i,700,700i|Open+Sans:400,400i,700,700i&#038;display=swap&#038;ver=2.13' media='all' />
+<link rel='stylesheet' id='utc-tailwind-genesis-icons-css' href='https://blog.utc.edu/app/themes/utc-tailwind-genesis-theme/lib/css/ionicons.min.css?ver=2.13' media='all' />
+<link rel='stylesheet' id='google-raleway-css' href='https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&#038;display=swap&#038;ver=7.1.5' media='all' />
+<link rel='stylesheet' id='google-oswald-css' href='https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&#038;display=swap&#038;ver=7.1.5' media='all' />
+<link rel='stylesheet' id='utc-tailwind-genesis-compiled-css' href='https://blog.utc.edu/app/themes/utc-tailwind-genesis-theme/dist/style.css?ver=1796243236' media='all' />
+<link rel='stylesheet' id='utc-tailwind-genesis-gutenberg-css' href='https://blog.utc.edu/app/themes/utc-tailwind-genesis-theme/lib/gutenberg/front-end.css?ver=2.13' media='all' />
+<style id="utc-tailwind-genesis-gutenberg-inline-css">
+.gb-block-post-grid .gb-block-post-grid-byline a:focus,
+.gb-block-post-grid .gb-block-post-grid-byline a:hover,
+.gb-block-post-grid header .gb-block-post-grid-title a:focus,
+.gb-block-post-grid header .gb-block-post-grid-title a:hover {
+	color: #112e51;
+}
+
+.site-container .is-style-angled-underlay::before,
+.site-container .is-style-overlay .gb-block-post-grid-image,
+.site-container .wp-block-quote.is-style-quote-underlay::after,
+.site-container .wp-block-quote.is-style-quote-underlay p::after,
+.site-container .wp-block-button .wp-block-button__link {
+	background-color: #fdb736;
+}
+
+.wp-block-button .wp-block-button__link:not(.has-background),
+.wp-block-button .wp-block-button__link:not(.has-background):focus,
+.wp-block-button .wp-block-button__link:not(.has-background):hover {
+	color: #222222;
+}
+
+.site-container .wp-block-button.is-style-outline .wp-block-button__link {
+	color: #fdb736;
+}
+
+.site-container .wp-block-button.is-style-outline .wp-block-button__link:focus,
+.site-container .wp-block-button.is-style-outline .wp-block-button__link:hover {
+	color: #ffda59;
+}
+
+.site-container .gb-block-post-grid a.gb-block-post-grid-more-link:focus,
+.site-container .gb-block-post-grid a.gb-block-post-grid-more-link:hover,
+.site-container figure.is-style-caption-overlay.wp-block-image,
+.site-container .is-style-caption-overlay.wp-block-image figcaption,
+.site-container .is-style-caption-overlay figure:not(.is-style-caption-overlay),
+.site-container .wp-block-pullquote.is-style-solid-color {
+	background-color: #112e51;
+}
+
+.site-container .gb-block-post-grid a.gb-block-post-grid-more-link:focus,
+.site-container .gb-block-post-grid a.gb-block-post-grid-more-link:hover,
+.site-container .is-style-caption-overlay.wp-block-image figcaption,
+.site-container .is-style-caption-overlay.wp-block-image figcaption a,
+.site-container .wp-block-pullquote.is-style-solid-color {
+	color: #ffffff;
+}
+
+.has-theme-primary-background-color,
+.has-theme-primary-background-color.wp-block-button__link:focus,
+.has-theme-primary-background-color.wp-block-button__link:hover,
+.has-theme-primary-background-color.wp-block-button__link:visited,
+.has-theme-primary-background-color.wp-block-pullquote.is-style-solid-color {
+	color: #ffffff;
+}
+
+.has-theme-secondary-background-color,
+.has-theme-secondary-background-color.wp-block-button__link:focus,
+.has-theme-secondary-background-color.wp-block-button__link:hover,
+.has-theme-secondary-background-color.wp-block-button__link:visited,
+.has-theme-secondary-background-color.wp-block-pullquote.is-style-solid-color,
+.is-style-overlay .has-post-thumbnail .gb-block-post-grid-title,
+.is-style-overlay .has-post-thumbnail .gb-block-post-grid-title a,
+.is-style-overlay .has-post-thumbnail .gb-block-post-grid-title a:focus,
+.is-style-overlay .has-post-thumbnail .gb-block-post-grid-title a:hover {
+	color: #222222;
+}		.site-container .has-small-font-size {
+			font-size: 14px;
+		}		.site-container .has-normal-font-size {
+			font-size: 18px;
+		}		.site-container .has-large-font-size {
+			font-size: 22px;
+		}		.site-container .has-larger-font-size {
+			font-size: 26px;
+		}		.site-container .has-theme-primary-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-primary-color,
+		.site-container .wp-block-button.is-style-outline .wp-block-button__link.has-theme-primary-color {
+			color: #112e51;
+		}
+
+		.site-container .has-theme-primary-background-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-primary-background-color,
+		.site-container .wp-block-pullquote.is-style-solid-color.has-theme-primary-background-color {
+			background-color: #112e51;
+		}		.site-container .has-theme-secondary-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-secondary-color,
+		.site-container .wp-block-button.is-style-outline .wp-block-button__link.has-theme-secondary-color {
+			color: #fdb736;
+		}
+
+		.site-container .has-theme-secondary-background-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-secondary-background-color,
+		.site-container .wp-block-pullquote.is-style-solid-color.has-theme-secondary-background-color {
+			background-color: #fdb736;
+		}
+/*# sourceURL=utc-tailwind-genesis-gutenberg-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-paragraph-css' href='https://blog.utc.edu/wp/wp-includes/blocks/paragraph/style.min.css?ver=7.1.5' media='all' />
+<style id="wp-block-paragraph-inline-css">
+p.is-style-highlight-text { font-family: Open Sans, Helvetica, Arial, sans-serif; font-weight: 400; letter-spacing: -1px; line-height: 1.6; }
+.is-style-capital-text, .editor-styles-wrapper .is-style-capital-text { font-family: Open Sans, sans-serif; font-size: 18px; text-transform: uppercase; letter-spacing: 1px;}
+/*# sourceURL=wp-block-paragraph-inline-css */
+</style>
+<script id="jquery-core-js" src="https://blog.utc.edu/wp/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="jquery-migrate-js" src="https://blog.utc.edu/wp/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="fontawesome-kit-js" src="https://kit.fontawesome.com/6cef20ef42.js?ver=7.1.5" type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+
+<!-- Google tag (gtag.js) snippet added by Site Kit -->
+<!-- Google Analytics snippet added by Site Kit -->
+<script id="google_gtagjs-js" src="https://www.googletagmanager.com/gtag/js?id=GT-K466MT75" async type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="google_gtagjs-js-after" type="ae3a18e39ffe964ae8b7ee76-text/javascript">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["blog.utc.edu"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "GT-K466MT75");
+ window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit", ...( data && data.user_data ? {"developer_id.dZjRkOT":true} : {} ) } ); }; 
+//# sourceURL=google_gtagjs-js-after
+</script>
+<link rel="https://api.w.org/" href="https://blog.utc.edu/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://blog.utc.edu/wp-json/wp/v2/pages/42" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://blog.utc.edu/wp/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel='shortlink' href='https://blog.utc.edu/' />
+<meta name="generator" content="Site Kit by Google 1.193.0" />		<script type="ae3a18e39ffe964ae8b7ee76-text/javascript">
+			(function(c, l, a, r, i, t, y) {
+				c[a] = c[a] || function() {
+					(c[a].q = c[a].q || []).push(arguments)
+				};
+				t = l.createElement(r);
+				t.async = 1;
+				t.src = "https://www.clarity.ms/tag/" + i + "?ref=wordpress";
+				y = l.getElementsByTagName(r)[0];
+				y.parentNode.insertBefore(t, y);
+			})(window, document, "clarity", "script", "t504nctec4");
+		</script>
+	<link rel="icon" href="https://blog.utc.edu/app/themes/utc-tailwind-genesis-theme/images/favicon.ico" />
+<link rel="pingback" href="https://blog.utc.edu/wp/xmlrpc.php" />
+<style id="wp-custom-css">
+p.blog-subhead {
+  border-top: 3px solid #112e51;
+  padding-top: 24px;
+  margin-bottom: 0;
+  margin-top: 24px;
+}
+p.blog-subhead a {
+  font-family: "Oswald", sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.blog-anchor-list {
+	display:flex;
+	gap:24px;
+}
+
+@media (max-width:460px) {
+.blog-anchor-list {
+	display:block;
+}
+}
+
+.site-index li.site {
+    border-bottom: 1px solid #ddd;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 12px;
+    transition: all 0.4s ease-in-out;
+}
+img.site-index-site-icon,
+em.site-index-site-tagline {
+    display: none;
+}
+.sidebar-primary .textwidget .site-index a {
+    font-style: normal !important;
+    color: #112e51;
+}
+.sidebar-primary .textwidget .site-index a strong {
+font-weight: 400;
+}
+
+/*Updated mobile menu 4/27/26*/
+
+/*Hide the mobile menu until page loads*/
+@media only screen and (max-width: 1291px) {
+  ul#menu-main-menu,
+  .widget-area.header-widget-area   {
+    display: none;
+  }
+	.js ul#menu-main-menu,
+	.js	.widget-area.header-widget-area 
+	{
+    display: block;
+  }
+	.js #genesis-mobile-nav-primary   {
+    padding-top: 0.75rem;
+    height: 100%;
+		min-height:64px;
+  }
+}
+/*Hide the mobile menu until page loads*/
+@media only screen and (max-width: 670px) {
+	.site-header > .wrap {
+        width: 100%;
+    }
+	.nav-primary.genesis-nav-menu,
+    #menu-main-menu {
+        margin-top: 0px!important;
+  }
+	#menu-item-80 ul.sub-menu.level-2 {
+    height: 305px !important;
+  }
+	#menu-item-68 ul.sub-menu.level-2 {
+    height: 850px !important;
+  }
+}
+</style>
+</head>
+<body class="home wp-singular page-template-default page page-id-42 wp-embed-responsive wp-theme-genesis wp-child-theme-utc-tailwind-genesis-theme sidebar-content genesis-breadcrumbs-hidden first-paragraph-true content-type-page"><a href="#0" class="to-top" title="Back To Top"><i class="fa fa-angle-up fa-5x"></i></a><div class="site-container"><ul class="genesis-skip-link"><li><a href="#genesis-nav-primary" class="screen-reader-shortcut"> Skip to primary navigation</a></li><li><a href="#genesis-content" class="screen-reader-shortcut"> Skip to main content</a></li><li><a href="#genesis-sidebar-primary" class="screen-reader-shortcut"> Skip to primary sidebar</a></li></ul><header class="site-header"><div class="wrap"><div class="header-first-row"><div class="title-area"><a href="https://www.utc.edu" class="logo-link" rel="home"><svg width="320px" height="47px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+            viewBox="0 0 350 50" style="enable-background:new 0 0 320 47;" xml:space="preserve">
+       <style type="text/css">
+           .st0{fill:#112E51;}
+           .st1{fill:#FFFFFF;}
+           .st2{fill:#FDB736;}
+       </style>
+       <title>Go to www.utc.edu</title>
+       <g>
+			<path class="st0" d="M60.5,12.2c0.1,1.3,0.1,1.5,0.4,2c0.3,0.5,0.8,0.7,1.5,0.7c0.3,0,0.3,0.1,0.3,0.3c0,0.2-0.1,0.2-0.3,0.2
+				c-0.1,0-0.1,0-0.8-0.1c-1.1-0.1-1.1-0.1-1.4-0.1c-0.4,0-0.5,0-1.6,0.1l-1.1,0.1c-0.2,0-0.3,0.1-0.5,0.1c-0.2,0-0.2-0.1-0.2-0.2
+				c0-0.3,0.1-0.3,0.4-0.3c1-0.2,1.5-0.7,1.4-2V5.5c0-0.7-0.1-0.9-0.8-0.9c-1.2,0-1.9,0.1-2.3,0.3s-0.5,0.5-0.7,1.5
+				C54.6,6.9,54.5,7,54.3,7s-0.3-0.1-0.3-0.3c0-0.1,0-0.1,0.1-0.4c0.1-0.2,0.1-0.2,0.1-1c0.1-0.3,0.1-0.5,0.1-0.7
+				c0.1-0.2,0.1-0.3,0.1-0.5c0-0.3,0.1-0.3,0.3-0.3c0.1,0,0.2,0,0.3,0c0.2,0,0.5,0,1,0.1h1.7c1.6,0,1.6,0,2.1,0c1,0,3.2-0.1,4.1-0.1
+				h0.6c0.4,0,0.4,0,0.5,1c0.1,0.4,0.1,0.6,0.1,0.7c0.1,0.2,0.1,0.6,0.1,0.7c0,0.2-0.1,0.3-0.2,0.3c-0.2,0-0.2-0.1-0.3-0.3
+				c-0.1-0.5-0.4-1-0.7-1.2c-0.3-0.2-0.7-0.3-1.5-0.3c-1.6,0-1.9,0.2-1.9,1.2L60.5,12.2L60.5,12.2z"/>
+			<path class="st0" d="M70.9,9.6c-0.8,0-0.9,0.2-0.9,1v2.1c-0.1,1.5,0.5,2.2,1.6,2.2c0.2,0,0.3,0.1,0.3,0.2c0,0.2-0.1,0.3-0.4,0.3
+				c-0.1,0-0.3,0-0.6-0.1c-0.6-0.1-1.4-0.1-1.7-0.1s-0.7,0.1-2,0.2h-0.1c-0.2,0-0.3-0.1-0.3-0.3c0-0.1,0.1-0.2,0.2-0.2
+				c0.5-0.1,0.9-0.5,1-1c0.1-0.2,0.1-0.3,0.1-1.3V5.9c0.1-1.1-0.3-1.5-1.6-1.7c-0.2-0.1-0.3-0.1-0.3-0.2c0-0.2,0.1-0.3,0.3-0.3
+				c0.1,0,0.3,0,0.6,0.1c0.3,0.1,1.1,0.1,1.6,0.1c0.2,0,0.2,0,1.2-0.1c0.3-0.1,0.8-0.1,1-0.1c0.2,0,0.3,0.1,0.3,0.2
+				c0,0.2-0.1,0.2-0.3,0.3c-0.7,0.1-1,0.5-1,1.3v2.2c-0.1,1.1,0.1,1.1,1,1.1h3.9c0.7,0,0.8-0.2,0.7-1.4V5.8c0.1-1.1-0.3-1.5-1.6-1.7
+				c-0.2-0.1-0.3-0.1-0.3-0.2c0-0.2,0.1-0.3,0.3-0.3c0.1,0,0.3,0,0.6,0.1c0.4,0.1,1.1,0.1,1.7,0.1c0.1,0,0.5-0.1,1.1-0.1
+				c0.3-0.1,0.8-0.1,1-0.1c0.2,0,0.3,0.1,0.3,0.3c0,0.1-0.1,0.2-0.3,0.2c-0.7,0.1-1,0.5-1,1.3v7.3c-0.1,1.5,0.5,2.2,1.6,2.2
+				c0.3,0,0.3,0.1,0.3,0.2c0,0.2-0.1,0.3-0.4,0.3c-0.1,0-0.3,0-0.6-0.1c-0.6-0.1-1.4-0.1-1.7-0.1c-0.3,0-0.7,0.1-2,0.2h-0.1
+				c-0.2,0-0.3-0.1-0.3-0.3c0-0.1,0.1-0.2,0.2-0.2c0.5-0.1,0.9-0.5,1-1c0.1-0.2,0.1-0.3,0.1-1.3v-1.8c0-1.1-0.1-1.2-0.7-1.2
+				L70.9,9.6L70.9,9.6L70.9,9.6z"/>
+			<path class="st0" d="M84.7,7.6c0,1.1,0.1,1.2,0.7,1.2H86h0.7c0.7,0,1-0.3,1.5-1.4c0.1-0.2,0.1-0.2,0.3-0.2c0.1,0,0.2,0.1,0.2,0.2
+				c0,0.1,0,0.2-0.1,0.4c0,0.2,0,0.3,0,0.4c0,0.1,0,0.2,0.1,1.3c0.1,0.5,0.1,1.1,0.1,1.6c0,0.2-0.1,0.2-0.2,0.2
+				c-0.2,0-0.2-0.1-0.3-0.3c-0.3-1.3-0.6-1.5-2.6-1.4c-0.6,0-0.8,0.1-0.8,0.3c-0.1,0.3-0.1,0.4-0.1,1.7v0.8c0,0.7,0.1,1.5,0.2,1.7
+				c0.2,0.5,0.4,0.7,1,0.7c1.6,0,2.7-0.3,3.5-1c0.3-0.3,0.7-0.7,0.9-1.1c0.1-0.1,0.1-0.1,0.1-0.1c0.2,0,0.2,0.1,0.2,0.2
+				c0,0.6-0.3,1.4-0.6,1.9c-0.5,0.7-1.1,1-2.2,1c-0.5,0-0.6,0-2.2-0.2c-0.3-0.1-0.8-0.1-1.4-0.1c-0.6,0-0.7,0-1.9,0.1H82
+				c-0.2,0-0.2-0.1-0.2-0.2c0-0.1,0.1-0.2,0.2-0.2c0.8-0.2,1-0.8,1-2.3V6.1c0-1.3-0.3-1.6-1.6-1.8c-0.2,0-0.2-0.1-0.2-0.3
+				c0-0.1,0.1-0.2,0.3-0.2h0.3h0.4c1.5,0.1,2.2,0.1,4.3,0.1c0.8,0,2.7-0.1,3.1-0.1h0.2c0.2,0,0.2,0.1,0.2,0.3c0,0.2,0.1,0.4,0.1,0.7
+				C90,5.6,90,5.6,90,5.8c0,0.4-0.2,0.7-0.3,0.7c-0.1,0-0.2-0.1-0.2-0.3c0-1.1-0.8-1.6-2.6-1.6h-0.8c-1.1,0-1.2,0.1-1.2,1.3v1.8
+				H84.7z"/>
+			<path class="st0" d="M99.1,5.7c0-1-0.2-1.3-1.5-1.5c-0.3-0.1-0.3-0.1-0.3-0.3s0.1-0.2,0.3-0.2c0.1,0,0.3,0,0.3,0.1
+				c0.9,0.1,1.1,0.1,1.6,0.1c0.5,0,1.1-0.1,1.8-0.1c0.3,0,0.5-0.1,0.6-0.1c0.3,0,0.4,0.1,0.4,0.3c0,0.2-0.1,0.2-0.3,0.3
+				c-0.4,0.1-0.5,0.1-0.7,0.3c-0.1,0.2-0.2,0.5-0.2,1c-0.1,0.8-0.1,1.5-0.2,2.2c0,4.1,0.1,4.2,0.4,5c0.6,1.2,1.8,1.9,3.4,1.9
+				c0.8,0,1.6-0.3,2.3-0.7c1-0.7,1.4-1.7,1.5-3.9c0.1-0.7,0.1-1.4,0.1-2.4c0-1.3-0.1-1.9-0.2-2.3c-0.2-0.6-0.8-1.1-1.6-1.1
+				c-0.3,0-0.3-0.1-0.3-0.3c0-0.2,0.1-0.2,0.2-0.2c0.1,0,0.1,0,0.2,0c0.2,0,1.4,0.1,1.6,0.1c0.3,0,1-0.1,1.5-0.1c0.1,0,0.2,0,0.3,0
+				c0.2,0,0.3,0.1,0.3,0.2c0,0.2,0,0.2-0.5,0.3c-0.5,0.1-0.7,0.5-0.7,1.4v0.9c0,0.7-0.1,2.6-0.1,3.7c-0.1,2-0.6,3.4-1.5,4.2
+				c-0.9,0.9-2.2,1.3-3.8,1.3s-2.9-0.4-3.6-1.1c-0.8-0.8-1.2-2.2-1.2-4.1l0.1-3.1V5.7z"/>
+			<path class="st0" d="M121.4,10.7c0.7,0.8,0.9,1,1,1s0.2-0.1,0.2-0.2c0-0.2,0.1-3,0.1-4c0-2.6-0.4-3.2-2-3.4
+				c-0.2,0-0.3-0.1-0.3-0.2c0-0.2,0.1-0.2,0.3-0.2c0.3,0,0.3,0,1,0.1c0.3,0.1,0.5,0.1,0.7,0.1c0.3,0,1.1-0.1,1.9-0.2
+				c0.1,0,0.2,0,0.3,0c0.2,0,0.3,0.1,0.3,0.2c0,0.2-0.1,0.2-0.3,0.3c-0.8,0.2-1.1,0.9-1.1,2.3l-0.1,5.3c-0.1,1-0.1,1-0.1,1.3
+				c0,0.8,0,1.6,0.1,1.9v0.1c0,0.2-0.1,0.2-0.2,0.2s-0.2-0.1-0.3-0.2l-7.6-8.5c-0.2-0.2-0.2-0.2-0.3-0.2c-0.2,0-0.2,0.2-0.2,0.6v3.3
+				c0.1,4,0.2,4.3,1.9,4.6c0.2,0,0.3,0.1,0.3,0.2c0,0.2-0.1,0.3-0.3,0.3c-0.1,0-0.2,0-0.3-0.1c-0.4-0.1-1.1-0.1-1.6-0.1
+				c-0.4,0-1.2,0.1-1.5,0.1c-0.2,0.1-0.3,0.1-0.4,0.1c-0.2,0-0.2-0.1-0.2-0.2c0-0.1,0.1-0.2,0.3-0.2c1.1-0.5,1.1-0.6,1.2-4.3v-1V7
+				c0.1-1.6-0.7-2.7-1.9-2.7c-0.2,0-0.3-0.1-0.3-0.2c0-0.2,0.1-0.3,0.3-0.3h0.6c0.7,0,1.2,0,1.7-0.1c0.2,0,0.3-0.1,0.5-0.1
+				c0.3,0,0.3,0.1,0.9,0.6c0.1,0.1,0.1,0.1,0.6,0.8c0.3,0.4,0.5,0.6,0.5,0.6L121.4,10.7z"/>
+			<path class="st0" d="M130,12.4c0,1.8,0.3,2.4,1.6,2.5c0.3,0,0.4,0.1,0.4,0.3s-0.1,0.3-0.5,0.3c-0.2,0-0.4,0-0.7-0.1
+				c-1-0.1-1.2-0.1-1.8-0.1c-0.5,0-1,0.1-1.3,0.1c-0.3,0.1-0.5,0.1-0.6,0.1c-0.2,0-0.3-0.1-0.3-0.3c0-0.1,0.1-0.2,0.3-0.2
+				c0.3-0.1,0.8-0.4,0.9-0.7c0.1-0.3,0.1-0.4,0.1-1.6v-0.5V6.4c0.1-1.4-0.2-1.7-1.2-1.9c-0.6-0.1-0.7-0.2-0.7-0.3
+				c0-0.2,0.1-0.2,0.2-0.2c0.1,0,0.3,0.1,0.5,0.1c0.2,0.1,0.6,0.1,1,0.1c0.4,0,0.8,0,1.7-0.1c0.6-0.1,1-0.1,1.4-0.1
+				c0.2,0,0.3,0.1,0.3,0.2c0,0.2-0.1,0.3-0.3,0.3c-0.9,0.2-1,0.3-1,1.6V12.4L130,12.4z"/>
+			<path class="st0" d="M139.5,12.6c0.1,0.3,0.2,0.3,0.2,0.3c0.1,0,0.1-0.1,0.2-0.3l1.9-4.2c0.6-1.3,1-2.4,1-3c0-0.3-0.2-0.8-0.5-1
+				c-0.2-0.2-0.5-0.3-1-0.3c-0.2-0.1-0.3-0.1-0.3-0.3s0.1-0.2,0.2-0.2c0.1,0,0.1,0,1.4,0.1c0.4,0,0.7,0.1,0.9,0.1
+				c0.3,0,0.8-0.1,1.3-0.1c0.3-0.1,0.3-0.1,0.3-0.1c0.1,0,0.2,0.1,0.2,0.2c0,0.2-0.1,0.2-0.3,0.3c-0.8,0.2-0.8,0.2-2.9,5.1l-2.2,4.8
+				c-0.3,0.6-0.5,1-0.5,1.1c-0.1,0.3-0.2,0.3-0.4,0.3c-0.2,0-0.2,0-0.5-0.6l-0.2-0.5l-2-4.6c-0.2-0.4-0.3-0.9-0.6-1.3
+				c-0.2-0.3-0.4-1-0.7-1.7c-0.7-2-1-2.4-1.8-2.7C133,4.1,133,4,133,3.9c0-0.2,0.1-0.2,0.3-0.2h0.3c0.2,0,2,0.1,2.3,0.1
+				c0.5,0,0.5,0,1-0.1c0.3,0,0.6-0.1,0.8-0.1s0.2,0.1,0.2,0.3c0,0.2-0.1,0.2-0.3,0.3c-0.4,0.1-0.6,0.3-0.6,0.7c0,0.6,0.2,1.3,1,3
+				L139.5,12.6z"/>
+			<path class="st0" d="M150,7.6c0,1.1,0.1,1.2,0.7,1.2h0.6h0.7c0.7,0,1-0.3,1.5-1.4c0.1-0.2,0.1-0.2,0.3-0.2c0.1,0,0.2,0.1,0.2,0.2
+				c0,0.1,0,0.2-0.1,0.4c0,0.2,0,0.3,0,0.4c0,0.1,0,0.2,0.1,1.3c0.1,0.5,0.1,1.1,0.1,1.6c0,0.2-0.1,0.2-0.2,0.2
+				c-0.2,0-0.2-0.1-0.3-0.3c-0.3-1.3-0.6-1.5-2.6-1.4c-0.6,0-0.8,0.1-0.8,0.3c-0.1,0.3-0.1,0.4-0.1,1.7v0.8c0,0.7,0.1,1.5,0.2,1.7
+				c0.2,0.5,0.4,0.7,1,0.7c1.6,0,2.7-0.3,3.5-1c0.3-0.3,0.7-0.7,0.9-1.1c0.1-0.1,0.1-0.1,0.1-0.1c0.2,0,0.2,0.1,0.2,0.2
+				c0,0.6-0.3,1.4-0.6,1.9c-0.5,0.7-1.1,1-2.2,1c-0.5,0-0.6,0-2.2-0.2c-0.3-0.1-0.8-0.1-1.4-0.1c-0.6,0-0.7,0-1.9,0.1h-0.5
+				c-0.2,0-0.2-0.1-0.2-0.2c0-0.1,0.1-0.2,0.2-0.2c0.8-0.2,1-0.8,1-2.3V6.1c0-1.3-0.3-1.6-1.6-1.8c-0.2,0-0.2-0.1-0.2-0.3
+				c0-0.1,0.1-0.2,0.3-0.2h0.3h0.4c1.5,0.1,2.2,0.1,4.3,0.1c0.8,0,2.7-0.1,3.1-0.1h0.2c0.2,0,0.2,0.1,0.2,0.3c0,0.2,0.1,0.4,0.1,0.7
+				c0.1,0.8,0.1,0.9,0.1,1c0,0.4-0.2,0.7-0.3,0.7c-0.1,0-0.2-0.1-0.2-0.3c0-1.1-0.8-1.6-2.6-1.6h-1c-1.1,0-1.2,0.1-1.2,1.3L150,7.6
+				L150,7.6z"/>
+			<path class="st0" d="M161.2,8.1c0,0.7,0,0.7,0.1,0.9c0.1,0.2,0.3,0.3,0.7,0.3c2.1,0,2.2,0,2.6-0.4c0.4-0.3,0.6-0.9,0.6-1.5
+				c0-1.7-1.2-3-2.9-3c-0.8,0-1,0.3-1,1.1L161.2,8.1L161.2,8.1z M161.2,12.1c0,2.2,0.3,2.7,1.5,2.8c0.3,0,0.3,0.1,0.3,0.3
+				c0,0.2-0.1,0.2-0.3,0.2h-0.3c-0.5-0.1-1-0.1-1.4-0.1c-0.6,0-0.9,0-1.7,0.1c-0.5,0.1-0.8,0.1-1,0.1c-0.2,0-0.3-0.1-0.3-0.3
+				c0-0.2,0-0.2,0.2-0.2c0.9-0.3,1-0.6,1-2.2v-0.3V6.4c0.1-1.4-0.3-1.8-1.6-2c-0.3-0.1-0.3-0.1-0.3-0.3c0-0.2,0.1-0.2,0.2-0.2
+				c0.1,0,0.2,0,0.3,0c0.3,0.1,1,0.1,1.4,0.1c0.5,0,1.5-0.1,2.1-0.1c0.9-0.1,1.6-0.1,2-0.1c2.1,0,3.7,1.3,3.7,3.1
+				c0,1.1-0.6,2-1.7,2.6c-0.1,0.1-0.2,0.1-0.2,0.2c0,0.1,0.1,0.1,0.1,0.2c0,0.1,0.1,0.2,0.2,0.4c0.3,0.4,0.6,1,0.7,1.4l0.9,1.5
+				c0.6,1,1,1.4,1.6,1.4c0.1,0,0.3,0,0.3-0.1c0.1,0,0.2-0.1,0.2-0.1c0.1,0,0.2,0.1,0.2,0.2c0,0.3-1.2,0.9-1.9,0.9
+				c-0.6,0-1.2-0.3-1.7-1c-0.3-0.5-1.1-1.8-1.7-3.1c-0.5-1-0.6-1.1-1-1.3c-0.3-0.1-0.5-0.1-1.3-0.1c-0.5,0-0.5,0.1-0.5,0.7
+				L161.2,12.1L161.2,12.1z"/>
+			<path class="st0" d="M177.4,4.9c0,0.3,0,0.3,0.1,1.2c0.1,0.3,0.1,0.9,0.1,1c0,0.2-0.1,0.3-0.2,0.3c-0.1,0-0.2-0.1-0.3-0.3
+				c-0.3-1.6-1.8-2.9-3.3-2.9c-1,0-1.9,0.9-1.9,1.7c0,0.5,0.3,1,0.6,1.3c0.3,0.2,0.6,0.3,1.9,0.9c1.4,0.6,2,1,2.4,1.4
+				c0.6,0.6,1,1.5,1,2.4c0,1-0.3,1.8-1,2.6c-0.7,0.7-1.6,1.1-2.4,1.1c-0.4,0-1.1-0.2-1.9-0.4c-0.6-0.2-0.6-0.2-0.9-0.3
+				c-0.3-0.1-0.3-0.1-0.5-0.2c-0.1-0.1-0.1-0.1-0.1-0.5c0-0.2-0.2-0.7-0.3-1.1c-0.3-1.1-0.3-1.1-0.3-1.5c0-0.3,0.1-0.4,0.3-0.4
+				c0.1,0,0.2,0.1,0.2,0.2c0.6,1.9,2.1,3.5,3.5,3.5c1.2,0,2.2-1,2.2-2.2c0-0.6-0.3-1.1-0.7-1.4c-0.3-0.2-0.3-0.2-2.2-1
+				c-1.4-0.6-1.9-1-2.4-1.5c-0.5-0.5-0.7-1.2-0.7-2c0-1.8,1.4-3.2,3.2-3.2c0.7,0,1,0.1,2.1,0.5c0.3,0.1,0.4,0.2,0.5,0.2
+				s0.1,0,0.6-0.2c0.1,0,0.1-0.1,0.2-0.1c0.2,0,0.2,0.1,0.2,0.3L177.4,4.9z"/>
+			<path class="st0" d="M183.6,12.4c0,1.8,0.3,2.4,1.6,2.5c0.3,0,0.4,0.1,0.4,0.3s-0.1,0.3-0.5,0.3c-0.2,0-0.4,0-0.7-0.1
+				c-1-0.1-1.2-0.1-1.8-0.1c-0.5,0-1,0.1-1.3,0.1c-0.3,0.1-0.5,0.1-0.6,0.1c-0.2,0-0.3-0.1-0.3-0.3c0-0.1,0.1-0.2,0.3-0.2
+				c0.3-0.1,0.8-0.4,0.9-0.7c0.1-0.3,0.1-0.4,0.1-1.6v-0.5V6.4c0.1-1.4-0.2-1.7-1.2-1.9c-0.6-0.1-0.7-0.2-0.7-0.3
+				c0-0.2,0.1-0.2,0.2-0.2c0.1,0,0.3,0.1,0.5,0.1c0.2,0.1,0.6,0.1,1,0.1c0.4,0,0.8,0,1.7-0.1c0.6-0.1,1-0.1,1.4-0.1
+				c0.2,0,0.3,0.1,0.3,0.2c0,0.2-0.1,0.3-0.3,0.3c-0.9,0.2-1,0.3-1,1.6L183.6,12.4L183.6,12.4z"/>
+			<path class="st0" d="M193.2,12.2c0.1,1.3,0.1,1.5,0.4,2c0.3,0.5,0.8,0.7,1.5,0.7c0.3,0,0.3,0.1,0.3,0.3c0,0.2-0.1,0.2-0.3,0.2
+				c-0.1,0-0.1,0-0.8-0.1c-1.1-0.1-1.1-0.1-1.4-0.1c-0.4,0-0.5,0-1.6,0.1l-1.1,0.1c-0.2,0-0.3,0.1-0.5,0.1c-0.2,0-0.2-0.1-0.2-0.2
+				c0-0.3,0.1-0.3,0.4-0.3c1-0.2,1.5-0.7,1.4-2V5.5c0-0.7-0.1-0.9-0.8-0.9c-1.2,0-1.9,0.1-2.3,0.3s-0.5,0.5-0.7,1.5
+				c-0.1,0.5-0.2,0.6-0.3,0.6c-0.2,0-0.3-0.1-0.3-0.3c0-0.1,0-0.1,0.1-0.4c0.1-0.2,0.1-0.2,0.1-1c0.1-0.3,0.1-0.5,0.1-0.7
+				c0.1-0.2,0.1-0.3,0.1-0.5c0-0.3,0.1-0.3,0.3-0.3c0.1,0,0.2,0,0.3,0c0.2,0,0.5,0,1,0.1h1.7c1.6,0,1.6,0,2.1,0c1,0,3.2-0.1,4.1-0.1
+				h0.6c0.4,0,0.4,0,0.5,1c0.1,0.4,0.1,0.6,0.1,0.7c0.1,0.2,0.1,0.6,0.1,0.7c0,0.2-0.1,0.3-0.2,0.3c-0.2,0-0.2-0.1-0.3-0.3
+				c-0.1-0.5-0.4-1-0.7-1.2c-0.3-0.2-0.7-0.3-1.5-0.3c-1.6,0-1.9,0.2-1.9,1.2L193.2,12.2L193.2,12.2z"/>
+			<path class="st0" d="M205,13c-0.1,1.5,0.2,1.7,1.7,1.9c0.2,0,0.3,0.1,0.3,0.3s-0.1,0.2-0.4,0.2c-0.2,0-0.2,0-1.6-0.1
+				c-0.2,0-0.6-0.1-1.1-0.1c-0.9,0-1.6,0.1-2,0.1c-0.3,0.1-0.5,0.1-0.5,0.1c-0.1,0-0.2-0.1-0.2-0.2c0-0.2,0.1-0.2,0.2-0.3
+				c1.3-0.3,1.6-0.6,1.6-2.2v-1.6c0-0.5-0.1-0.7-0.3-1.2c-0.3-0.5-0.6-1-1-1.7c-0.4-0.9-0.8-1.6-1.3-2.4c-0.6-1-1-1.4-1.7-1.6
+				c-0.3-0.1-0.3-0.1-0.3-0.2c0-0.2,0.1-0.3,0.3-0.3c0.1,0,0.3,0,1.4,0.1c0.3,0,0.6,0.1,1,0.1c0.5,0,0.9,0,1.4-0.1
+				c0.4-0.1,0.6-0.1,0.7-0.1c0.3,0,0.3,0.1,0.3,0.2c0,0.1-0.1,0.2-0.3,0.3c-0.4,0.1-0.7,0.3-0.7,0.6c0,0.3,0.1,0.6,0.6,1.5
+				c0.2,0.3,0.7,1.5,1.1,2.2c0.2,0.4,0.3,0.6,0.5,0.6c0.2,0,0.3-0.2,0.7-0.9c0.3-0.7,0.5-1,0.6-1c0.7-1.4,1-1.8,1-2.1
+				c0-0.5-0.6-1-1.4-1c-0.2,0-0.3-0.1-0.3-0.2c0-0.2,0.1-0.3,0.3-0.3c0.2,0,0.2,0,1,0.1c0.2,0.1,0.5,0.1,0.8,0.1
+				c0.3,0,0.3,0,1.4-0.1c0.1,0,0.3,0,0.6,0h0.1c0.2,0,0.2,0.1,0.2,0.2s-0.1,0.2-0.3,0.3c-1,0.3-1.2,0.6-2,2.2
+				c-0.6,1.1-1.5,2.7-2,3.5c-0.3,0.4-0.3,0.4-0.3,1V13H205z"/>
+			<path class="st0" d="M218.4,8.9c0,3.6,1.7,6,4.3,6c1.1,0,2.1-0.5,2.8-1.3c0.6-0.9,1-2.3,1-3.7c0-1.6-0.6-3.3-1.5-4.4
+				c-0.7-0.9-1.9-1.4-3-1.4C219.8,4.3,218.4,6,218.4,8.9 M228.4,9.2c0,1.9-0.8,3.8-2,5c-1,1-2.4,1.5-4.1,1.5c-3.6,0-5.9-2.3-5.9-5.9
+				c0-1.7,0.7-3.5,1.9-4.6c1.1-1,2.7-1.6,4.4-1.6C226.1,3.6,228.4,5.8,228.4,9.2"/>
+			<path class="st0" d="M234.1,8c0,0.6,0.1,0.8,0.6,0.8h0.3c1.7,0,2-0.2,2.5-1.4c0.1-0.2,0.1-0.2,0.2-0.2c0.2,0,0.2,0.1,0.2,0.2
+				c0,0,0,0.1,0,0.2V8c0,0.4,0,0.7,0.2,2.2c0,0.3,0.1,0.9,0.1,1c0,0.1-0.1,0.2-0.2,0.2c-0.2,0-0.2-0.1-0.2-0.2
+				c-0.2-1.1-0.6-1.5-1.9-1.5c-0.9,0-1.3,0.1-1.5,0.2c-0.2,0.1-0.2,0.1-0.2,1.5v0.4v1c0.1,1.7,0.5,2.2,1.7,2.3
+				c0.2,0,0.3,0.1,0.3,0.2c0,0.2-0.1,0.2-0.2,0.2l-1.7-0.1h-1c-0.4,0-0.8,0-1.1,0.1c-0.3,0.1-0.7,0.1-0.8,0.1
+				c-0.2,0-0.3-0.1-0.3-0.2c0-0.2,0-0.2,0.3-0.2c0.7-0.2,0.9-0.8,0.8-2v-7c0-1.3-0.3-1.6-1.6-1.8c-0.2,0-0.2-0.1-0.2-0.2
+				s0.1-0.2,0.3-0.2c0.1,0,0.3,0,0.4,0.1c0.3,0.1,0.6,0.1,1,0.1h1.6h2.2c0.5,0,2.3-0.1,2.9-0.1h0.1c0.2,0,0.2,0,0.3,1
+				c0.1,0.9,0.1,0.9,0.1,1c0,0.5-0.1,0.7-0.3,0.7c-0.1,0-0.2-0.1-0.2-0.2c-0.1-0.6-0.1-0.7-0.2-1c-0.3-0.6-0.9-0.7-1.9-0.8h-1.3
+				c-0.6,0-0.8,0.1-1,0.2c-0.1,0.2-0.2,0.2-0.2,0.9v2.2h-0.1V8z"/>
+			<path class="st0" d="M252.3,12.2c0.1,1.3,0.1,1.5,0.4,2c0.3,0.5,0.8,0.7,1.5,0.7c0.3,0,0.3,0.1,0.3,0.3c0,0.2-0.1,0.2-0.3,0.2
+				c-0.1,0-0.1,0-0.8-0.1c-1.1-0.1-1.1-0.1-1.4-0.1c-0.4,0-0.5,0-1.6,0.1l-1.1,0.1c-0.2,0-0.3,0.1-0.5,0.1c-0.2,0-0.2-0.1-0.2-0.2
+				c0-0.3,0.1-0.3,0.4-0.3c1-0.2,1.5-0.7,1.4-2V5.5c0-0.7-0.1-0.9-0.8-0.9c-1.2,0-1.9,0.1-2.3,0.3s-0.5,0.4-0.8,1.5
+				c-0.1,0.5-0.2,0.6-0.3,0.6c-0.1,0-0.3-0.1-0.3-0.3c0-0.1,0-0.1,0.1-0.4c0.1-0.2,0.1-0.2,0.1-1c0.1-0.3,0.1-0.5,0.1-0.7
+				c0.1-0.2,0.1-0.3,0.1-0.5c0-0.3,0.1-0.3,0.3-0.3c0.1,0,0.2,0,0.3,0c0.2,0,0.5,0,1,0.1h1.7c1.6,0,1.6,0,2.1,0c1,0,3.2-0.1,4.1-0.1
+				h0.6c0.4,0,0.4,0,0.5,1c0.1,0.4,0.1,0.6,0.1,0.7c0.1,0.2,0.1,0.6,0.1,0.7c0,0.2-0.1,0.3-0.2,0.3c-0.2,0-0.2-0.1-0.3-0.3
+				c-0.1-0.5-0.4-1-0.7-1.2c-0.3-0.2-0.7-0.3-1.5-0.3c-1.6,0-1.9,0.2-1.9,1.2L252.3,12.2L252.3,12.2z"/>
+			<path class="st0" d="M261.9,7.6c0,1.1,0.1,1.2,0.7,1.2h0.6h0.7c0.7,0,1-0.3,1.5-1.4c0.1-0.2,0.1-0.2,0.3-0.2
+				c0.1,0,0.2,0.1,0.2,0.2c0,0.1,0,0.2-0.1,0.4c0,0.2,0,0.3,0,0.4c0,0.1,0,0.2,0.1,1.3c0.1,0.5,0.1,1.1,0.1,1.6
+				c0,0.2-0.1,0.2-0.2,0.2c-0.2,0-0.2-0.1-0.3-0.3c-0.3-1.3-0.6-1.5-2.6-1.4c-0.6,0-0.8,0.1-0.8,0.3c-0.1,0.3-0.1,0.4-0.1,1.7v0.8
+				c0,0.7,0.1,1.5,0.2,1.7c0.2,0.5,0.4,0.7,1,0.7c1.6,0,2.7-0.3,3.5-1c0.3-0.3,0.7-0.7,0.9-1.1c0.1-0.1,0.1-0.1,0.1-0.1
+				c0.2,0,0.2,0.1,0.2,0.2c0,0.6-0.3,1.4-0.6,1.9c-0.5,0.7-1.1,1-2.2,1c-0.5,0-0.6,0-2.2-0.2c-0.3-0.1-0.8-0.1-1.4-0.1
+				c-0.6,0-0.7,0-1.9,0.1h-0.5c-0.2,0-0.2-0.1-0.2-0.2c0-0.1,0.1-0.2,0.2-0.2c0.8-0.2,1-0.8,1-2.3V6.1c0-1.3-0.3-1.6-1.6-1.8
+				c-0.2,0-0.2-0.1-0.2-0.3c0-0.1,0.1-0.2,0.3-0.2h0.3h0.4c1.5,0.1,2.2,0.1,4.3,0.1c0.8,0,2.7-0.1,3.1-0.1h0.2
+				c0.2,0,0.2,0.1,0.2,0.3c0,0.2,0.1,0.4,0.1,0.7c0.1,0.8,0.1,0.9,0.1,1c0,0.4-0.2,0.7-0.3,0.7c-0.1,0-0.2-0.1-0.2-0.3
+				c0-1.1-0.8-1.6-2.6-1.6h-0.8c-1.1,0-1.2,0.1-1.2,1.3v1.8H261.9z"/>
+			<path class="st0" d="M278.5,10.7c0.7,0.8,0.9,1,1,1s0.2-0.1,0.2-0.2c0-0.2,0.1-3,0.1-4c0-2.6-0.4-3.2-2-3.4
+				c-0.2,0-0.3-0.1-0.3-0.2c0-0.2,0.1-0.2,0.3-0.2c0.3,0,0.3,0,1,0.1c0.3,0.1,0.5,0.1,0.7,0.1c0.3,0,1.1-0.1,1.9-0.2
+				c0.1,0,0.2,0,0.3,0c0.2,0,0.3,0.1,0.3,0.2c0,0.2-0.1,0.2-0.3,0.3c-0.8,0.2-1.1,0.9-1.1,2.3l-0.1,5.3c-0.1,1-0.1,1-0.1,1.3
+				c0,0.8,0,1.6,0.1,1.9v0.1c0,0.2-0.1,0.2-0.2,0.2c-0.1,0-0.2-0.1-0.3-0.2l-7.7-8.5c-0.2-0.2-0.2-0.2-0.3-0.2
+				c-0.2,0-0.2,0.2-0.2,0.6v3.3c0.1,4,0.2,4.3,1.9,4.6c0.2,0,0.3,0.1,0.3,0.2c0,0.2-0.1,0.3-0.3,0.3c-0.1,0-0.2,0-0.3-0.1
+				c-0.4-0.1-1.1-0.1-1.6-0.1s-1.2,0.1-1.5,0.1c-0.2,0.1-0.3,0.1-0.4,0.1c-0.2,0-0.2-0.1-0.2-0.2c0-0.1,0.1-0.2,0.3-0.2
+				c1.1-0.5,1.1-0.6,1.2-4.3v-1V7c0.1-1.6-0.7-2.7-1.9-2.7c-0.2,0-0.3-0.1-0.3-0.2c0-0.2,0.1-0.3,0.3-0.3h0.6c0.7,0,1.2,0,1.7-0.1
+				c0.2,0,0.3-0.1,0.5-0.1c0.3,0,0.3,0.1,0.9,0.6c0.1,0.1,0.1,0.1,0.6,0.8c0.3,0.4,0.5,0.6,0.5,0.6L278.5,10.7z"/>
+			<path class="st0" d="M292.5,10.7c0.7,0.8,0.9,1,1,1s0.2-0.1,0.2-0.2c0-0.2,0.1-3,0.1-4c0-2.6-0.4-3.2-2-3.4
+				c-0.2,0-0.3-0.1-0.3-0.2c0-0.2,0.1-0.2,0.3-0.2c0.3,0,0.3,0,1,0.1c0.3,0.1,0.5,0.1,0.7,0.1c0.3,0,1.1-0.1,1.9-0.2
+				c0.1,0,0.2,0,0.3,0c0.2,0,0.3,0.1,0.3,0.2c0,0.2-0.1,0.2-0.3,0.3c-0.8,0.2-1.1,0.9-1.1,2.3l-0.1,5.3c-0.1,1-0.1,1-0.1,1.3
+				c0,0.8,0,1.6,0.1,1.9v0.1c0,0.2-0.1,0.2-0.2,0.2c-0.1,0-0.2-0.1-0.3-0.2l-7.7-8.5c-0.2-0.2-0.2-0.2-0.3-0.2
+				c-0.2,0-0.2,0.2-0.2,0.6v3.3c0.1,4,0.2,4.3,1.9,4.6c0.2,0,0.3,0.1,0.3,0.2c0,0.2-0.1,0.3-0.3,0.3c-0.1,0-0.2,0-0.3-0.1
+				c-0.4-0.1-1.1-0.1-1.6-0.1s-1.2,0.1-1.5,0.1c-0.2,0.1-0.3,0.1-0.4,0.1c-0.2,0-0.2-0.1-0.2-0.2c0-0.1,0.1-0.2,0.3-0.2
+				c1.1-0.5,1.1-0.6,1.2-4.3v-1V7c0.1-1.6-0.7-2.7-1.9-2.7c-0.2,0-0.3-0.1-0.3-0.2c0-0.2,0.1-0.3,0.3-0.3h0.6c0.7,0,1.2,0,1.7-0.1
+				c0.2,0,0.3-0.1,0.5-0.1c0.3,0,0.3,0.1,0.9,0.6c0.1,0.1,0.1,0.1,0.6,0.8c0.3,0.4,0.5,0.6,0.5,0.6L292.5,10.7z"/>
+			<path class="st0" d="M301.2,7.6c0,1.1,0.1,1.2,0.7,1.2h0.6h0.7c0.7,0,1-0.3,1.5-1.4c0.1-0.2,0.1-0.2,0.3-0.2
+				c0.1,0,0.2,0.1,0.2,0.2c0,0.1,0,0.2-0.1,0.4c0,0.2,0,0.3,0,0.4c0,0.1,0,0.2,0.1,1.3c0.1,0.5,0.1,1.1,0.1,1.6
+				c0,0.2-0.1,0.2-0.2,0.2c-0.2,0-0.2-0.1-0.3-0.3c-0.3-1.3-0.6-1.5-2.6-1.4c-0.6,0-0.8,0.1-0.8,0.3c-0.1,0.3-0.1,0.4-0.1,1.7v0.8
+				c0,0.7,0.1,1.5,0.2,1.7c0.2,0.5,0.4,0.7,1,0.7c1.6,0,2.7-0.3,3.5-1c0.3-0.3,0.7-0.7,0.9-1.1c0.1-0.1,0.1-0.1,0.1-0.1
+				c0.2,0,0.2,0.1,0.2,0.2c0,0.6-0.3,1.4-0.6,1.9c-0.5,0.7-1.1,1-2.2,1c-0.5,0-0.6,0-2.2-0.2c-0.3-0.1-0.8-0.1-1.4-0.1
+				c-0.6,0-0.7,0-1.9,0.1h-0.6c-0.2,0-0.2-0.1-0.2-0.2c0-0.1,0.1-0.2,0.2-0.2c0.8-0.2,1-0.8,1-2.3V6.1c0-1.3-0.3-1.6-1.6-1.8
+				c-0.2,0-0.2-0.1-0.2-0.3c0-0.1,0.1-0.2,0.3-0.2h0.3h0.4c1.5,0.1,2.2,0.1,4.3,0.1c0.8,0,2.7-0.1,3.1-0.1h0.2
+				c0.2,0,0.2,0.1,0.2,0.3c0,0.2,0.1,0.4,0.1,0.7c0.1,0.8,0.1,0.9,0.1,1c0,0.4-0.2,0.7-0.3,0.7c-0.1,0-0.2-0.1-0.2-0.3
+				c0-1.1-0.8-1.6-2.6-1.6h-0.8c-1.1,0-1.2,0.1-1.2,1.3v1.8H301.2z"/>
+			<path class="st0" d="M315.6,4.9c0,0.3,0,0.3,0.1,1.2c0.1,0.3,0.1,0.9,0.1,1c0,0.2-0.1,0.3-0.2,0.3c-0.1,0-0.2-0.1-0.3-0.3
+				c-0.3-1.6-1.7-2.9-3.3-2.9c-1,0-1.9,0.9-1.9,1.7c0,0.5,0.3,1,0.6,1.3c0.3,0.2,0.6,0.3,1.9,0.9c1.4,0.6,2,1,2.4,1.4
+				c0.6,0.6,1,1.5,1,2.4c0,1-0.3,1.8-1,2.6c-0.7,0.7-1.6,1.1-2.4,1.1c-0.4,0-1.1-0.2-1.9-0.4c-0.6-0.2-0.6-0.2-0.9-0.3
+				c-0.3-0.1-0.3-0.1-0.5-0.2c-0.1-0.1-0.1-0.1-0.1-0.5c0-0.2-0.2-0.7-0.3-1.1c-0.3-1.1-0.3-1.1-0.3-1.5c0-0.3,0.1-0.4,0.3-0.4
+				c0.1,0,0.2,0.1,0.2,0.2c0.6,1.9,2.1,3.5,3.5,3.5c1.2,0,2.2-1,2.2-2.2c0-0.6-0.3-1.1-0.7-1.4c-0.3-0.2-0.3-0.2-2.2-1
+				c-1.4-0.6-1.9-1-2.4-1.5c-0.5-0.5-0.7-1.2-0.7-2c0-1.8,1.4-3.2,3.2-3.2c0.7,0,1,0.1,2.1,0.5c0.3,0.1,0.4,0.2,0.5,0.2
+				s0.1,0,0.6-0.2c0.1,0,0.1-0.1,0.2-0.1c0.2,0,0.2,0.1,0.2,0.3L315.6,4.9z"/>
+			<path class="st0" d="M325.2,4.9c0,0.3,0,0.3,0.1,1.2c0.1,0.3,0.1,0.9,0.1,1c0,0.2-0.1,0.3-0.2,0.3c-0.1,0-0.2-0.1-0.3-0.3
+				c-0.3-1.6-1.8-2.9-3.3-2.9c-1,0-1.9,0.9-1.9,1.7c0,0.5,0.3,1,0.6,1.3c0.3,0.2,0.6,0.3,1.9,0.9c1.4,0.6,2,1,2.4,1.4
+				c0.6,0.6,1,1.5,1,2.4c0,1-0.3,1.8-1,2.6c-0.7,0.7-1.6,1.1-2.4,1.1c-0.4,0-1.1-0.2-1.9-0.4c-0.6-0.2-0.6-0.2-0.9-0.3
+				c-0.3-0.1-0.3-0.1-0.5-0.2c-0.1-0.1-0.1-0.1-0.1-0.5c0-0.2-0.2-0.7-0.3-1.1c-0.3-1.1-0.3-1.1-0.3-1.5c0-0.3,0.1-0.4,0.3-0.4
+				c0.1,0,0.2,0.1,0.2,0.2c0.6,1.9,2.1,3.5,3.5,3.5c1.2,0,2.2-1,2.2-2.2c0-0.6-0.3-1.1-0.7-1.4c-0.3-0.2-0.3-0.2-2.2-1
+				c-1.4-0.6-1.9-1-2.4-1.5c-0.5-0.5-0.7-1.2-0.7-2c0-1.8,1.4-3.2,3.2-3.2c0.7,0,1,0.1,2.1,0.5c0.3,0.1,0.4,0.2,0.5,0.2
+				s0.1,0,0.6-0.2c0.1,0,0.1-0.1,0.2-0.1c0.2,0,0.2,0.1,0.2,0.3L325.2,4.9z"/>
+			<path class="st0" d="M331.3,7.6c0,1.1,0.1,1.2,0.7,1.2h0.6h0.7c0.7,0,1-0.3,1.5-1.4c0.1-0.2,0.1-0.2,0.3-0.2
+				c0.1,0,0.2,0.1,0.2,0.2c0,0.1,0,0.2-0.1,0.4c0,0.2,0,0.3,0,0.4c0,0.1,0,0.2,0.1,1.3c0.1,0.5,0.1,1.1,0.1,1.6
+				c0,0.2-0.1,0.2-0.2,0.2c-0.2,0-0.2-0.1-0.3-0.3c-0.3-1.3-0.6-1.5-2.6-1.4c-0.6,0-0.8,0.1-0.8,0.3c-0.1,0.3-0.1,0.4-0.1,1.7v0.8
+				c0,0.7,0.1,1.5,0.2,1.7c0.2,0.5,0.4,0.7,1,0.7c1.6,0,2.7-0.3,3.5-1c0.3-0.3,0.7-0.7,0.9-1.1c0.1-0.1,0.1-0.1,0.1-0.1
+				c0.2,0,0.2,0.1,0.2,0.2c0,0.6-0.3,1.4-0.6,1.9c-0.5,0.7-1.1,1-2.2,1c-0.5,0-0.6,0-2.2-0.2c-0.3-0.1-0.8-0.1-1.4-0.1
+				c-0.6,0-0.7,0-1.9,0.1h-0.5c-0.2,0-0.2-0.1-0.2-0.2c0-0.1,0.1-0.2,0.2-0.2c0.8-0.2,1-0.8,1-2.3V6.1c0-1.3-0.3-1.6-1.6-1.8
+				c-0.2,0-0.2-0.1-0.2-0.3c0-0.1,0.1-0.2,0.3-0.2h0.3h0.4c1.5,0.1,2.2,0.1,4.3,0.1c0.8,0,2.7-0.1,3.1-0.1h0.2
+				c0.2,0,0.2,0.1,0.2,0.3c0,0.2,0.1,0.4,0.1,0.7c0.1,0.8,0.1,0.9,0.1,1c0,0.4-0.2,0.7-0.3,0.7c-0.1,0-0.2-0.1-0.2-0.3
+				c0-1.1-0.8-1.6-2.6-1.6h-0.8c-1.1,0-1.2,0.1-1.2,1.3v1.8H331.3z"/>
+			<path class="st0" d="M342.5,7.6c0,1.1,0.1,1.2,0.7,1.2h0.6h0.7c0.7,0,1-0.3,1.5-1.4c0.1-0.2,0.1-0.2,0.3-0.2
+				c0.1,0,0.2,0.1,0.2,0.2c0,0.1,0,0.2-0.1,0.4c0,0.2,0,0.3,0,0.4c0,0.1,0,0.2,0.1,1.3c0.1,0.5,0.1,1.1,0.1,1.6
+				c0,0.2-0.1,0.2-0.2,0.2c-0.2,0-0.2-0.1-0.3-0.3c-0.3-1.3-0.6-1.5-2.6-1.4c-0.6,0-0.8,0.1-0.8,0.3c-0.1,0.3-0.1,0.4-0.1,1.7v0.8
+				c0,0.7,0.1,1.5,0.2,1.7c0.2,0.5,0.4,0.7,1,0.7c1.6,0,2.7-0.3,3.5-1c0.3-0.3,0.7-0.7,0.9-1.1c0.1-0.1,0.1-0.1,0.1-0.1
+				c0.2,0,0.2,0.1,0.2,0.2c0,0.6-0.3,1.4-0.6,1.9c-0.5,0.7-1.1,1-2.2,1c-0.5,0-0.6,0-2.2-0.2c-0.3-0.1-0.8-0.1-1.4-0.1
+				c-0.6,0-0.7,0-1.9,0.1h-0.5c-0.2,0-0.2-0.1-0.2-0.2c0-0.1,0.1-0.2,0.2-0.2c0.8-0.2,1-0.8,1-2.3V6.1c0-1.3-0.3-1.6-1.6-1.8
+				c-0.2,0-0.2-0.1-0.2-0.3c0-0.1,0.1-0.2,0.3-0.2h0.3h0.4c1.5,0.1,2.2,0.1,4.3,0.1c0.8,0,2.7-0.1,3.1-0.1h0.2
+				c0.2,0,0.2,0.1,0.2,0.3c0,0.2,0.1,0.4,0.1,0.7c0.1,0.8,0.1,0.9,0.1,1c0,0.4-0.2,0.7-0.3,0.7c-0.1,0-0.2-0.1-0.2-0.3
+				c0-1.1-0.8-1.6-2.6-1.6h-0.8c-1.1,0-1.2,0.1-1.2,1.3v1.8H342.5z"/>
+			<path class="st0" d="M76.5,25.8c0.1,0.7,0.1,0.9,0.3,2.2c0.1,0.3,0.1,0.8,0.1,1c0,0.5-0.2,0.7-0.5,0.7c-0.2,0-0.3-0.1-0.3-0.5
+				c-0.2-1.1-1.9-3.8-3.2-5c-2.1-2-4.2-3-6.6-3c-2,0-3.5,0.7-5,2.3c-1.9,2-2.8,4.6-2.8,8c0,3.6,1,6.8,3,9.2c1.7,2,4.1,3.3,6.4,3.3
+				c2,0,4.2-0.9,6-2.2c0.8-0.5,0.8-0.5,2.3-2.2c0.2-0.2,0.3-0.3,0.5-0.3c0.2,0,0.3,0.2,0.3,0.3c0,0.5-0.8,1.8-1.9,2.8
+				c-2.4,2.5-5.6,3.9-9.1,3.9c-7.2,0-12.1-5.1-12.1-12.7c0-3.5,1.6-7.5,3.9-10c2.3-2.3,5.6-3.7,9-3.7c2.7,0,4.1,0.5,7.1,2.2
+				c0.2,0.2,0.5,0.2,0.7,0.2c0.3,0,0.3,0,1-0.9c0.1-0.1,0.2-0.2,0.3-0.2c0.5,0,0.6,0.1,0.6,2.6L76.5,25.8L76.5,25.8z"/>
+			<path class="st0" d="M88.8,33.3c-1.6-0.1-2,0.3-1.9,2.2v4.7c-0.1,3.4,1,4.8,3.5,5c0.5,0,0.7,0.1,0.7,0.5c0,0.4-0.2,0.6-1,0.6
+				c-0.2,0-0.6-0.1-1.4-0.1c-1.2-0.2-3.1-0.3-3.9-0.3c-0.7,0-1.6,0.1-4.4,0.3h-0.2c-0.3,0-0.6-0.2-0.6-0.6c0-0.3,0.1-0.3,0.5-0.4
+				c1-0.2,2-1,2.2-2.2c0.1-0.4,0.1-0.6,0.2-2.8V25.3c0.1-2.4-0.8-3.4-3.4-3.8c-0.4-0.1-0.5-0.2-0.5-0.5c0-0.4,0.2-0.6,0.6-0.6
+				c0.2,0,0.7,0.1,1.2,0.1c0.8,0.2,2.4,0.2,3.7,0.2c0.3,0,0.3,0,2.8-0.2c0.6-0.1,1.8-0.2,2.1-0.2c0.3,0,0.6,0.2,0.6,0.5
+				c0,0.2-0.2,0.5-0.5,0.5c-1.6,0.2-2.2,1-2.2,2.8v4.7c-0.1,2.4,0.1,2.6,2,2.6h8.6c1.5,0,1.6-0.4,1.6-3v-3.3
+				c0.1-2.4-0.8-3.4-3.4-3.7c-0.4-0.1-0.5-0.2-0.5-0.5c0-0.4,0.2-0.6,0.6-0.6c0.2,0,0.7,0.1,1.2,0.1c1,0.2,2.4,0.2,3.9,0.2
+				c0.2,0,1.2-0.1,2.5-0.2c0.7-0.1,1.7-0.2,2-0.2c0.5,0,0.6,0.2,0.6,0.5c0,0.3-0.2,0.4-0.5,0.5c-1.6,0.2-2.2,1-2.2,2.8v16
+				c-0.1,3.3,1,4.9,3.5,5c0.5,0,0.7,0.1,0.7,0.5c0,0.4-0.2,0.6-1,0.6c-0.2,0-0.6-0.1-1.4-0.1c-1.2-0.2-3.1-0.3-3.9-0.3
+				c-0.7,0-1.6,0.1-4.4,0.3h-0.2c-0.3,0-0.6-0.2-0.6-0.6c0-0.3,0.1-0.3,0.5-0.4c1-0.2,2-1,2.2-2.2c0.1-0.4,0.1-0.6,0.2-2.8v-4.1
+				c0-2.3-0.2-2.6-1.6-2.6h-8.6V33.3z"/>
+			<path class="st0" d="M121.7,28.6c-0.5-1.3-1-2-1.2-2s-0.2,0-1.2,2.1l-2.2,5c-0.3,0.8-0.3,0.8-0.3,1c0,0.5,0.3,0.6,1.4,0.6h5
+				c1,0,1.1-0.1,1.1-0.3c0-0.1,0-0.2-0.2-0.5L121.7,28.6z M131.8,42.1c1.2,2.3,1.6,2.6,3.7,3.2c0.3,0.1,0.3,0.2,0.3,0.5
+				s-0.2,0.5-0.4,0.5c-0.1,0-0.3-0.1-0.7-0.1c-0.8-0.2-3.2-0.3-4.6-0.3c-1.6,0-3.7,0.1-4.3,0.3c-0.2,0.1-0.3,0.1-0.5,0.1
+				c-0.3,0-0.5-0.3-0.5-0.5c0-0.2,0.1-0.3,0.4-0.3c1.2-0.3,2-1.4,2-2.3c0-0.7-0.7-2.8-1.7-4.9c-0.4-1-0.8-1-3-1h-4.7
+				c-1.7,0-2.2,0.3-2.9,2.2c-1,2.2-1.1,2.7-1.1,3.3c0,1.5,1.1,2.4,3.3,2.7c0.5,0.1,0.7,0.2,0.7,0.5c0,0.3-0.3,0.5-0.6,0.5
+				c-0.3,0-0.6-0.1-1-0.1c-0.8-0.2-1.5-0.3-2.2-0.3c-0.6,0-1.4,0.1-3.8,0.3l-0.9,0.1c-0.3,0-0.5-0.2-0.5-0.5c0-0.3,0.1-0.4,0.5-0.5
+				c1.4-0.5,1.7-1,3.4-4.7l5-11.7c0.4-1,0.7-1.6,0.9-1.9l1.7-3.6c1.5-3.1,1.5-3.1,1.6-3.1c0.3,0,0.8,1,1.5,2.6L131.8,42.1z"/>
+			<path class="st0" d="M148,39.1c0.1,2.8,0.2,3.4,0.9,4.3c0.7,1,1.7,1.5,3.2,1.6c0.5,0,0.7,0.2,0.7,0.6c0,0.3-0.1,0.5-0.6,0.5
+				c-0.1,0-0.1,0-1.9-0.1c-2.5-0.2-2.5-0.2-3-0.2c-1,0-1.2,0-3.4,0.2l-2.5,0.2c-0.4,0.1-0.8,0.1-1,0.1c-0.3,0-0.5-0.2-0.5-0.5
+				c0-0.5,0.2-0.7,1-0.7c2.3-0.3,3.2-1.6,3-4.5V24.3c0-1.6-0.3-1.9-1.9-1.9c-2.6,0-4.2,0.3-5.2,0.8c-1,0.5-1.2,1-1.7,3.2
+				c-0.3,1-0.4,1.3-0.8,1.3c-0.3,0-0.6-0.2-0.6-0.6c0-0.1,0-0.1,0.1-1c0.1-0.5,0.1-0.5,0.3-2.2c0.1-0.5,0.2-1.1,0.2-1.6
+				c0.1-0.4,0.1-0.8,0.2-1.1c0.1-0.6,0.2-0.7,0.7-0.7c0.1,0,0.4,0,0.7,0.1c0.3,0.1,1.1,0.1,2,0.1l3.8,0.1c3.6,0.1,3.6,0.1,4.6,0.1
+				c2.1,0,7.1-0.1,9.1-0.2l1.4-0.1c1,0,1,0,1.1,2.2c0.1,0.9,0.2,1.4,0.2,1.5c0.1,0.5,0.2,1.4,0.2,1.6c0,0.3-0.2,0.6-0.5,0.6
+				c-0.3,0-0.5-0.2-0.6-0.7c-0.2-1-1-2-1.6-2.6c-0.7-0.5-1.5-0.6-3.2-0.6c-3.6,0-4.1,0.3-4.1,2.6L148,39.1L148,39.1z"/>
+			<path class="st0" d="M175.3,39.1c0.1,2.8,0.2,3.4,0.9,4.3c0.7,1,1.7,1.5,3.2,1.6c0.5,0,0.7,0.2,0.7,0.6c0,0.3-0.1,0.5-0.6,0.5
+				c-0.1,0-0.1,0-1.9-0.1c-2.5-0.2-2.5-0.2-3-0.2c-1,0-1.2,0-3.4,0.2l-2.5,0.2c-0.4,0.1-0.8,0.1-1,0.1c-0.3,0-0.5-0.2-0.5-0.5
+				c0-0.5,0.2-0.7,1-0.7c2.3-0.3,3.2-1.6,3-4.5V24.3c0-1.6-0.3-1.9-1.9-1.9c-2.6,0-4.2,0.3-5.2,0.8c-1,0.5-1.2,1-1.7,3.2
+				c-0.3,1-0.4,1.3-0.8,1.3s-0.6-0.2-0.6-0.6c0-0.1,0-0.1,0.1-1c0.1-0.5,0.1-0.5,0.3-2.2c0.1-0.5,0.2-1.1,0.2-1.6
+				c0.1-0.4,0.1-0.8,0.2-1.1c0.1-0.6,0.2-0.7,0.7-0.7c0.1,0,0.4,0,0.7,0.1c0.3,0.1,1.1,0.1,2,0.1l3.8,0.1c3.6,0.1,3.6,0.1,4.6,0.1
+				c2.1,0,7.1-0.1,9.1-0.2l1.4-0.1c1,0,1,0,1.1,2.2c0.1,0.9,0.2,1.4,0.2,1.5c0.1,0.5,0.2,1.4,0.2,1.6c0,0.3-0.2,0.6-0.5,0.6
+				c-0.3,0-0.5-0.2-0.6-0.7c-0.2-1-1-2-1.6-2.6c-0.7-0.5-1.5-0.6-3.2-0.6c-3.6,0-4.1,0.3-4.1,2.6L175.3,39.1L175.3,39.1z"/>
+			<path class="st0" d="M196.7,28.6c-0.5-1.3-1-2-1.2-2c-0.2,0-0.2,0-1.2,2.1l-2.2,5c-0.3,0.8-0.3,0.8-0.3,1c0,0.5,0.3,0.6,1.4,0.6
+				h5c1,0,1.1-0.1,1.1-0.3c0-0.1,0-0.2-0.2-0.5L196.7,28.6z M206.7,42.1c1.2,2.3,1.6,2.6,3.7,3.2c0.3,0.1,0.3,0.2,0.3,0.5
+				s-0.2,0.5-0.4,0.5c-0.1,0-0.3-0.1-0.7-0.1c-0.8-0.2-3.2-0.3-4.6-0.3c-1.6,0-3.7,0.1-4.3,0.3c-0.2,0.1-0.3,0.1-0.5,0.1
+				c-0.3,0-0.5-0.3-0.5-0.5c0-0.2,0.1-0.3,0.4-0.3c1.2-0.3,2-1.4,2-2.3c0-0.7-0.7-2.8-1.7-4.9c-0.4-1-0.8-1-3-1h-4.7
+				c-1.7,0-2.2,0.3-2.9,2.2c-1,2.2-1.1,2.7-1.1,3.3c0,1.5,1.1,2.4,3.3,2.7c0.5,0.1,0.7,0.2,0.7,0.5c0,0.3-0.3,0.5-0.6,0.5
+				c-0.3,0-0.6-0.1-1-0.1c-0.8-0.2-1.5-0.3-2.2-0.3c-0.6,0-1.4,0.1-3.8,0.3l-0.9,0.1c-0.3,0-0.5-0.2-0.5-0.5c0-0.3,0.1-0.4,0.5-0.5
+				c1.4-0.5,1.7-1,3.4-4.7l5-11.7c0.4-1,0.7-1.6,0.9-1.9l1.7-3.6c1.5-3.1,1.5-3.1,1.6-3.1c0.3,0,0.8,1,1.5,2.6L206.7,42.1z"/>
+			<path class="st0" d="M231.6,35.8c1.5,1.7,2,2.1,2.3,2.1c0.2,0,0.3-0.2,0.4-0.5c0.1-0.3,0.2-6.6,0.2-8.6c0-5.6-0.9-7.1-4.3-7.4
+				c-0.5-0.1-0.6-0.2-0.6-0.4c0-0.3,0.2-0.5,0.5-0.5c0.6,0,0.8,0.1,2.2,0.2c0.6,0.1,1.2,0.1,1.6,0.1c0.8,0,2.3-0.1,4.1-0.3
+				c0.2-0.1,0.5-0.1,0.6-0.1c0.3,0,0.5,0.2,0.5,0.5c0,0.3-0.2,0.5-0.6,0.6c-1.7,0.3-2.5,2-2.4,5.1l-0.3,11.6
+				c-0.1,2.2-0.1,2.2-0.1,2.8c0,1.7,0.1,3.5,0.1,4.2v0.3c0,0.3-0.1,0.5-0.3,0.5s-0.5-0.2-0.7-0.4L218,27c-0.4-0.5-0.5-0.5-0.6-0.5
+				c-0.3,0-0.5,0.3-0.5,1.4v7c0.1,8.7,0.4,9.6,4.1,10.1c0.4,0.1,0.6,0.2,0.6,0.5c0,0.3-0.2,0.5-0.5,0.5c-0.1,0-0.5-0.1-0.8-0.1
+				c-1-0.2-2.5-0.3-3.4-0.3c-1,0-2.6,0.1-3.4,0.3c-0.3,0.1-0.8,0.1-1,0.1c-0.3,0-0.5-0.2-0.5-0.5c0-0.3,0.1-0.3,0.5-0.5
+				c2.4-1,2.5-1.4,2.8-9.5v-2.2v-5.7c0.1-3.6-1.5-5.9-4.2-6c-0.4-0.1-0.6-0.2-0.6-0.5c0-0.3,0.2-0.5,0.6-0.5l1.2,0.1
+				c1.5,0,2.8-0.1,3.9-0.2c0.3-0.1,0.8-0.1,1-0.1c0.7,0,0.8,0.1,1.9,1.4c0.2,0.2,0.2,0.2,1.4,1.7c0.8,1,1,1.3,1.2,1.4L231.6,35.8z"
+				/>
+			<path class="st0" d="M244.4,31.8c0,7.9,3.8,13.3,9.4,13.3c2.4,0,4.7-1.1,6-2.8c1.4-1.9,2.3-5.1,2.3-8.1c0-3.6-1.2-7.2-3.3-9.6
+				c-1.6-1.8-4.1-3-6.6-3C247.4,21.5,244.4,25.4,244.4,31.8 M266.4,32.3c0,4.2-1.7,8.4-4.5,11c-2.2,2-5.4,3.2-9,3.2
+				c-8,0-13.1-5.1-13.1-13c0-3.8,1.6-7.7,4.1-9.9c2.4-2.2,5.9-3.5,9.7-3.5C261.3,20.1,266.4,25,266.4,32.3"/>
+			<path class="st0" d="M273.6,31.8c0,7.9,3.8,13.3,9.4,13.3c2.4,0,4.7-1.1,6-2.8c1.4-1.9,2.3-5.1,2.3-8.1c0-3.6-1.2-7.2-3.3-9.6
+				c-1.6-1.8-4.1-3-6.6-3C276.6,21.5,273.6,25.4,273.6,31.8 M295.6,32.3c0,4.2-1.7,8.4-4.5,11c-2.2,2-5.4,3.2-9,3.2
+				c-8,0-13.1-5.1-13.1-13c0-3.8,1.6-7.7,4.1-9.9c2.4-2.2,5.9-3.5,9.7-3.5C290.5,20.1,295.6,25,295.6,32.3"/>
+			<path class="st0" d="M321,26.1c0,0.9,0.1,1.6,0.2,2.6c0.1,0.1,0.1,0.3,0.1,0.3c0,0.3-0.2,0.5-0.6,0.5c-0.3,0-0.3-0.2-0.5-0.8
+				c-1-4.2-4.8-7.4-9.1-7.4c-5,0-8.3,4.3-8.3,11c0,7,3.5,12.6,7.9,12.6c1.6,0,4.3-0.9,5.4-1.7c0.7-0.5,1-1.8,1-4.1
+				c0-2.9-1-3.9-3.8-4.1c-0.3,0-0.6-0.2-0.6-0.5c0-0.3,0.2-0.5,0.7-0.5c0.1,0,0.3,0,0.6,0.1c1.5,0.2,2.3,0.2,4.1,0.2
+				c1.5,0,2.6-0.1,3.4-0.2c0.6-0.1,1-0.1,1.4-0.1c0.3,0,0.6,0.2,0.6,0.5c0,0.3-0.2,0.5-0.6,0.6c-1.5,0.3-1.9,1.3-1.9,4.4
+				c0,0.3,0,0.8,0.1,1c0.1,0.6,0.1,1,0.1,1.4c0,0.7-0.3,1-1.2,1.4c-0.2,0.1-1.4,0.5-2.9,1.3c-3,1.3-5.4,1.9-7.6,1.9
+				c-3.2,0-6-1.2-8.1-3.4c-2.2-2.2-3.3-5.2-3.3-9c0-7.9,5.6-14.1,12.7-14.1c2.2,0,4.2,0.5,7.2,1.8c0.8,0.3,1.1,0.5,1.4,0.5
+				c0.3,0,0.3-0.1,0.6-0.3c0.2-0.1,0.3-0.2,0.5-0.2c0.4,0,0.6,0.2,0.6,0.6v1.3L321,26.1z"/>
+			<path class="st0" d="M335.9,28.6c-0.5-1.3-1-2-1.2-2c-0.2,0-0.2,0-1.2,2.1l-2.2,5c-0.3,0.8-0.3,0.8-0.3,1c0,0.5,0.3,0.6,1.4,0.6
+				h5c1,0,1.1-0.1,1.1-0.3c0-0.1,0-0.2-0.2-0.5L335.9,28.6z M346,42.1c1.2,2.3,1.6,2.6,3.7,3.2c0.3,0.1,0.3,0.2,0.3,0.5
+				s-0.2,0.5-0.4,0.5c-0.1,0-0.3-0.1-0.7-0.1c-0.8-0.2-3.2-0.3-4.6-0.3c-1.6,0-3.7,0.1-4.3,0.3c-0.2,0.1-0.3,0.1-0.5,0.1
+				c-0.3,0-0.5-0.3-0.5-0.5c0-0.2,0.1-0.3,0.4-0.3c1.2-0.3,2-1.4,2-2.3c0-0.7-0.7-2.8-1.7-4.9c-0.4-1-0.8-1-3-1H332
+				c-1.7,0-2.2,0.3-2.9,2.2c-1,2.2-1.1,2.7-1.1,3.3c0,1.5,1.1,2.4,3.3,2.7c0.5,0.1,0.7,0.2,0.7,0.5c0,0.3-0.3,0.5-0.6,0.5
+				c-0.3,0-0.6-0.1-1-0.1c-0.8-0.2-1.5-0.3-2.2-0.3c-0.6,0-1.4,0.1-3.8,0.3l-0.9,0.1c-0.3,0-0.5-0.2-0.5-0.5c0-0.3,0.1-0.4,0.5-0.5
+				c1.4-0.5,1.7-1,3.4-4.7l5-11.7c0.4-1,0.7-1.6,0.9-1.9l1.7-3.6c1.5-3.1,1.5-3.1,1.6-3.1c0.3,0,0.8,1,1.5,2.6L346,42.1z"/>
+			<path class="st0" d="M43.6,22.4l4.2-18.7H22.5c-4.8,0-8.4,0.6-11.1,1.9C8,7.3,5.6,10.3,4.8,14.2L0.4,33.9c-0.8,3.4-0.3,6,1.4,8.1
+				c2.1,2.8,6,3.9,12.7,3.9h23.9l3.3-14.6H22.1l2.1-9L43.6,22.4L43.6,22.4z"/>
+			<path class="st1" d="M19.3,33.5H39l-2.3,10.3H14.4c-6,0-9.4-1-11-3.1c-1.2-1.6-1.5-3.6-1-6.3l4.5-19.7c0.7-3.2,2.6-5.6,5.5-7
+				C14.8,6.5,18.1,6,22.6,6h22.6L42,20.2H26.7l1-4h-4.5L19.3,33.5z"/>
+			<path class="st2" d="M43.5,7.5L41,18.8H28.8l1-4h-7.5L17.7,35h19.7l-1.7,7.3H14.6c-7.9,0-11.9-1.5-10.5-7.6L8.5,15
+				c1.3-5.9,6.4-7.6,14.2-7.6L43.5,7.5L43.5,7.5z"/>
+		</g>
+       </svg></a></div><div class="widget-area header-widget-area"><nav class="nav-secondary" aria-label="Secondary"><div class="wrap"><ul id="menu-secondary-menu-placeholder" class="menu genesis-nav-menu menu-secondary js-superfish"><li class="menu-item home-icon-menu-item"><a title="Blog Homepage" href="https://blog.utc.edu" rel="blog home"><span class="screen-reader-text">UTC Blogs</span><span class="ionicons ion-md-home"></span></a></li><li class="menu-item search-icon-menu-item"><a title="Search" href="#header-search-wrap" aria-controls="header-search-wrap" aria-expanded="false" role="button" class="toggle-header-search"><span class="screen-reader-text">Show Search</span><span class="ionicons ion-ios-search"></span></a></li><li class="menu-item ribbon-container"><div class="ribbon-wrapper">
+    <a href="https://www.utc.edu/apply" title="Apply Now"> 
+    <div id="menuribbon" class="ribbon" style="--color: #112e51;">
+      <div class="ribbon-content">
+        <p id="apply-now-ribbon" class="apply-now-ribbon">Apply</br>Now</p>
+      </div>
+    </div>
+    </a>
+  </div></li></ul></div></nav></div></div><nav class="nav-primary" aria-label="Main" id="genesis-nav-primary"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary js-superfish"><li id="menu-item-80" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-80"><a href="#" itemprop="url" class="sf-with-ul"><span itemprop="name">I am…</span> <span class="ionicons ion-md-arrow-dropdown"></span></a>
+                <ul class="sub-menu level-2">
+                    <li id="menu-item-81" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-81"><a href="https://www.utc.edu/about/student-resources" itemprop="url"><span itemprop="name">…a student.</span></a></li>
+                    <li id="menu-item-85" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-85"><a href="https://www.utc.edu/enrollment-management-and-student-affairs/veteran-and-military-affairs" itemprop="url"><span itemprop="name">…a veteran.</span></a></li>
+                    <li id="menu-item-83" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-83"><a href="https://alumni.utc.edu/?_gl=1*17hh3no*_gcl_aw*R0NMLjE3MjQxNzU4NTMuQ2p3S0NBandfWkMyQmhBUUVpd0FYU2dDbHNJU3dhb1N0bjVYUVU0SFd2LUJmZmhoeTZuLXNodGJhR1hxQ2pCd19hZ3h2WjlMdDVwLV9Sb0NISU1RQXZEX0J3RQ..*_gcl_au*NjE1NzA3OTE5LjE3MjQ3ODA3NTA." itemprop="url"><span itemprop="name">…an alum.</span></a></li>
+                    <li id="menu-item-84" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-84"><a href="https://www.utc.edu/enrollment-management-and-student-affairs/admissions/parents" itemprop="url"><span itemprop="name">…a parent.</span></a></li>
+                    <li id="menu-item-82" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-82"><a href="https://www.utc.edu/about/faculty-and-staff-resources" itemprop="url"><span itemprop="name">…faculty or staff.</span></a></li>
+                </ul>
+            </li>
+            <li id="menu-item-68" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-68"><a href="#" itemprop="url" class="sf-with-ul"><span itemprop="name">Quick Links</span> <span class="ionicons ion-md-arrow-dropdown"></span></a>
+                <ul class="sub-menu level-2">
+                    <li id="menu-item-77" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-77"><a href="https://calendar.utc.edu/" itemprop="url"><span itemprop="name">Calendar</span></a></li>
+					<li id="menu-item-78" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-78"><a href="https://www.utc.edu/newsroom" itemprop="url"><span itemprop="name">Campus News</span></a></li>
+					<li id="menu-item-70" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-70"><a href="https://utchattanooga.instructure.com/" itemprop="url"><span itemprop="name">Canvas</span></a></li>
+                    <li id="menu-item-80" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-80"><a href="https://www.utc.edu/information-technology/passwords" itemprop="url"><span itemprop="name">Change Password</span></a></li>
+                    <li id="menu-item-74" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-74"><a href="https://www.utc.edu/academic-affairs/registrar/registration-information/class-schedule" itemprop="url"><span itemprop="name">Class Schedule</span></a></li>
+					<li id="menu-item-75" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-75"><a href="https://www.utc.edu/enrollment-management-and-student-affairs/care" itemprop="url"><span itemprop="name">Crisis Resources</span></a></li>
+                    <li id="menu-item-76" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-76"><a href="https://www.utc.edu/library" itemprop="url"><span itemprop="name">Library</span></a></li>
+                    <li id="menu-item-71" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-71"><a href="https://mail.google.com/a/mocs.utc.edu" itemprop="url"><span itemprop="name">Mocs Mail+</span></a></li>
+                    <li id="menu-item-72" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-72"><a href="https://mocsyncorgs.utc.edu/" itemprop="url"><span itemprop="name">MocsSync</span></a></li>
+					<li id="menu-item-69" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-69"><a href="https://mymocs.utc.edu/" itemprop="url"><span itemprop="name">MyMocsNet</span></a></li>
+                    <li id="menu-item-73" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-73"><a href="https://m365.cloud.microsoft/login" itemprop="url"><span itemprop="name">O365</span></a></li>
+                </ul>
+            </li></ul></div></nav><div class="custom-cta"><a id="schedule-cta" href="https://www.utc.edu/enrollment-management-and-student-affairs/admissions/visit" class="button text">Visit Us</a> <a id="request-cta" href="https://engagecms-100972.campusnexus.cloud/inquiry-explore-utc?_gl=1*15isba5*_gcl_aw*R0NMLjE3MjQxNzU4NTMuQ2p3S0NBandfWkMyQmhBUUVpd0FYU2dDbHNJU3dhb1N0bjVYUVU0SFd2LUJmZmhoeTZuLXNodGJhR1hxQ2pCd19hZ3h2WjlMdDVwLV9Sb0NISU1RQXZEX0J3RQ..*_gcl_au*NjE1NzA3OTE5LjE3MjQ3ODA3NTA.*_ga*MTg2ODgxODgyOC4xNzA0Mzk1NzE5*_ga_N9YHC21WM8*MTcyODY2OTY4Mi41NTUuMS4xNzI4NjcxNjYzLjU4LjAuMA..*_ga_KSFZHW1D8P*MTcyODY2OTY4Mi44OC4xLjE3Mjg2NzE2NjEuNjAuMC4w" class="button text">Request Info</a></div></div></header><div id="header-search-wrap" class="header-search-wrap"><form class="search-form" method="get" action="https://blog.utc.edu/" role="search"><label class="search-form-label screen-reader-text" for="searchform-1">Search this website</label><input class="search-form-input" type="search" name="s" id="searchform-1" placeholder="Search this website"><input class="search-form-submit" type="submit" value="Search"><meta content="https://blog.utc.edu/?s={s}"></form> <a href="#" role="button" aria-expanded="false" aria-controls="header-search-wrap" class="toggle-header-search close"><span class="screen-reader-text">Hide Search</span><span class="ionicons ion-ios-close"></span></a></div><header class="entry-header"></header><div class="site-inner"><div class="wrap"><div class="content-sidebar-wrap"><h1 id="site-name-title" style="margin-top:0;width:100%">UTC Blogs</h1><main class="content" id="genesis-content"><article class="post-42 page type-page status-publish entry"><div class="entry-content">
+<p class="wp-block-paragraph">Stay up to date with the happenings on campus and around Chattanooga. Find updates about UTC&#8217;s campus news, special interest stories, department updates and student spotlights!</p>
+
+
+
+<p class="wp-block-paragraph">Read more about our Mocs experiences.</p>
+
+
+
+<div class="blog-anchor-list">
+<div>
+<p><a href="#updates">Campus Updates</a></p>
+<p><a href="#cge">Center for Global Education</a></p>
+<p><a href="#crer">Center for Regional Economic Research</a></p>
+<p><a href="#communication">College of Arts &amp; Sciences: Communication</a></p>
+<p><a href="#business">Gary W. Rollins College of Business</a></p>
+</div>
+<div>
+<p><a href="#history">History</a></p>
+<p><a href="#it">IT Systems Status</a></p>
+<p><a href="#orsp">ORSP Updates and Grant Opportunities</a></p>
+<p><a href="#parents">Parent and Family Association</a></p>
+<p><a href="#safety">Public Safety Notices</a></p>
+</div>
+<div>
+<p><a href="#quantum">Quantum Center</a></p>
+<p><a href="#library">UTC Library</a></p>
+<p><a href="#toh">TOH@UTC</a></p>
+<p><a href="#news">UTC News</a></p>
+</div>
+</div>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="news"><a href="https://blog.utc.edu/news/">Latest UTC News</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-9 post-81341 category-academics category-advancement-and-alumni category-applied-science category-bas-it category-campus category-chemistry-physics category-civil-engineering category-college-of-arts-sciences category-college-of-engineering-and-computer-science category-college-of-health-education-and-professional-studies category-college-of-nursing category-communication category-community category-computer-science category-electrical-engineering category-events-entertainment category-faculty-and-staff category-finance category-college-of-business category-graduate-school category-honors-and-awards category-honors-college-2 category-lead-story category-marketing category-news category-office-of-the-chancellor category-online-learning category-political-science category-research-academics category-sociology-anthropology-and-geography category-students tag-alayna-grover tag-archaeology tag-brian-freeman tag-bridgette-greene tag-chancellor-lori-bruce tag-chancellor-lori-mann-bruce tag-charles-kimbrough tag-commencement-2026 tag-creating-the-mocs-experience tag-cultivating-a-culture-of-innovation tag-goal-1-1-expand-utcs-educational-footprint-strategic-plan-2030 tag-goal-1-2-enhance-learner-success-strategic-plan-2030 tag-goal-1-4-alumni-development-and-engagement-strategic-plan-2030 tag-goal-5-1-community-engagement-strategic-plan-2030 tag-joseph-rush tag-leadership-and-learning-leap-program tag-leap-program tag-leveraging-our-special-place-as-chattanoogas-university tag-mitch-patel tag-neel-patel tag-nick-wilkinson tag-operating-with-excellence tag-parker-graham tag-peggy-reisser tag-sean-kidd tag-taylor-williamson tag-tivoli-theatre-foundation tag-tom-laufenberg tag-vision-hospitality-group" style=""><span class="netsposts-posttitle" style="color: #000000;">“You got this”: UTC to celebrate fall 2026 commencement</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 12/4/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/news"  class="netsposts-source-link">UTC News</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">U.S. Air Force and U.S. Army veteran Charles Kimbrough, who will earn a Bachelor of Applied Science in Information Technology in Cybersecurity, is one of more than 850 UTC students set to cross the stage Dec. 11-12 at McKenzie Arena during the University’s 268th overall commencement.<a href="https://blog.utc.edu/news/2026/12/you-got-this-utc-to-celebrate-fall-2026-commencement/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-9 post-79573 category-academics category-advancement-and-alumni category-applied-science category-college-of-health-education-and-professional-studies category-faculty-and-staff category-library category-news category-students tag-brian-freeman tag-commencement-2026 tag-creating-the-mocs-experience tag-cultivating-a-culture-of-innovation tag-goal-1-2-enhance-learner-success-strategic-plan-2030 tag-goal-1-3-placement-strategic-plan-2030 tag-goal-1-4-alumni-development-and-engagement-strategic-plan-2030 tag-goal-2-2-faculty-staff-success-strategic-plan-2030 tag-leadership-and-learning-leap-program tag-leap-program tag-leveraging-our-special-place-as-chattanoogas-university tag-mike-breakey tag-mocs-learn-mocs-do-mocs-lead tag-operating-with-excellence tag-tennessee-intercolleague-scholastic-legislators tag-tennessee-state-university" style=""><span class="netsposts-posttitle" style="color: #000000;">For Brian Freeman, the work is the reward</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 12/3/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/news"  class="netsposts-source-link">UTC News</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">Brian Freeman’s 42-year journey toward a degree wasn’t a matter of if, but of when, and he learned that the journey itself matters. He has spent the past two semesters working toward it through the University of Tennessee at Chattanooga Leadership and Learning (LEAP) program.<a href="https://blog.utc.edu/news/2026/12/for-brian-freeman-the-work-is-the-reward/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="updates"><a href="https://blog.utc.edu/campus-weekly/">Latest Campus Updates</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-138 post-31262 category-campus category-faculty-staff category-news category-students-news" style=""><span class="netsposts-posttitle" style="color: #000000;">November 2026 Sponsored Program Activity</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 12/4/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/campus-weekly"  class="netsposts-source-link">Campus Updates</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">Congratulations!
+The following UTC Faculty and Staff have attracted $801,669 in external grant and contract awards:
+
+Dr. Rahul Jayan (Mechanical Engineering) has received $158,621 from the Los Alamos National Laboratory for the project entitled, "Development of softFQEq machine-learned interatomic potentials."
+
+Dr. Joshua Ammons (Economics) has received $18,648 from the Institute for Humane...<a href="https://blog.utc.edu/campus-weekly/2026/12/november-2026-sponsored-program-activity/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-138 post-30435 category-campus category-faculty-staff category-news" style=""><span class="netsposts-posttitle" style="color: #000000;">Math Kangaroo 2027</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 11/18/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/campus-weekly"  class="netsposts-source-link">Campus Updates</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+
+Math Kangaroo is returning to UTC.
+
+Math Kangaroo is an annual international mathematics competition for students in kindergarten through grade 12. UTC is a host center for the competition, and registration is now open.
+Competition details
+
+ 	Date and time: Thursday, March 18, 2027, 5–6:15 p.m. ET
+ 	Location: University of Tennessee at Chattanooga, Grote Hall, 701 Vine St.,...<a href="https://blog.utc.edu/campus-weekly/2026/11/math-kangaroo-2027/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="quantum"><a href="https://blog.utc.edu/quantum-center/">Quantum Center</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-105 post-348 category-events category-news category-quantum tag-center-for-astrophysics tag-infleqtion tag-ornl tag-quantum tag-quantum-valley-ideas-lab tag-university-of-wisconsin-madison" style=""><span class="netsposts-posttitle" style="color: #000000;">Inaugural Meeting of the UTC Quantum Center Internal and External Advisory Boards</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 10/14/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/quantum-center"  class="netsposts-source-link">Quantum Center</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+The UTC Quantum Center hosted its inaugural Advisory Board meeting on June 16th and June 17th, 2026, bringing together university leaders, researchers and external experts from across the quantum ecosystem for two days of discussion and collaboration in Chattanooga.The meeting provided an opportunity to share updates on the center’s research, education and workforce development activities...<a href="https://blog.utc.edu/quantum-center/2026/10/14/inaugural-meeting-of-the-utc-quantum-center-internal-and-external-advisory-board/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-105 post-345 category-events category-news category-quantum tag-quantum tag-quantum-colloquium-series" style=""><span class="netsposts-posttitle" style="color: #000000;">Quantum Colloquium Series Panel</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 9/21/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/quantum-center"  class="netsposts-source-link">Quantum Center</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+All colloquia take place from 4-5pm in UTC Library Room 435 unless otherwise noted.
+
+
+
+October 8th– Dr. Wonhee Ko,&nbsp;Assistant Professor in Physics and Astronomy at the University of Tennessee at Knoxville&nbsp;
+
+
+
+October 29th&nbsp;– Dr. Lakmali Weerasena, Associate Professor in Mathematics at the University of Tennessee at Chattanooga&nbsp;
+
+
+
+November 12th – Dr. Mohandas Pillai,...<a href="https://blog.utc.edu/quantum-center/2026/09/21/quantum-colloquium-series-panel/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="library"><a href="https://blog.utc.edu/library/">UTC Library</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-41 post-14507 category-news category-special-collections tag-exhibits tag-university-archives tag-university-of-tennessee-at-chattanooga-history" style=""><span class="netsposts-posttitle" style="color: #000000;">Special Collections Exhibition: "If this were played upon a stage now": A History of Theatre at UTC</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 8/25/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/library"  class="netsposts-source-link">UTC Library</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+For more than a century, theatrical performances have been central to the cultural life of the University of Tennessee at Chattanooga (UTC) and the greater Chattanooga community. Special Collections’ new exhibition, "'If this were played upon a stage now': A History of Theatre at UTC", is now on view in the Library’s Roth Grand Reading Room (LIB 402). Drawing on archival holdings, the...<a href="https://blog.utc.edu/library/2026/08/25/special-collections-exhibition-if-this-were-played-upon-a-stage-now-a-history-of-theatre-at-utc/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-41 post-14499 category-news" style=""><span class="netsposts-posttitle" style="color: #000000;">Temporary Relocations</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 7/2/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/library"  class="netsposts-source-link">UTC Library</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+The Department of Facilities Planning and Management (FPM) has advised of a cooling outage impacting the library. This outage is necessary to support ongoing campus renovation and expansion projects. As a result, the library building will be closed from Monday, July 6, 2026 through Wednesday, July 8, 2026, but to ensure continuity of services, the following offices will be temporarily relocated...<a href="https://blog.utc.edu/library/2026/07/02/temporary-relocations/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="cge"><a href="https://blog.utc.edu/center-global-education/">Center for Global Education</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-98 post-8124 category-center-for-global-education category-study-abroad tag-global-education tag-global-mocs tag-mocs-abroad tag-wanderlust" style=""><span class="netsposts-posttitle" style="color: #000000;">More Than a Destination: My Barcelona Story</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 1/23/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/center-global-education"  class="netsposts-source-link">Center for Global Education</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+Studying abroad in Barcelona during Fall 2025 was one of the most meaningful and life-changing experiences I have ever had. When I first chose the WorldStrides (previously ISA) program and decided on Barcelona, I was excited about traveling and experiencing a new culture, but I did not realize how much I would grow as a person. Looking back, I can confidently say that studying abroad helped...<a href="https://blog.utc.edu/center-global-education/2026/01/23/more-than-a-destination-my-barcelona-story/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-98 post-8112 category-center-for-global-education category-study-abroad tag-global-education tag-global-mocs tag-mocs-abroad tag-wanderlust" style=""><span class="netsposts-posttitle" style="color: #000000;">Finding Home Across the World: My Study Abroad Experience in Gwangju, South Korea</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 1/22/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/center-global-education"  class="netsposts-source-link">Center for Global Education</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+Ever since I was a little kid, I knew I wanted to travel. My dad bought me a giant map that we hung on our wall, and together we marked every place we dreamed of going. That map sparked a curiosity that never left me. As I grew older, I began to imagine not just visiting another country, but actually living and learning in one. I wanted to experience life beyond my hometown of Knoxville,...<a href="https://blog.utc.edu/center-global-education/2026/01/22/finding-home-across-the-world-my-study-abroad-experience-in-gwangju-south-korea/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="crer"><a href="https://blog.utc.edu/crer/">Center for Regional Economic Research</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-152 post-770 category-forecast" style=""><span class="netsposts-posttitle" style="color: #000000;">10/15/26: Fall 2026 Forecast for Chattanooga Job Growth</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 10/19/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/crer"  class="netsposts-source-link">Center for Regional Economic Research</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+
+
+
+
+Job growth slowed in the Chattanooga metro area in mid-2024 and has yet to rebound. The CRER’s forecasts for quarterly Chattanooga job growth through 2027 are provided by the blue bars in the middle figure. Job growth over the next five quarters is expected to be weak, primarily because of tepid growth at the national level. Elevated inflation, higher interest rates, and continuing tariff...<a href="https://blog.utc.edu/crer/2026/10/19/10-15-26-fall-2026-forecast-for-chattanooga-job-growth/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-152 post-764 category-research" style=""><span class="netsposts-posttitle" style="color: #000000;">10/15/26: White Paper - Small Business Trends in Chattanooga</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 10/15/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/crer"  class="netsposts-source-link">Center for Regional Economic Research</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+
+
+
+
+A new white paper released by the CRER looks at trends in small business in Chattanooga since 1978. Small firms are much more numerous in Chattanooga than are medium and large firms, although their number has grown much more slowly. Between 1978 and 2023, the number of small firms grew by 27 percent whereas the number of medium and large firms grew by 82 percent.
+
+
+
+There were nearly 36...<a href="https://blog.utc.edu/crer/2026/10/15/10-15-26-white-paper-small-business-trends-in-chattanooga/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="communication"><a href="https://blog.utc.edu/communication/">College of Arts and Sciences: Communication</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-146 post-165 category-uncategorized tag-communication tag-rising-rock" style=""><span class="netsposts-posttitle" style="color: #000000;">9th annual Photo Night features Pulitzer Prize winner</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 2/27/2025</span> <span>in</span>  <span><a href="https://blog.utc.edu/communication"  class="netsposts-source-link">College of Arts and Sciences: Communication</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+
+
+
+
+Pulitzer Prize winning photographer Mike Stewart of the Associated Press will headline a slate of professionals speaking at the University of Tennessee Chattanooga’s ninth annual Photo Night on March 5. 
+
+
+
+The Communication Department event also will feature former Sports Illustrated photographer and current Sony Electronics artisan of imagery Patrick Murphy-Racey, Chattanooga...<a href="https://blog.utc.edu/communication/2025/02/27/9th-annual-photo-night-features-pulitzer-prize-winner/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-146 post-156 category-uncategorized tag-communication tag-rising-rock" style=""><span class="netsposts-posttitle" style="color: #000000;">UTC COMM Students Place 10th in Nation for Writing</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 6/5/2024</span> <span>in</span>  <span><a href="https://blog.utc.edu/communication"  class="netsposts-source-link">College of Arts and Sciences: Communication</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+
+
+
+
+The Hearst Journalism Awards Program recently announced that UTC placed 10th in the nation in its overall intercollegiate writing competition. This the first time UTC has placed in the top 10 of one of the Hearst's overall competitions. UTC in the only university from Tennessee to place in the top 10 of one of the Hearst's five overall competitions this year. 
+
+
+
+The award is the result of a...<a href="https://blog.utc.edu/communication/2024/06/05/utc-comm-students-place-10th-in-nation-for-writing/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="ecs"><a href="https://blog.utc.edu/engineering-computer-science/">Engineering and Computer Science Blog</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-69 post-2595 category-engineering" style=""><span class="netsposts-posttitle" style="color: #000000;">Summer 2026 Dean's List</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 8/18/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/engineering-computer-science"  class="netsposts-source-link">Engineering &amp; Computer Science Blog</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+
+
+
+
+Names in Alphabetical Order
+
+
+
+
+
+
+
+Micah Adams • Engineering Tech Management Construction ManagementKatelyn Albright • Engineering Tech Management Construction ManagementBrandon Allen • Engineering Tech Management Engineering ManagementJacob Allen • Mechanical EngineeringMac Allen • CPSC Software SystemsRease Allen • Engineering Tech Management Construction ManagementCaden...<a href="https://blog.utc.edu/engineering-computer-science/2026/08/18/summer-2026-deans-list/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-69 post-2581 category-engineering tag-college-of-engineering-student-success tag-deans-list" style=""><span class="netsposts-posttitle" style="color: #000000;">Spring 2026 Dean's List</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 5/15/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/engineering-computer-science"  class="netsposts-source-link">Engineering &amp; Computer Science Blog</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">View the Spring 2026 College of Engineering and Computer Science Dean’s List and discover students recognized for academic excellence and high achievement.<a href="https://blog.utc.edu/engineering-computer-science/2026/05/15/cecs-deans-list-spring2026/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="business"><a href="https://blog.utc.edu/business">Gary W. Rollins College of Business</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-40 post-3475 category-veteran-entrepreneurship-program tag-bloombig tag-free-business-program-for-veterans tag-gary-w-rollins-college-of-business tag-greg-compton tag-sara-davidson tag-u-s-air-force tag-university-of-tennessee-at-chattanooga tag-utc-entrepreneurship tag-vep-boot-camp tag-veteran-small-business-help tag-veteran-owned-business-training" style=""><span class="netsposts-posttitle" style="color: #000000;">Air Force veteran Sara Davidson finds clarity and community at VEP</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 12/2/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/business"  class="netsposts-source-link">Gary W. Rollins College of Business</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+
+
+
+
+When Sara Davidson retired from the Air Force after 20 years, she had a business idea she believed in but no experience running a business. A search for entrepreneurship programs built for veterans led her to the Veterans Entrepreneurship Program (VEP) at the University of Tennessee at Chattanooga's Gary W. Rollins College of Business.
+
+
+
+UTC’s VEP helps veterans launch and grow their own...<a href="https://blog.utc.edu/business/2026/12/02/veterans-entrepreneurship-program-sara-davidson/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-40 post-3438 category-cob-students category-guest-blog tag-aacsb-accredited-business-school tag-business tag-business-degree-chattanooga tag-business-school-accreditation tag-business-students tag-chattanooga tag-college-of-business tag-marketing-and-communications-internship tag-rollins-college-of-business tag-student-perspective-marketing tag-students tag-utc tag-utc-marketing-student" style=""><span class="netsposts-posttitle" style="color: #000000;">What AACSB accreditation means to me as a UTC marketing student</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 12/1/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/business"  class="netsposts-source-link">Gary W. Rollins College of Business</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+As a junior marketing student at UTC, I’ve started to realize how important it is to choose a college that prepares you for more than just earning a degree. At the Gary W. Rollins College of Business, I’ve had opportunities to grow as a student in the classroom, gain hands-on experience in my internship and build skills that I know will help me in my future career. One thing that makes my...<a href="https://blog.utc.edu/business/2026/12/01/what-aacsb-accreditation-means-rcob-student/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="history"><a href="https://blog.utc.edu/history/">History</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-76 post-3574 category-department-news category-history-news category-public-history tag-department-news tag-events tag-history-news tag-public-history tag-susan-eckelmann-berghel tag-what-history-teaches-you tag-what-you-can-do-with-a-history-degree tag-why-history-matters" style=""><span class="netsposts-posttitle" style="color: #000000;">Family History Harvest: Preserving Family Stories Through Food</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 11/13/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/history"  class="netsposts-source-link">History</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">Every family recipe tells a story. In this workshop, led by oral historian Peggy Douglas, we'll explore how food traditions can preserve family history and strengthen genealogical research. Through guided discussion and hands-on activities, we'll discover practical ways to record, preserve, and pass down the memories, traditions, and personal histories that make family recipes treasured heirlooms for future generations.  Attendees will learn how to document and share a treasured recipe by making a zine - a simple, customizable, do-it-yourself booklet.<a href="https://blog.utc.edu/history/2026/11/13/family-history-harvest-preserving-family-stories-through-food/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-76 post-3567 category-department-news category-faculty-news category-history-news category-student-news tag-department-news tag-faculty-news tag-history-news tag-john-swanson tag-student-news tag-what-history-teaches-you tag-why-history-matters" style=""><span class="netsposts-posttitle" style="color: #000000;">Support the Department Holocaust Study Trip to Germany!</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 11/9/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/history"  class="netsposts-source-link">History</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">In March 2027, fifteen UTC students will travel to Berlin and Kraków with Professor John C. Swanson to meet with Holocaust scholars, take part in museum workshops, and visit Holocaust-related sites across Germany and Poland. These students will study the Holocaust in a history course with Professor Swanson during the spring semester, then travel to Europe together over Spring Break 2027. Standing in these places in person will deepen their understanding of this crucial period in a way no classroom can.<a href="https://blog.utc.edu/history/2026/11/09/support-the-department-holocaust-study-trip-to-germany/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="it"><a href="https://blog.utc.edu/itstatus/">Information Technology Systems Status</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-132 post-3311 category-system-issues-outage" style=""><span class="netsposts-posttitle" style="color: #000000;">Housing Application Payment System Issue</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 12/3/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/itstatus"  class="netsposts-source-link">Information Technology Systems Status</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+Issue Reported on December 3 at 4:30p.m
+
+
+
+Student may encounter an issue when attempting to pay the housing application fee.  The error message indicates the UPay site is unavailable. Our payment vendor has indicated this is a known issue and they are working on a solution. We will post an update as soon as we have more information.
+
+
+
+
+<a href="https://blog.utc.edu/itstatus/housing-application-payment-system-issue/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-132 post-3306 category-resolved" style=""><span class="netsposts-posttitle" style="color: #000000;">Digital Measures</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 11/30/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/itstatus"  class="netsposts-source-link">Information Technology Systems Status</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+Status Update at 11:41am on December 1: The Digital Measures login has been restored, and you should now be able to access the system as usual.
+
+
+
+Thank you for your patience as we worked to resolve this issue. If you have questions or run into any trouble with Digital Measures, please submit a support request.
+
+
+
+Outage Reported on November 30:  When attempting to log into Digital Measures you...<a href="https://blog.utc.edu/itstatus/digital-measures/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="orsp"><a href="https://blog.utc.edu/research-sponsored-programs/">ORSP Updates and Grant Opportunities</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-62 post-1705 category-recent-awards-and-submissions tag-awards tag-grants tag-orsp tag-research" style=""><span class="netsposts-posttitle" style="color: #000000;">November 2026 Sponsored Program Activity</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 12/4/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/research-sponsored-programs"  class="netsposts-source-link">ORSP News &amp; Events</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+NOVEMBER 2026 AWARDS AND PROPOSALS
+
+
+
+Congratulations! The following UTC Faculty and Staff have attracted $801,669 in external grant and contract awards:
+
+
+
+
+Dr. Rahul Jayan (Mechanical Engineering) has received $158,621 from the Los Alamos National Laboratory for the project entitled, "Development of softFQEq machine-learned interatomic potentials."
+
+
+
+Dr. Joshua Ammons (Economics) has received...<a href="https://blog.utc.edu/research-sponsored-programs/2026/12/04/november-2026-sponsored-program-activity/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-62 post-1699 category-recent-awards-and-submissions tag-awards tag-grants tag-orsp tag-research" style=""><span class="netsposts-posttitle" style="color: #000000;">October 2026 Sponsored Program Activity</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 11/10/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/research-sponsored-programs"  class="netsposts-source-link">ORSP News &amp; Events</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+OCTOBER 2026 AWARDS AND PROPOSALS
+
+
+
+Congratulations! The following UTC Faculty and Staff have attracted $536,900 in external grant and contract awards:
+
+
+
+
+Sean O'Brien and Benjamin Chassen (Campus Law Enforcement), in collaboration with the Financial Commission for Appalachia HIDTA have received $19,000 from the US Executive Department for the project entitled, "Annual Drug Enforcement...<a href="https://blog.utc.edu/research-sponsored-programs/2026/11/10/october-2026-sponsored-program-activity/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="parents"><a href="https://blog.utc.edu/parent-and-family-assc/">Parent and Family Association</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-145 post-552 category-uncategorized" style=""><span class="netsposts-posttitle" style="color: #000000;">PFA Newsletter - November 2026</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 11/2/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/parent-and-family-assc"  class="netsposts-source-link">Parent and Family Association</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+UTC Parents and Families,
+
+
+
+As November begins, we are reminded of the importance of gratitude, community, and connection. With the fall semester quickly coming to a close, we want to take a moment to recognize the hard work and dedication of our Mocs. Whether your student is navigating their first semester at UTC or preparing for graduation, this time of year is an opportunity to reflect on...<a href="https://blog.utc.edu/parent-and-family-assc/2026/11/02/pfa-newsletter-november-2026/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-145 post-521 category-uncategorized" style=""><span class="netsposts-posttitle" style="color: #000000;">PFA Newsletter - October 2026</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 10/2/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/parent-and-family-assc"  class="netsposts-source-link">Parent and Family Association</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+UTC Parents and Families,
+
+
+
+The Fall 2026 semester is in full swing! As midterms approach, many students experience lots of stress and pressure. Balancing exams, papers, and assignments can be overwhelming and it is normal for your student to feel the pressure of the semester. This month we are here to support you as you support your students in this stressful time. 
+
+
+
+At UTC, we are deeply...<a href="https://blog.utc.edu/parent-and-family-assc/2026/10/02/pfa-newsletter-october-2026/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="safety"><a href="https://blog.utc.edu/public-safety-notices/">Public Safety Notices</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-156 post-326 category-campus-operations" style=""><span class="netsposts-posttitle" style="color: #000000;">Modification to Campus Operations and Weather Warning for 1/10/25 - 1/11/25 (1/9/2025)</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 1/9/2025</span> <span>in</span>  <span><a href="https://blog.utc.edu/public-safety-notices"  class="netsposts-source-link">Public Safety Notices</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+
+
+
+
+
+UTC Community:
+The National Weather Service (NWS) has issued a Winter Storm Warning from Friday, January 10, 2025 at 7:00 AM through Saturday, January 11, 2025 at 7:00 AM EST.
+The safety of the University community is always our top priority. 
+Modification to Campus Operations
+
+Thursday, January 9, 2025
+
+No changes to campus operations. 
+Athletics encourages fans to cheer on the Men's...<a href="https://blog.utc.edu/public-safety-notices/2025/01/09/modification-to-campus-operations-and-weather-warning-for-1-10-25-1-11-25-1-9-2025/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-156 post-296 category-utc-alert-timely-warning" style=""><span class="netsposts-posttitle" style="color: #000000;">UTC-ALERT: Timely Warning Update</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 11/12/2024</span> <span>in</span>  <span><a href="https://blog.utc.edu/public-safety-notices"  class="netsposts-source-link">Public Safety Notices</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+
+
+
+
+
+Update to the UTC-ALERT: Timely Warning sent on November 4, 2024. 
+On Saturday, November 2, 2024, the UTC Police Department (UTCPD) received a report of an alleged aggravated assault, robbery, and fondling incident that began off-campus and ended in UTC Parking Lot #62. A Timely Warning was sent to alert the UTC community. After a thorough investigation by the UTCPD, it was determined that...<a href="https://blog.utc.edu/public-safety-notices/2024/11/12/utc-alert-timely-warning-update/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+
+
+
+<p class="blog-subhead wp-block-paragraph" id="toh"><a href="https://blog.utc.edu/toh/">TOH@UTC</a></p>
+
+
+<div class="netsposts-menu"></div><div class="netsposts-screen"><div class="netsposts-block-wrapper current"><div class="netsposts-items"><div class="netsposts-content blog-154 post-207 category-uncategorized category-updates tag-connection-and-community tag-growth tag-ownership tag-protection-from-harm tag-tohutc" style=""><span class="netsposts-posttitle" style="color: #000000;">TOH@UTC Updates for Spring 2026: Evidence of continued progress</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 3/28/2026</span> <span>in</span>  <span><a href="https://blog.utc.edu/toh"  class="netsposts-source-link">TOH@UTC</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+As we move through the Spring 2026 semester, here is an update on the status of the ongoing Total Organizational Health (TOH@UTC) initiative here at UTC. As a reminder, this initiative remains a data-driven effort to build a culture that protects and promotes "worker health" (physical, psychological, and social well-being) and "organizational health" (resilience and adaptability) within our...<a href="https://blog.utc.edu/toh/2026/03/28/tohutc-updates-for-spring-2026-evidence-of-continued-progress/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="netsposts-content blog-154 post-191 category-toh-resource tag-connection-and-community tag-health tag-protection-from-harm tag-support tag-tohutc tag-well-being" style=""><span class="netsposts-posttitle" style="color: #000000;">Understanding and Managing Emotions at Work: A TOH@UTC Guide</span><div class="netsposts-source" style="margin-bottom: 5px;width: 100%;"><span>Published</span><span> 12/2/2025</span> <span>in</span>  <span><a href="https://blog.utc.edu/toh"  class="netsposts-source-link">TOH@UTC</a></span><br/></div><div class="netsposts-excerpt" style="color: #000000;">
+Generated with AI (12/2/25)
+
+
+
+A common challenge encountered when working with leaders across campus is how to identify, understand, and generally work with the emotions and emotional experiences of their employees. There is no shortcut to doing that type of listening, learning, and relationship building work. It is not easy, but it is necessary as we work to build and sustain a culture that...<a href="https://blog.utc.edu/toh/2025/12/02/understanding-and-managing-emotions-at-work-a-tohutc-guide/"  class="netsposts-read-more-link">read more&nbsp;&#10095;</a></div></div><div class="end-netsposts-content"></div></div></div></div>
+</div></article></main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" id="genesis-sidebar-primary"><h2 class="genesis-sidebar-title screen-reader-text">Primary Sidebar</h2><section id="text-6" class="widget-odd widget-last widget-first widget-1 widget widget_text"><div class="widget-wrap"><h3 class="widgettitle widget-title">Index of Blogs</h3>
+			<div class="textwidget"><ul class="site-index"><li class="site"><a href="https://blog.utc.edu/campus-weekly" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/app/uploads/sites/138/2022/05/cropped-power-c-180x180.png" srcset="https://blog.utc.edu/app/uploads/sites/138/2022/05/cropped-power-c-270x270.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Campus Updates</strong></a><br><em class="site-index-site-tagline">What you should know for the week</em></li><li class="site"><a href="https://blog.utc.edu/in-the-media" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/in-the-media/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/in-the-media/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">UTC in the Media</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/research-sponsored-programs" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/research-sponsored-programs/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/research-sponsored-programs/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">ORSP News &amp; Events</strong></a><br><em class="site-index-site-tagline">Office of Research &amp; Sponsored Programs</em></li><li class="site"><a href="https://blog.utc.edu/news" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/news/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/news/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">UTC News</strong></a><br><em class="site-index-site-tagline">Official news releases of the University of Tennessee at Chattanooga</em></li><li class="site"><a href="https://blog.utc.edu/itstatus" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/app/uploads/sites/132/2021/02/utc-favicon.png" srcset="https://blog.utc.edu/app/uploads/sites/132/2021/02/utc-favicon.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Information Technology Systems Status</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/business" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/business/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/business/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Gary W. Rollins College of Business</strong></a><br><em class="site-index-site-tagline">News and Information from UTC&#039;s Accredited &amp; Ranked B-school</em></li><li class="site"><a href="https://blog.utc.edu/chancellor" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/chancellor/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/chancellor/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Office of the Chancellor</strong></a><br><em class="site-index-site-tagline">Dr. Steven Angle</em></li><li class="site"><a href="https://blog.utc.edu/venkateswara-kode" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/venkateswara-kode/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/venkateswara-kode/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Dr. Venkateswara Kode</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/urace" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/urace/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/urace/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Undergraduate Research and Creative Endeavor</strong></a><br><em class="site-index-site-tagline">Just another UTC Blogs site</em></li><li class="site"><a href="https://blog.utc.edu/student-family-engagement" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/student-family-engagement/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/student-family-engagement/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Student and Family Engagement</strong></a><br><em class="site-index-site-tagline">The blog of Student and Family Engagement at UT Chattanooga</em></li><li class="site"><a href="https://blog.utc.edu/freshtaketn" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/freshtaketn/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/freshtaketn/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Fresh Take Tennessee</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/multisensory-multisystem-lab" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/multisensory-multisystem-lab/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/multisensory-multisystem-lab/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Multisensory-Multisystem Lab</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/wp/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/wp/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">UTC Blogs</strong></a><br><em class="site-index-site-tagline">Just another WordPress multisite</em></li><li class="site"><a href="https://blog.utc.edu/web-kb" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/web-kb/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/web-kb/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">UTC Website Knowledge Base</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/history" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/history/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/history/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">History</strong></a><br><em class="site-index-site-tagline">The UTC History Department</em></li><li class="site"><a href="https://blog.utc.edu/political-science-and-public-service" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/political-science-and-public-service/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/political-science-and-public-service/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Political Science and Public Service</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/parent-and-family-assc" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/parent-and-family-assc/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/parent-and-family-assc/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Parent and Family Association</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/crer" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/crer/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/crer/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Center for Regional Economic Research</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/erika-schafer" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/erika-schafer/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/erika-schafer/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">UTC Trumpet Studio</strong></a><br><em class="site-index-site-tagline">Dr. Erika L. Schafer, Trumpet Professor</em></li><li class="site"><a href="https://blog.utc.edu/engineering-computer-science" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/engineering-computer-science/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/engineering-computer-science/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Engineering &amp; Computer Science Blog</strong></a><br><em class="site-index-site-tagline">UTC Blogs site</em></li><li class="site"><a href="https://blog.utc.edu/quantum-center" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/quantum-center/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/quantum-center/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Quantum Center</strong></a><br><em class="site-index-site-tagline">UTC Blogs site</em></li><li class="site"><a href="https://blog.utc.edu/the-content-compass" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/the-content-compass/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/the-content-compass/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">The Content Compass</strong></a><br><em class="site-index-site-tagline">Setting a course for a better UTC website.</em></li><li class="site"><a href="https://blog.utc.edu/library-alerts" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/library-alerts/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/library-alerts/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Library Alerts</strong></a><br><em class="site-index-site-tagline">Internal communications from UTC Library</em></li><li class="site"><a href="https://blog.utc.edu/pace-lab" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/pace-lab/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/pace-lab/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">PACE LAB</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/library" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/library/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/library/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">UTC Library</strong></a><br><em class="site-index-site-tagline">Your Scrappy UT Chattanooga Library</em></li><li class="site"><a href="https://blog.utc.edu/kristenjblack" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/kristenjblack/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/kristenjblack/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Kristen Jennings Black, Ph.D.</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/honors-video-kiosk" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/app/uploads/sites/137/2021/08/cropped-power-c-180x180.png" srcset="https://blog.utc.edu/app/uploads/sites/137/2021/08/cropped-power-c-270x270.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">UTC Honors College Video Kiosk</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/center-global-education" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/center-global-education/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/center-global-education/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Center for Global Education</strong></a><br><em class="site-index-site-tagline">Read International, ESL, and Study Abroad student stories.</em></li><li class="site"><a href="https://blog.utc.edu/public-safety-notices" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/public-safety-notices/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/public-safety-notices/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Public Safety Notices</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/reetesh-ranjan" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/reetesh-ranjan/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/reetesh-ranjan/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Reetesh Ranjan</strong></a><br><em class="site-index-site-tagline">Mechanical Engineering</em></li><li class="site"><a href="https://blog.utc.edu/mark-mendenhall" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/mark-mendenhall/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/mark-mendenhall/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Mark E. Mendenhall, Ph.D.</strong></a><br><em class="site-index-site-tagline">Business Leadership</em></li><li class="site"><a href="https://blog.utc.edu/toh" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/toh/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/toh/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">TOH@UTC</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/blue-gold" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/blue-gold/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/blue-gold/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Blue and Gold Memorial</strong></a><br><em class="site-index-site-tagline">Just another UTC Blogs site</em></li><li class="site"><a href="https://blog.utc.edu/mobilemoc" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/mobilemoc/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/mobilemoc/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">MobileMOC</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/jill-shelton" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/jill-shelton/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/jill-shelton/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Calm Lab</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/gretchen-potts" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/gretchen-potts/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/gretchen-potts/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Gretchen E. Potts, Ph.D.</strong></a><br><em class="site-index-site-tagline">UC Foundation Professor of Chemistry</em></li><li class="site"><a href="https://blog.utc.edu/research" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/research/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/research/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Research</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/cjlcunningham" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/cjlcunningham/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/cjlcunningham/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Christopher J. L. Cunningham, PhD</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/sga" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/sga/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/sga/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">UTC Student Government Association</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/dr-bathi-research" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/dr-bathi-research/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/dr-bathi-research/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Dr. Jejal Bathi Research and Teaching</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/khalid-tantawi" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/khalid-tantawi/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/khalid-tantawi/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Khalid Tantawi</strong></a><br><em class="site-index-site-tagline">Engineering Management and Technology</em></li><li class="site"><a href="https://blog.utc.edu/connectsmart" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/connectsmart/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/connectsmart/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">ConnectSmart Research Laboratory</strong></a><br><em class="site-index-site-tagline">Grid Integration of Distributed Energy Resources</em></li><li class="site"><a href="https://blog.utc.edu/sungwoo-yang" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/sungwoo-yang/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/sungwoo-yang/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Renewable Energy Research Lab</strong></a><br><em class="site-index-site-tagline">University of Tennessee at Chattanooga</em></li><li class="site"><a href="https://blog.utc.edu/solardecathlon" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/solardecathlon/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/solardecathlon/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">UTC Solar Decathlon</strong></a><br><em class="site-index-site-tagline">Bringing Clean Energy Home and  Making a Positive Community Impact</em></li><li class="site"><a href="https://blog.utc.edu/rahul-bhosale" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/rahul-bhosale/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/rahul-bhosale/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Rahul Bhosale, Ph.D.</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/design-for-independence" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/design-for-independence/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/design-for-independence/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Design for Independence</strong></a><br><em class="site-index-site-tagline">DIY Assistive Solutions</em></li><li class="site"><a href="https://blog.utc.edu/jhfrc" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/jhfrc/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/jhfrc/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Journey Health Foundation Research Center</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/ai" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/ai/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/ai/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Artificial Intelligence</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/communication" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/communication/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/communication/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">College of Arts and Sciences: Communication</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/nanoengineeringlab" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/nanoengineeringlab/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/nanoengineeringlab/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Nano Engineering Lab</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/rik-hunter" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/app/uploads/sites/97/2017/08/cropped-header-180x180.jpeg" srcset="https://blog.utc.edu/app/uploads/sites/97/2017/08/cropped-header-270x270.jpeg 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Rik Hunter</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/international-student-blog" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/international-student-blog/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/international-student-blog/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">UTC International Student Blog</strong></a><br><em class="site-index-site-tagline"></em></li><li class="site"><a href="https://blog.utc.edu/mswpa" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/mswpa/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/mswpa/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">MidSouth WPA</strong></a><br><em class="site-index-site-tagline">An Affiliate of the Council of Writing Program Administrators</em></li><li class="site"><a href="https://blog.utc.edu/paul-baggett" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/paul-baggett/wp-admin/images/w-logo-blue.png" srcset="https://blog.utc.edu/paul-baggett/wp-admin/images/w-logo-blue.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">Paul Baggett</strong></a><br><em class="site-index-site-tagline">Faculty Website</em></li><li class="site"><a href="https://blog.utc.edu/magazine" target="_top"><img loading="lazy" decoding="async" src="https://blog.utc.edu/app/uploads/sites/103/2020/04/cropped-live-utc-site-icon-v2-180x180.png" srcset="https://blog.utc.edu/app/uploads/sites/103/2020/04/cropped-live-utc-site-icon-v2-270x270.png 2x" width="32" height="32" alt="" class="site-index-site-icon" style="float: left; margin-right: 1em;"/><strong class="site-index-site-title">UTC Magazine</strong></a><br><em class="site-index-site-tagline">University of Tennessee at Chattanooga Magazine. Highlighting the outstanding accomplishments—both on campus and in the community—of UTC alumni, students, faculty and staff.</em></li></ul>
+</div>
+		</div></section>
+</aside></div></div></div><footer class="site-footer"><div class="wrap"><!--Footer menu/map begins-->
+		<div id="footer-menu-map" class="before-footer-menu-map"><div class="wrap"><h2 class="screen-reader-text">Explore more</h2>
+	<section id="footer-menus" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div id="left-footer-menu" class="footer-menu">
+				<nav role="navigation" aria-labelledby="" class="left-footer-menu text-right">
+					<ul class="menu">
+						<li class="menu-item"> <a href="https://www.utc.edu/about/student-resources" data-drupal-link-system-path="node/38451">Students</a> </li>
+						<li class="menu-item"> <a href="https://www.utc.edu/about/faculty-and-staff-resources" data-drupal-link-system-path="node/38411">Faculty and Staff</a> </li>
+						<li class="menu-item"> <a href="https://www.utc.edu/about/alumni-and-friends" data-drupal-link-system-path="node/38376">Alumni and Friends</a> </li>
+						<li class="menu-item"> <a href="https://www.utc.edu/enrollment-management-and-student-affairs/admissions/parents" data-drupal-link-system-path="node/36067">Parents</a> </li>
+						<li class="menu-item"> <a href="https://www.utc.edu/finance-and-administration/auxiliary-services/parking-services" data-drupal-link-system-path="node/1296">Parking</a> </li>
+						<li class="menu-item"> <a href="https://www.utc.edu/about/emergency-preparedness" data-drupal-link-system-path="node/38406">Emergency Preparedness</a> </li>
+						<li class="menu-item"> <a href="https://www.utc.edu/enrollment-management-and-student-affairs/admissions/visit" data-drupal-link-system-path="node/36137">Visit</a> </li>
+					</ul>
+				</nav>
+			</div>
+			<div id="center-footer-menu">
+				&nbsp;
+			</div>
+			<div id="right-footer-menu" class="footer-menu">
+				<nav role="navigation" aria-labelledby="" id="" class="right-footer-menu">
+					<ul class="menu">
+						<li class="menu-item"> <a href="https://mymocs.utc.edu/">MyMocsNet</a> </li>
+						<li class="menu-item"> <a href="https://m365.cloud.microsoft/login">O365</a> </li>
+						<li class="menu-item"> <a href="https://www.utc.edu/information-technology/passwords">Change Password</a> </li>
+						<li class="menu-item"> <a href="https://people.utc.edu/eGuide/servlet/eGuide">People Directory</a> </li>
+						<li class="menu-item"> <a href="https://events.utc.edu/MasterCalendar/MasterCalendar.aspx">Calendars</a> </li>
+						<li class="menu-item"> <a href="https://www.utc.edu/finance-and-administration/human-resources/work"> Work at UTC</a> </li>
+						<li class="menu-item"><a href="https://blog.utc.edu/wp/wp-login.php">CAS Log In</a> </li>
+					</ul>
+				</nav>
+			</div></div></div></section>
+				<section id="footer-map" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div id="left-footer-map">
+					&nbsp;
+				</div>
+				<div id="global-footer-map">
+					<div class="inner-map-wrap">
+						<a href="https://explore.utc.edu/?id=1826#!ct/" class="campus-map"><img alt="UTC campus maps" height="405" src="https://blog.utc.edu/app/themes/utc-tailwind-genesis-theme/images/utc-footer-map-explore.png" width="361" ></a>
+					</div>
+					<ul class="utc-footer-socials">
+						<li class="inline horizontal px-2">
+							<a class="text-white hover:text-utc-links-hoverFooterIcons" href="https://www.utc.edu" target="_self" aria-label="Back to our departmental homepage" title="Back to our departmental homepage" rel="noopener">
+								<span class="text-white hover:text-utc-links-hoverFooterIcon fa fa-home fa-sm"></span>
+							</a>
+						</li>
+						<li class="inline horizontal px-2">
+							<a class="text-white hover:text-utc-links-hoverFooterIcons" href="https://blog.utc.edu/news/" target="_self" aria-label="Follow our Blog/News" title="Follow our Blog/News" rel="noopener">
+								<span class="text-white hover:text-utc-links-hoverFooterIcon fa fa-blog fa-sm"></span>
+							</a>
+						</li>
+						<li class="inline horizontal px-2">
+							<a class="text-white hover:text-utc-links-hoverFooterIcons" href="https://www.linkedin.com/school/27384/" target="_self" aria-label="Find us on LinkedIn" title="Find us on LinkedIn" rel="noopener">
+								<span class="text-white hover:text-utc-links-hoverFooterIcon fa fa-linkedin fa-sm"></span>
+							</a>
+						</li>
+						<li class="inline horizontal px-2">
+							<a class="text-white hover:text-utc-links-hoverFooterIcons" href="https://www.youtube.com/UTChattanooga" target="_self" aria-label="Find us on Youtube" title="Find us on Youtube" rel="noopener">
+								<span class="text-white hover:text-utc-links-hoverFooterIcon fa fa-youtube fa-sm"></span>
+							</a>
+						</li>
+						<li class="inline horizontal px-2">
+							<a class="text-white hover:text-utc-links-hoverFooterIcons" href="https://www.x.com/UTChattanooga" target="_self" aria-label="Follow us on X" title="Follow us on X" rel="noopener">
+								<span class="text-white hover:text-utc-links-hoverFooterIcon fa-brands fa-x-twitter fa-sm"></span>
+							</a>
+						</li>
+						<li class="inline horizontal px-2">
+							<a class="text-utc-blue-500 hover:text-utc-links-hoverFooterIcons" href="https://www.instagram.com/utchattanooga" target="_self" aria-label="Find us on Instagram" title="Find us on Instagram" rel="noopener">
+								<span class="text-white hover:text-utc-links-hoverFooterIcon fa fa-instagram fa-sm"></span>
+							</a>
+						</li>
+						<li class="inline horizontal px-2">
+							<a class="text-white hover:text-utc-links-hoverFooterIcons" href="https://www.facebook.com/UTChattanooga" target="_self" aria-label="Find us on Facebook" title="Find us on Facebook" rel="noopener">
+								<span class="text-white hover:text-utc-links-hoverFooterIcon fa fa-facebook fa-sm"></span>
+							</a>
+						</li>
+					</ul>
+				</div>
+				<div id="right-footer-map">
+					&nbsp;
+				</div></div></div></section>
+				</div></div>
+				<!--Copyright footer begins-->
+				<div class="footer-copyright-container"><div class="footer-copyright"><h2 class="screen-reader-text">UTC Copyright, Compliance and Policy Info</h2></div><div class="copyright"><p></p><div class="block"><a href="https://www.utc.edu/about/contact/" id="legal-questions">Questions?</a> ©&nbsp;2026 University of Tennessee at Chattanooga. All rights reserved.<br>615&nbsp;McCallie&nbsp;Avenue&nbsp;&nbsp; | &nbsp;&nbsp;Chattanooga,&nbsp;TN&nbsp;37403&nbsp;&nbsp; | &nbsp;&nbsp;(423)&nbsp;425‑4111</div>
+	<div class="block"><a href="https://www.utc.edu/sexual-misconduct/index.php#title-ix-statement" id="legal-title-ix">Title IX Statement</a>&nbsp;&nbsp; | &nbsp;&nbsp;<a href="https://www.utc.edu/about/privacy.php" id="legal-privacy">Privacy Statement</a>&nbsp;&nbsp; | &nbsp;&nbsp;<a href="https://www.utc.edu/academic-affairs/accessible-information-materials-technology-program/">Accessibility</a>&nbsp;&nbsp; | &nbsp;&nbsp;<a href="https://www.utc.edu/webhelp">Web Services</a></div>
+	<div class="block">A comprehensive, community-engaged campus of the <a href="http://www.tennessee.edu/" id="legal-ut">University of Tennessee System</a> and partner in the <a href="https://www.tntransferpathway.org">Tennessee Transfer Pathway</a>.</div><p></p></div></div></div></footer></div><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp/wp-*.php","/wp/wp-admin/*","/app/uploads/*","/app/*","/app/plugins/*","/app/themes/utc-tailwind-genesis-theme/*","/app/themes/genesis/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="netsposts-js-js" src="https://blog.utc.edu/app/plugins/network-posts-extended/dist/netsposts-public.js?ver=1.0.2" type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="hoverIntent-js" src="https://blog.utc.edu/wp/wp-includes/js/hoverIntent.min.js?ver=1.10.2" type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="superfish-js" src="https://blog.utc.edu/app/themes/genesis/lib/js/menu/superfish.min.js?ver=1.7.10" type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="superfish-args-js" src="https://blog.utc.edu/app/themes/genesis/lib/js/menu/superfish.args.min.js?ver=3.6.2" type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="skip-links-js" src="https://blog.utc.edu/app/themes/genesis/lib/js/skip-links.min.js?ver=3.6.2" type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="utc-tailwind-genesis-global-script-js" src="https://blog.utc.edu/app/themes/utc-tailwind-genesis-theme/js/global.js?ver=2.13" type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="utc-tailwind-genesis-compiled-js" src="https://blog.utc.edu/app/themes/utc-tailwind-genesis-theme/dist/app.js?ver=1796243236" type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="utc-tailwind-genesis-theme-responsive-menu-js-extra" type="ae3a18e39ffe964ae8b7ee76-text/javascript">
+var genesis_responsive_menu = {"mainMenu":"","menuIconClass":"ionicons-before ion-ios-menu","subMenu":"Submenu","subMenuIconClass":"ionicons-before ion-ios-arrow-down","menuClasses":{"others":[".nav-primary"]}};
+//# sourceURL=utc-tailwind-genesis-theme-responsive-menu-js-extra
+</script>
+<script id="utc-tailwind-genesis-theme-responsive-menu-js" src="https://blog.utc.edu/app/themes/genesis/lib/js/menu/responsive-menus.min.js?ver=1.1.3" type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="googlesitekit-events-provider-content-events-js-before" type="ae3a18e39ffe964ae8b7ee76-text/javascript">
+window._googlesitekit = window._googlesitekit || {};
+window._googlesitekit.contentEvents = {"postID":42,"isReadableSinglePost":false,"hasVimeoEmbed":false,"wordCount":0,"estimatedReadTimeSeconds":0,"isLastPageOfMultiPagePost":false,"readTimeThresholdPercent":85,"minimumReadTimeSeconds":5};
+//# sourceURL=googlesitekit-events-provider-content-events-js-before
+</script>
+<script id="googlesitekit-events-provider-content-events-js" src="https://blog.utc.edu/app/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js" defer type="ae3a18e39ffe964ae8b7ee76-text/javascript"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://blog.utc.edu/wp/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="ae3a18e39ffe964ae8b7ee76-module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://blog.utc.edu/wp/wp-includes/js/wp-emoji-loader.min.js
+</script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="ae3a18e39ffe964ae8b7ee76-|49" defer></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"2c4e377e78b34976994ef95cceb61c33","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65652676938da2f',t:'MTc5NjUwODAwNw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65652676938da2f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+
+<!--
+Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
+
+Object Caching 6071/6199 objects using Redis
+Page Caching using Redis 
+
+Served from: blog.utc.edu @ 2026-12-05 17:00:09 by W3 Total Cache
+-->
