@@ -95,7 +95,9 @@
       </div>
       <nav class="utc-libnav" aria-label="UTC Library">
         <div class="utc-libnav__inner">
-          <button type="button" class="utc-libnav__mobile" id="utc-mobile-nav-toggle" aria-expanded="false" aria-controls="utc-libnav-list">Menu</button>
+          <div class="utc-libnav__tools">
+            <button type="button" class="utc-libnav__mobile" id="utc-mobile-nav-toggle" aria-expanded="false" aria-controls="utc-libnav-list">Menu</button>
+          </div>
           <ul class="utc-libnav__list" id="utc-libnav-list">
             <li><a href="./library.html" class="${activeNav === "library" ? "is-active" : ""}">Library Home</a></li>
             <li><a href="./resources.html" class="${activeNav === "resources" ? "is-active" : ""}">Find Resources</a></li>
@@ -403,8 +405,45 @@
       document.body.insertAdjacentHTML("beforeend", helpHtml());
     }
 
+    placeMobileSectionToggle();
     ensureHelpChatWidget();
     bindChrome();
+  }
+
+  function placeMobileSectionToggle() {
+    const tools = document.querySelector(".utc-libnav__tools");
+    const libnavInner = document.querySelector(".utc-libnav__inner");
+    const sidebar = document.querySelector(".utc-sidebar");
+    const sectionToggle = document.getElementById("utc-sidebar-toggle");
+    const panel = document.getElementById("utc-sidebar-panel");
+    if (!tools || !libnavInner || !sidebar || !sectionToggle || !panel) return;
+
+    const mobile = window.matchMedia("(max-width: 1100px)").matches;
+    let sectionMenu = document.getElementById("utc-libnav-section-menu");
+
+    if (mobile) {
+      sectionToggle.classList.add("utc-libnav__section");
+      if (sectionToggle.parentElement !== tools) tools.appendChild(sectionToggle);
+
+      if (!sectionMenu) {
+        sectionMenu = document.createElement("div");
+        sectionMenu.className = "utc-libnav__section-menu";
+        sectionMenu.id = "utc-libnav-section-menu";
+        libnavInner.appendChild(sectionMenu);
+      }
+      if (panel.parentElement !== sectionMenu) sectionMenu.appendChild(panel);
+    } else {
+      document.body.classList.remove("sidebar-open");
+      sectionToggle.classList.remove("utc-libnav__section");
+      sectionToggle.setAttribute("aria-expanded", "false");
+      if (sectionToggle.parentElement !== sidebar) sidebar.insertBefore(sectionToggle, sidebar.firstChild);
+      if (panel.parentElement !== sidebar) {
+        const extras = sidebar.querySelector(".utc-sidebar__extras");
+        if (extras) sidebar.insertBefore(panel, extras);
+        else sidebar.appendChild(panel);
+      }
+      sectionMenu?.remove();
+    }
   }
 
   function bindChrome() {
@@ -424,6 +463,10 @@
       const open = !navList.classList.contains("is-open");
       navList.classList.toggle("is-open", open);
       mobileToggle.setAttribute("aria-expanded", String(open));
+      if (open) {
+        document.body.classList.remove("sidebar-open");
+        document.getElementById("utc-sidebar-toggle")?.setAttribute("aria-expanded", "false");
+      }
     });
 
     document.querySelectorAll(".utc-libnav__dropdown-btn").forEach((btn) => {
@@ -450,10 +493,15 @@
     });
 
     const sideToggle = document.getElementById("utc-sidebar-toggle");
-    sideToggle?.addEventListener("click", () => {
+    sideToggle?.addEventListener("click", (event) => {
+      event.stopPropagation();
       const open = !document.body.classList.contains("sidebar-open");
       document.body.classList.toggle("sidebar-open", open);
       sideToggle.setAttribute("aria-expanded", String(open));
+      if (open) {
+        navList?.classList.remove("is-open");
+        mobileToggle?.setAttribute("aria-expanded", "false");
+      }
     });
 
     document.addEventListener("click", (event) => {
@@ -463,7 +511,17 @@
           el.querySelector(".utc-libnav__dropdown-btn")?.setAttribute("aria-expanded", "false");
         });
       }
+      if (
+        document.body.classList.contains("sidebar-open") &&
+        !event.target.closest("#utc-sidebar-toggle") &&
+        !event.target.closest("#utc-libnav-section-menu")
+      ) {
+        document.body.classList.remove("sidebar-open");
+        sideToggle?.setAttribute("aria-expanded", "false");
+      }
     });
+
+    window.matchMedia("(max-width: 1100px)").addEventListener("change", placeMobileSectionToggle);
   }
 
   async function init() {

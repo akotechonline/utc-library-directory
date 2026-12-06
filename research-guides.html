@@ -4,20 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Research Guides | UTC Library</title>
-  <meta name="description" content="UTC Library research guides by course, subject, and topic." />
+  <meta name="description" content="UTC Library research guides: subject guides, course guides, and how-to guides built by librarians. Search and browse all guides." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="page-content" data-page="research-guides" data-nav="help" data-section="help">
+<body class="page-content page-research-guides" data-page="research-guides" data-nav="help" data-section="help">
   <a class="skip-link" href="#main">Skip to content</a>
   <header id="site-header" class="site-chrome-header"></header>
 
   <div class="page-layout" id="page-layout">
     <main id="main" class="page-main">
       <div class="main-stack">
-      <section class="content-hero content-hero--flush">
+      <section class="content-hero content-hero--flush rg-hero">
         <div class="content-hero__inner">
           <nav class="breadcrumbs" aria-label="Breadcrumb">
             <a href="./library.html">Library</a>
@@ -28,53 +28,98 @@
           </nav>
           <p class="eyebrow">UTC Library</p>
           <h1>Research Guides</h1>
-          <p class="lede">Guides built by librarians for assignments, majors, and research topics.</p>
+          <p class="lede">Curated databases, tools, and tips from UTC librarians. Find the guide for your major, your class, or the skill you need.</p>
+
+          <form class="rg-search" id="rg-search-form" role="search" aria-label="Search research guides">
+            <label class="visually-hidden" for="rg-search">Search research guides</label>
+            <span class="rg-search__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 015.9 12.1l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1110.5 3zm0 2a5.5 5.5 0 100 11 5.5 5.5 0 000-11z"/></svg>
+            </span>
+            <input id="rg-search" type="search" placeholder="Search guides: nursing, APA, ENGL 1010…" autocomplete="off" />
+            <button type="submit" class="btn btn--gold">Search</button>
+          </form>
+          <div class="rg-popular">
+            <span class="rg-popular__label">Popular:</span>
+            <div class="rg-popular__list" id="rg-popular"></div>
+          </div>
         </div>
       </section>
 
-      <div class="content-shell content-shell--in-layout">
-        <section class="profile-panel" aria-labelledby="browse-heading">
-          <h2 id="browse-heading">Browse guides</h2>
-          <p>Guides collect the best databases, books, and websites for a discipline, plus citation tips and contact information for your liaison librarian.</p>
-          <div class="hub-grid">
-            <a class="hub-card" href="https://utc.libguides.com/?b=s" target="_blank" rel="noopener">
-              <span class="hub-card__label">All subject guides</span>
-              <span class="hub-card__text">A-Z list from Accounting to Women’s Studies with librarian contacts.</span>
+      <div class="content-shell content-shell--in-layout rg-shell">
+        <section class="rg-start" aria-labelledby="rg-start-heading">
+          <div class="rg-section-head">
+            <h2 id="rg-start-heading">Start here</h2>
+            <p>New to library research? These four are the most useful places to begin.</p>
+          </div>
+          <div class="rg-start__grid">
+            <a class="rg-start__card" href="https://guides.lib.utc.edu/librarystarterguide" target="_blank" rel="noopener">
+              <span class="rg-start__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 3.5h5.2c.8 0 1.5.3 2 .9l.3.4.3-.4c.5-.6 1.2-.9 2-.9H21v15.2h-5.2c-.7 0-1.4.2-2 .6l-.8.6-.8-.6c-.6-.4-1.3-.6-2-.6H3V3.5h3zm0 1.8v11.4c.7.1 1.4.3 2 .7l1 .8V6.2c-.6-.5-1.3-.8-2-.9H6zm12 0h-1c-.7.1-1.4.4-2 .9v11.9l1-.8c.6-.4 1.3-.6 2-.7V5.3z"/></svg>
+              </span>
+              <span class="rg-start__title">UTC Library Starter Guide</span>
+              <span class="rg-start__text">Everything a new student needs: search tips, borrowing, and help.</span>
             </a>
-            <a class="hub-card" href="https://utc.libguides.com/?b=c" target="_blank" rel="noopener">
-              <span class="hub-card__label">Course guides</span>
-              <span class="hub-card__text">Guides for specific classes. Check your syllabus for the link.</span>
+            <a class="rg-start__card" href="https://guides.lib.utc.edu/az.php" target="_blank" rel="noopener">
+              <span class="rg-start__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2c4.4 0 8 1.2 8 2.8v2.4c0 1.6-3.6 2.8-8 2.8S4 8.8 4 7.2V4.8C4 3.2 7.6 2 12 2zm0 1.7c-3.5 0-6.2.8-6.2 1.1S8.5 5.9 12 5.9s6.2-.8 6.2-1.1S15.5 3.7 12 3.7zM4 9.3v2.9c0 1.6 3.6 2.8 8 2.8s8-1.2 8-2.8V9.3c-1.5 1.1-4.5 1.8-8 1.8S5.5 10.4 4 9.3zm0 5.2v2.9c0 1.6 3.6 2.8 8 2.8s8-1.2 8-2.8v-2.9c-1.5 1.1-4.5 1.8-8 1.8s-6.5-.7-8-1.8z"/></svg>
+              </span>
+              <span class="rg-start__title">A–Z Database List</span>
+              <span class="rg-start__text">Every database the library subscribes to, including trials.</span>
             </a>
-            <a class="hub-card" href="https://utc.libguides.com/general" target="_blank" rel="noopener">
-              <span class="hub-card__label">How-to &amp; topic guides</span>
-              <span class="hub-card__text">Literature reviews, primary sources, statistics, and government information.</span>
+            <a class="rg-start__card" href="https://guides.lib.utc.edu/citing" target="_blank" rel="noopener">
+              <span class="rg-start__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6.2 5.5h4.3v4.8c0 2.8-1.6 4.8-4.3 5.8L5 14.3c1.3-.5 2.1-1.5 2.2-2.8H5.2V5.5h1zm8.3 0H19v4.8c0 2.8-1.6 4.8-4.3 5.8L13.3 14.3c1.3-.5 2.1-1.5 2.2-2.8h-2V5.5h1z"/></svg>
+              </span>
+              <span class="rg-start__title">Citing Sources</span>
+              <span class="rg-start__text">APA, MLA, Chicago, and how to cite AI-generated content.</span>
             </a>
-            <a class="hub-card" href="./contact.html">
-              <span class="hub-card__label">Request a guide</span>
-              <span class="hub-card__text">Faculty: ask your liaison to create or update a guide for your course.</span>
+            <a class="rg-start__card" href="https://guides.lib.utc.edu/database-access-help" target="_blank" rel="noopener">
+              <span class="rg-start__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 100 19 9.5 9.5 0 000-19zm0 1.8a7.7 7.7 0 110 15.4 7.7 7.7 0 010-15.4zM11 7.2h2v2.2h-2V7.2zm0 3.5h2v6.1h-2v-6.1z"/></svg>
+              </span>
+              <span class="rg-start__title">Database Access Help</span>
+              <span class="rg-start__text">Troubleshooting tips for logging in on or off campus.</span>
             </a>
           </div>
         </section>
 
-        <section class="profile-panel">
-          <h2>Popular starting points</h2>
-          <div class="hub-grid">
-            <a class="hub-card" href="https://utc.libguides.com/c.php?g=737000" target="_blank" rel="noopener">
-              <span class="hub-card__label">English &amp; composition</span>
-              <span class="hub-card__text">Argument, literary analysis, and citing sources in MLA.</span>
-            </a>
-            <a class="hub-card" href="https://utc.libguides.com/nursing" target="_blank" rel="noopener">
-              <span class="hub-card__label">Nursing &amp; health sciences</span>
-              <span class="hub-card__text">CINAHL, PubMed, evidence-based practice tutorials.</span>
-            </a>
-            <a class="hub-card" href="https://utc.libguides.com/business" target="_blank" rel="noopener">
-              <span class="hub-card__label">Business &amp; economics</span>
-              <span class="hub-card__text">Company research, market data, and industry reports.</span>
-            </a>
-            <a class="hub-card" href="https://utc.libguides.com/engineering" target="_blank" rel="noopener">
-              <span class="hub-card__label">Engineering &amp; computer science</span>
-              <span class="hub-card__text">IEEE, standards, patents, and technical reports.</span>
-            </a>
+        <section class="rg-browse" aria-labelledby="rg-browse-heading">
+          <div class="rg-section-head">
+            <h2 id="rg-browse-heading">Browse all guides</h2>
+            <p>Pick your major under Subject, your class under Course, or a skill under Topic. Press <kbd>/</kbd> to search from anywhere.</p>
+          </div>
+
+          <div class="rg-tabs" role="tablist" aria-label="Guide type">
+            <button type="button" class="rg-tab is-active" role="tab" aria-selected="true" data-type="subject">Subject <span class="rg-tab__count" data-count="subject"></span></button>
+            <button type="button" class="rg-tab" role="tab" aria-selected="false" tabindex="-1" data-type="course">Course <span class="rg-tab__count" data-count="course"></span></button>
+            <button type="button" class="rg-tab" role="tab" aria-selected="false" tabindex="-1" data-type="topic">Topic &amp; how-to <span class="rg-tab__count" data-count="topic"></span></button>
+            <button type="button" class="rg-tab" role="tab" aria-selected="false" tabindex="-1" data-type="all">All guides <span class="rg-tab__count" data-count="all"></span></button>
+          </div>
+
+          <div class="rg-cats" id="rg-cats" role="group" aria-label="Topic categories" hidden></div>
+
+          <div class="rg-meta">
+            <p class="rg-status" id="rg-status" role="status" aria-live="polite"></p>
+            <button type="button" class="rg-clear" id="rg-clear" hidden>Clear search</button>
+          </div>
+
+          <ul class="rg-grid" id="rg-grid"></ul>
+          <button type="button" class="rg-hint" id="rg-hint" hidden></button>
+          <p class="rg-empty" id="rg-empty" hidden>
+            No guides match your search. Try a different word, or
+            <a href="./contact.html">ask a librarian</a> to point you to the right resource.
+          </p>
+        </section>
+
+        <section class="rg-cta" aria-labelledby="rg-cta-heading">
+          <div class="rg-cta__body">
+            <h2 id="rg-cta-heading">Can’t find the right guide?</h2>
+            <p>Your liaison librarian can recommend databases, build a guide for your course, or meet with you one-on-one.</p>
+          </div>
+          <div class="rg-cta__actions">
+            <a class="btn btn--gold" href="./contact.html">Ask a Librarian</a>
+            <a class="btn btn--ghost-on-dark" href="https://www.utc.edu/library/help/request-an-appointment" target="_blank" rel="noopener">Book a research appointment<span class="visually-hidden"> (opens in new window)</span></a>
+            <a class="btn btn--ghost-on-dark" href="https://guides.lib.utc.edu/" target="_blank" rel="noopener">Open full guides site<span class="visually-hidden"> (opens in new window)</span></a>
           </div>
         </section>
       </div>
@@ -86,5 +131,6 @@
 
   <script src="data.js" defer></script>
   <script src="chrome.js" defer></script>
+  <script src="research-guides.js" defer></script>
 </body>
 </html>

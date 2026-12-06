@@ -85,7 +85,59 @@
                        "imageLarge":  "https://www.utc.edu/sites/default/files/styles/utc_card/public/2024-08/tim-gritten-directory.webp",
                        "bio":  "Tim joined the UTC Library in 2024. He previously served in a number of leadership roles at academic libraries in Texas and throughout the Midwest as well as additional positions at two public libraries. He holds an MLS from Indiana University and BAs in Anthropology, History, and Classics from the University of Illinois. At home, he has four dogs, three cats, and any other quadruped he can sneak past his wife. Anything with more than four legs must live in the garage. He is always looking for someone to play a strategic board game.",
                        "cv":  "https://www.utc.edu/sites/default/files/2026-03/gritten.tim-cv.pdf",
-                       "sourceUrl":  "https://www.utc.edu/library/about/directory/deans-and-department-heads/tim-gritten"
+                       "sourceUrl":  "https://www.utc.edu/library/about/directory/deans-and-department-heads/tim-gritten",
+                       "education":  [
+                                         "Master of Library Science, Indiana University, 2003",
+                                         "Bachelor of Arts in Anthropology, Classics, and History, University of Illinois at Urbana-Champaign, 1992 (Chancellor's Scholar, Campus Honors Program)",
+                                         "Certificate in Copyright Management and Leadership, Center for Intellectual Property, University of Maryland University College, 2008-2009",
+                                         "Harvard Leadership Institute, Association of College and Research Libraries, Cambridge, MA, 2008"
+                                     ],
+                       "publications":  [
+                                            {
+                                                "citation":  "Stachokas, G. A., & Gritten, T. (2013). Adapting to Scarcity: Developing an Integrated Allocation Formula. Collection Management, 38(1), 33-50.",
+                                                "url":  ""
+                                            },
+                                            {
+                                                "citation":  "Gritten, T., & Comer, A. D. (2017). Venturing across the Borders: Collaborating on a New Discovery System between Academic and Public Libraries. IFLA WLIC 2017 Satellite Meeting, Wroclaw, Poland.",
+                                                "url":  "http://library.ifla.org/1813/1/S10-2017-gritten-en.pdf"
+                                            },
+                                            {
+                                                "citation":  "Gritten, T. (2011). Invited guest editorial: C&RL readership survey. College & Research Libraries, 72(5), 409-410.",
+                                                "url":  "https://doi.org/10.5860/0720409"
+                                            },
+                                            {
+                                                "citation":  "Gritten, T., Baker, J., Murakami, E., & Hinojosa, T. (2021). The President's Commission on Equity and Inclusive Excellence: Framework Report 2019-2021. Texas A&M University-San Antonio.",
+                                                "url":  "https://www.tamusa.edu/equity-and-inclusive-excellence/documents/pcoe-framework-report-2019-2021.pdf"
+                                            },
+                                            {
+                                                "citation":  "Gritten, T. (2008). Providing community outreach through the Nintendo Wii. Indiana Libraries, 27(2), 10-15.",
+                                                "url":  ""
+                                            }
+                                        ],
+                       "awards":  [
+                                      "Student Body Champion Award, Texas A&M University-San Antonio, 2020 (selected by Student Government Association)",
+                                      "Honoree, first class of the Texas A&M University System Summit on Diversity, Equity, and Inclusion, 2020",
+                                      "NextGen Librarian Award for Community Involvement, Lyrasis, 2009",
+                                      "Captain William O. McLean Award, Notre Dame Law School Community Citizenship for Faculty or Staff, 2004, 2005, 2006, and 2007"
+                                  ],
+                       "memberships":  [
+                                           "Peer reviewer, Journal of Academic Librarianship, 2020-present",
+                                           "Library Leadership and Management Association (LLAMA) mentor and committee leader, including Library Organization and Management Community of Practice co-chair",
+                                           "Association of College and Research Libraries (ACRL) Copyright Committee, member and chair",
+                                           "Texas A&M System Library Shared Service Platform Committee, chair",
+                                           "Southern Association of Colleges and Schools Commission on Colleges (SACSCOC) reaffirmation committees",
+                                           "Texas Coalition of Academic/Research Libraries, founding member"
+                                       ],
+                       "profiles":  [
+                                        {
+                                            "label":  "Curriculum vitae (PDF)",
+                                            "url":  "https://www.utc.edu/sites/default/files/2026-03/gritten.tim-cv.pdf"
+                                        },
+                                        {
+                                            "label":  "UTC Library directory profile",
+                                            "url":  "https://www.utc.edu/library/about/directory/deans-and-department-heads/tim-gritten"
+                                        }
+                                    ]
                    },
                    {
                        "id":  "bo-baker",
